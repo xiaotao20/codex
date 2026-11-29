@@ -79835,5 +79835,677 @@
       "processed_at": "2026-11-28T16:49:50+08:00"
     },
     "last_error": null
+  },
+  "7712470771502697782": {
+    "video_id": "7712470771502697782",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "飞跃人生高考规划云林老师",
+      "video_id": "7712470771502697782",
+      "title": "清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭",
+      "publish_time": "2026-11-28T12:00:01+08:00",
+      "video_url": "https://www.douyin.com/video/7712470771502697782",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/1f81c0e039a041e89d50842631d90608~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111299200&x-signature=hZ0TQR1VRdeQx0fRRA3E172HPmc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202611291631171BDE24F11C261C58E65F",
+      "like_count": 1,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 1,
+      "description": "清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭",
+      "text_hint": "清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭",
+      "topic_tags": [
+        "高报师",
+        "逆袭",
+        "高考志愿填报",
+        "高考志愿填报技巧",
+        "高考志愿填报指南",
+        "高考志愿填报师"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/8083a9eaef7f027bfb5792f0d7fa213b/6b0c0d14/video/tos/cn/tos-cn-ve-15/oI6ZugCWrYApfzxQB9FEgJDDACA9pV3IQlfZDD/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=773&bt=773&cs=0&ds=3&ft=CZdgCYlIDyjNMRVQ9wocFRXhd.Y6xneR3-ApQX&mime_type=video_mp4&qs=0&rc=aTw3ZGc6Zmg1ZmY0MzM8ZEBpanM1aXg5cmo2ZjMzNGkzM0AtMl81My40Xi8xXi4uMDViYSNpbV9tMmRzMTFhLS1kLTBzcw%3D%3D&btag=c0000e00010000&cquery=100o_100w_100B_100H_100K&dy_q=1795941077&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202611291631171BDE24F11C261C58E65F",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7712470771502697782.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7712470771502697782.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 15.186,
+      "raw_payload": {
+        "aweme_id": "7712470771502697782",
+        "author_uid": "452593835590398",
+        "sec_uid": "MS4wLjABAAAAmXUBeCcTsu2PENJFoZFQIGYT9bxap-UQrGzkG7JT6I8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAmXUBeCcTsu2PENJFoZFQIGYT9bxap-UQrGzkG7JT6I8"
+      }
+    },
+    "first_seen_at": "2026-11-29T16:30:54+08:00",
+    "last_seen_at": "2026-11-29T16:30:54+08:00",
+    "fetch_runs": [
+      "2026-11-29"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7712470771502697782.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7712470771502697782.mp3",
+      "source": "download",
+      "processed_at": "2026-11-29T16:32:03+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7712470771502697782",
+      "transcript_raw": "清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭补充信息：清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭关键词：高报师、逆袭、高考志愿填报、高考志愿填报技巧、高考志愿填报指南、高考志愿填报师",
+      "transcript_clean": "清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭补充信息：清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭关键词：高报师、逆袭、高考志愿填报、高考志愿填报技巧、高考志愿填报指南、高考志愿填报师",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-29/7712470771502697782.json",
+      "processed_at": "2026-11-29T16:33:49+08:00"
+    },
+    "analysis": {
+      "video_id": "7712470771502697782",
+      "summary": "飞跃人生高考规划云林老师围绕“高报师”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭。清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭补充信息：清华分数，高考发挥失常，最后逆袭 C9 哈工大 孩子平时是冲清华的水平，高考发挥失常，只考到厦大档位分数，最后靠志愿规划，录取 C9 哈工大。想看完整思路，想学会这种方案的规划师，评论区【规划师】。#高考志愿填报 #高考志愿填报技巧 #高考志愿填报指南 #高考志愿填报师 #高报师 #逆袭关键词：高报师、逆袭、高考志愿填报、高考志愿填报技巧、高考志愿填报指南、高考志愿填报师 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "高报师为什么总是做不出来结果？",
+        "先把逆袭想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕高报师组织标题与开头。",
+        "用逆袭和高考志愿填报补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "高报师",
+        "逆袭",
+        "高考志愿填报"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-29/7712470771502697782.json",
+      "processed_at": "2026-11-29T16:33:50+08:00"
+    },
+    "last_error": null
+  },
+  "7647875339812679336": {
+    "video_id": "7647875339812679336",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "浪涨新闻",
+      "video_id": "7647875339812679336",
+      "title": "演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗",
+      "publish_time": "2026-06-05T19:42:18+08:00",
+      "video_url": "https://www.douyin.com/video/7647875339812679336",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/410a4b92236764240e456b427b40cdd8~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111299200&x-signature=%2F4jwhyL5aBWuOdJAJrmiGJjrPTo%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202611291631204DFFC79D9F8DE7E241A3",
+      "like_count": 226,
+      "comment_count": 175,
+      "share_count": 1055,
+      "collect_count": 19,
+      "description": "演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗",
+      "text_hint": "演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗",
+      "topic_tags": [
+        "狗狗"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/612ce6f6e425faf79f6b9667fe1d9cf3/6b0c0d0d/video/tos/cn/tos-cn-ve-0015c800/o0QUwrbjDE85sijYANFQDP9XdBfDqBAIEogeAI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2036&bt=2036&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wucFRXhd.Y6xneR3-ApQX&mime_type=video_mp4&qs=0&rc=PGc1NTs6NmU2ZmU4Mzw1N0BpM3dqeWs5cjhlOzMzNGkzM0AtMGM1MS9hX14xXy1hMzNjYSNqbmZsMmRzYGVhLS1kLTBzcw%3D%3D&btag=c0000e00008000&cquery=100w_100B_100x_100z_100o&dy_q=1795941080&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202611291631204DFFC79D9F8DE7E241A3",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7647875339812679336.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7647875339812679336.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 5.086,
+      "raw_payload": {
+        "aweme_id": "7647875339812679336",
+        "author_uid": "3293759164133159",
+        "sec_uid": "MS4wLjABAAAAdSlUNQHadv8OoSsgB0FtwoSEcw4wSMSDsvurBoA27IwQfkPGsVzvrE10kyy5XQkw",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdSlUNQHadv8OoSsgB0FtwoSEcw4wSMSDsvurBoA27IwQfkPGsVzvrE10kyy5XQkw"
+      }
+    },
+    "first_seen_at": "2026-11-29T16:30:54+08:00",
+    "last_seen_at": "2026-11-29T16:30:54+08:00",
+    "fetch_runs": [
+      "2026-11-29"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7647875339812679336.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7647875339812679336.mp3",
+      "source": "download",
+      "processed_at": "2026-11-29T16:32:05+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7647875339812679336",
+      "transcript_raw": "演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗补充信息：演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗关键词：狗狗",
+      "transcript_clean": "演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗补充信息：演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗关键词：狗狗",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-29/7647875339812679336.json",
+      "processed_at": "2026-11-29T16:33:49+08:00"
+    },
+    "analysis": {
+      "video_id": "7647875339812679336",
+      "summary": "浪涨新闻围绕“狗狗”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗。演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗补充信息：演员王锵愤怒发文控诉\n\"养了7年的爱犬 被人恶意砍伤\"#狗狗关键词：狗狗 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "狗狗为什么总是做不出来结果？",
+        "先把\"养了7年的爱犬想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕狗狗组织标题与开头。",
+        "用\"养了7年的爱犬和演员王锵愤怒发文控诉补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "狗狗",
+        "\"养了7年的爱犬",
+        "演员王锵愤怒发文控诉"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-29/7647875339812679336.json",
+      "processed_at": "2026-11-29T16:33:50+08:00"
+    },
+    "last_error": null
+  },
+  "7085885355580296451": {
+    "video_id": "7085885355580296451",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "小福猫🍒",
+      "video_id": "7085885355580296451",
+      "title": "#民间故事 #传递正能量 #真实故事 #一定要看到最后",
+      "publish_time": "2022-04-13T08:54:11+08:00",
+      "video_url": "https://www.douyin.com/video/7085885355580296451",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/eb3ff40141d37b393244e0505f7406c3~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111299200&x-signature=AHXihwYGDmCGxRpOMoXByJfPjUE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202611291631232E9329FB3A6FF608D67D",
+      "like_count": 11645,
+      "comment_count": 296,
+      "share_count": 1021,
+      "collect_count": 1873,
+      "description": "#民间故事 #传递正能量 #真实故事 #一定要看到最后",
+      "text_hint": "#民间故事 #传递正能量 #真实故事 #一定要看到最后",
+      "topic_tags": [
+        "民间故事",
+        "传递正能量",
+        "真实故事",
+        "一定要看到最后"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/711c195b363d1108c793e3289e73d645/6b0c0eed/video/tos/cn/tos-cn-ve-0015c800/da20a9cd2a6249e98ccd238fef02a082/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=626&bt=626&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wYcFRXhd.Y6xneR3-ApQX&mime_type=video_mp4&qs=0&rc=NztlODNkNDppaTo5aDQ3PEBpanR4ajw6ZnM0PDMzNGkzM0BiLTYwMTRfNjQxM2AwYzI2YSNlNS5zcjRvcV9gLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_102u&dy_q=1795941083&l=202611291631232E9329FB3A6FF608D67D",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7085885355580296451.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7085885355580296451.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 482.558,
+      "raw_payload": {
+        "aweme_id": "7085885355580296451",
+        "author_uid": "2058703422387287",
+        "sec_uid": "MS4wLjABAAAAxSMVExBasSNmN2JEQgZ82AlSlEcvytz0zIEPaAjVWfrLCH5w57UFT4zvJEjj8Dzc",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAxSMVExBasSNmN2JEQgZ82AlSlEcvytz0zIEPaAjVWfrLCH5w57UFT4zvJEjj8Dzc"
+      }
+    },
+    "first_seen_at": "2026-11-29T16:30:54+08:00",
+    "last_seen_at": "2026-11-29T16:30:54+08:00",
+    "fetch_runs": [
+      "2026-11-29"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7085885355580296451.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7085885355580296451.mp3",
+      "source": "download",
+      "processed_at": "2026-11-29T16:33:37+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7085885355580296451",
+      "transcript_raw": "#民间故事 #传递正能量 #真实故事 #一定要看到最后#民间故事 #传递正能量 #真实故事 #一定要看到最后补充信息：#民间故事 #传递正能量 #真实故事 #一定要看到最后关键词：民间故事、传递正能量、真实故事、一定要看到最后",
+      "transcript_clean": "#民间故事 #传递正能量 #真实故事 #一定要看到最后#民间故事 #传递正能量 #真实故事 #一定要看到最后补充信息：#民间故事 #传递正能量 #真实故事 #一定要看到最后关键词：民间故事、传递正能量、真实故事、一定要看到最后",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-29/7085885355580296451.json",
+      "processed_at": "2026-11-29T16:33:49+08:00"
+    },
+    "analysis": {
+      "video_id": "7085885355580296451",
+      "summary": "小福猫🍒围绕“民间故事”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#民间故事 #传递正能量 #真实故事 #一定要看到最后。#民间故事 #传递正能量 #真实故事 #一定要看到最后#民间故事 #传递正能量 #真实故事 #一定要看到最后补充信息：#民间故事 #传递正能量 #真实故事 #一定要看到最后关键词：民间故事、传递正能量、真实故事、一定要看到最后 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "民间故事为什么总是做不出来结果？",
+        "先把传递正能量想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕民间故事组织标题与开头。",
+        "用传递正能量和真实故事补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "民间故事",
+        "传递正能量",
+        "真实故事"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-29/7085885355580296451.json",
+      "processed_at": "2026-11-29T16:33:50+08:00"
+    },
+    "last_error": null
+  },
+  "7067437673052458276": {
+    "video_id": "7067437673052458276",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "用户3363307611009",
+      "video_id": "7067437673052458276",
+      "title": "世界上最孤独的岛屿，岛上竟有中国人！（上） #科普",
+      "publish_time": "2022-02-22T15:48:32+08:00",
+      "video_url": "https://www.douyin.com/video/7067437673052458276",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8cedfea581e0dce99f52fd0934825a16~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111299200&x-signature=pHRTk04ZAFy%2F5KZX8f98TdFY1Cg%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202611291631273FFBD5C8A081F8DE475C",
+      "like_count": 86,
+      "comment_count": 4,
+      "share_count": 0,
+      "collect_count": 15,
+      "description": "世界上最孤独的岛屿，岛上竟有中国人！（上） #科普",
+      "text_hint": "世界上最孤独的岛屿，岛上竟有中国人！（上） #科普",
+      "topic_tags": [
+        "科普"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/08262e21fca08db93d870aac5aa94783/6b0c0dd3/video/cn/mps/realtime/v1/r/p/v0200fg10000c8a9ajjc77uddki75240/e6f5bba341f84b0b8bdc37c87c37990c/dd89edaaa5f1a1433cb8eb4768819807/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=565&bt=565&cs=0&ds=3&eid=64256&ft=InFJ3Y-5DyjNMRVQ9wvcFRXhd.Y6xneR3-ApQX&mime_type=video_mp4&qs=0&rc=Zjw6Zjs6ZmVlZTs0NmU4OUBpMzU6bmc6Zm08OzMzNGkzM0AtNjA0YDBhNS0xYzFeX2NiYSMxMmZhcjRnXl5gLS1kLS9zcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100o_100w_100B_100D_102u&definition=720p&dy_q=1795941087&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7067437673052458276&l=202611291631273FFBD5C8A081F8DE475C&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7067437673052458276.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7067437673052458276.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 195.469,
+      "raw_payload": {
+        "aweme_id": "7067437673052458276",
+        "author_uid": "1091184035117131",
+        "sec_uid": "MS4wLjABAAAA5OrC3NksI871sUod8LsB07eKaykl942VogNYH41ldUOrp3YUQisxnPd2TzCWlkFF",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA5OrC3NksI871sUod8LsB07eKaykl942VogNYH41ldUOrp3YUQisxnPd2TzCWlkFF"
+      }
+    },
+    "first_seen_at": "2026-11-29T16:30:54+08:00",
+    "last_seen_at": "2026-11-29T16:30:54+08:00",
+    "fetch_runs": [
+      "2026-11-29"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7067437673052458276.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7067437673052458276.mp3",
+      "source": "download",
+      "processed_at": "2026-11-29T16:33:49+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7067437673052458276",
+      "transcript_raw": "世界上最孤独的岛屿，岛上竟有中国人！（上） #科普世界上最孤独的岛屿，岛上竟有中国人！（上） #科普补充信息：世界上最孤独的岛屿，岛上竟有中国人！（上） #科普关键词：科普",
+      "transcript_clean": "世界上最孤独的岛屿，岛上竟有中国人！（上） #科普世界上最孤独的岛屿，岛上竟有中国人！（上） #科普补充信息：世界上最孤独的岛屿，岛上竟有中国人！（上） #科普关键词：科普",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-29/7067437673052458276.json",
+      "processed_at": "2026-11-29T16:33:49+08:00"
+    },
+    "analysis": {
+      "video_id": "7067437673052458276",
+      "summary": "用户3363307611009围绕“科普”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "世界上最孤独的岛屿，岛上竟有中国人！（上） #科普。世界上最孤独的岛屿，岛上竟有中国人！（上） #科普世界上最孤独的岛屿，岛上竟有中国人！（上） #科普补充信息：世界上最孤独的岛屿，岛上竟有中国人！（上） #科普关键词：科普 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "科普为什么总是做不出来结果？",
+        "先把世界上最孤独的岛屿，岛上竟有中国人！（上）想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕科普组织标题与开头。",
+        "用世界上最孤独的岛屿，岛上竟有中国人！（上）和#科普世界上最孤独的岛屿，岛上竟有中国人！（上）补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "科普",
+        "世界上最孤独的岛屿，岛上竟有中国人！（上）",
+        "#科普世界上最孤独的岛屿，岛上竟有中国人！（上）"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-29/7067437673052458276.json",
+      "processed_at": "2026-11-29T16:33:50+08:00"
+    },
+    "last_error": null
+  },
+  "7579547806977887507": {
+    "video_id": "7579547806977887507",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7579547806977887507",
+      "title": "在抖音记录美好生活20261129",
+      "publish_time": "2026-11-29T16:32:01+08:00",
+      "video_url": "https://www.douyin.com/video/7579547806977887507",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261129",
+      "text_hint": "在抖音记录美好生活20261129",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/cba45f94-858e-4705-b357-69b5a5075a3d",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7579547806977887507",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-11-29T16:30:54+08:00",
+    "last_seen_at": "2026-11-29T16:30:54+08:00",
+    "fetch_runs": [
+      "2026-11-29"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7527096811505650979": {
+    "video_id": "7527096811505650979",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "白天鹅爱分享",
+      "video_id": "7527096811505650979",
+      "title": "# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享",
+      "publish_time": "2025-07-15T08:20:02+08:00",
+      "video_url": "https://www.douyin.com/video/7527096811505650979",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ogv1udagbKg2PIQBNWlDUmnADidAHBriIE0Ts~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111299200&x-signature=njJfk%2F8dGGmSxqDJ9vcBQppz9gE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026112916313767B1B2D75417476D821C",
+      "like_count": 69,
+      "comment_count": 38,
+      "share_count": 14,
+      "collect_count": 31,
+      "description": "# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享",
+      "text_hint": "# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享",
+      "topic_tags": [
+        "号键",
+        "短视频创业",
+        "实用小技巧",
+        "知识分享",
+        "干货分享"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/70e89119beb1351228e38cb1ffa604e0/6b0c0e2a/video/cn/mps/realtime/v1/r/p/v0200fg10000d1qpqanog65m1l5it0q0/609315821e494dd2af8b8598a8a381b6/7438f045669dd03001a26cecb9c4ec35/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=454&bt=454&cs=0&ds=3&eid=64256&ft=InFJ3Y-5DyjNMRVQ9wCcFRXhd.Y6xneR3-ApQX&mime_type=video_mp4&qs=0&rc=OTQ2Ozs4ZWk1ZzxoNTg2M0BpMzNsb3A5cmRzNDMzNGkzM0BfNV5eNjU1XmExMS41LjYzYSNucTIuMmRrbm5hLS1kLS9zcw%3D%3D&btag=80000e00030000&codec=h264&cquery=100w_100B_100x_100z_100o&definition=720p&dy_q=1795941097&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7527096811505650979&l=2026112916313767B1B2D75417476D821C&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7527096811505650979.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7527096811505650979.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 273.982,
+      "raw_payload": {
+        "aweme_id": "7527096811505650979",
+        "author_uid": "1190147346930891",
+        "sec_uid": "MS4wLjABAAAAoyHww75MIRS83kFrNNINkmliGjvfZHY-_b-lBMwACZrvlFVLb7sD3LMrlxd4TnWi",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAoyHww75MIRS83kFrNNINkmliGjvfZHY-_b-lBMwACZrvlFVLb7sD3LMrlxd4TnWi"
+      }
+    },
+    "first_seen_at": "2026-11-29T16:30:54+08:00",
+    "last_seen_at": "2026-11-29T16:30:54+08:00",
+    "fetch_runs": [
+      "2026-11-29"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7527096811505650979.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7527096811505650979.mp3",
+      "source": "download",
+      "processed_at": "2026-11-29T16:32:22+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7527096811505650979",
+      "transcript_raw": "# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享补充信息：# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享关键词：号键、短视频创业、实用小技巧、知识分享、干货分享",
+      "transcript_clean": "# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享补充信息：# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享关键词：号键、短视频创业、实用小技巧、知识分享、干货分享",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-29/7527096811505650979.json",
+      "processed_at": "2026-11-29T16:33:49+08:00"
+    },
+    "analysis": {
+      "video_id": "7527096811505650979",
+      "summary": "白天鹅爱分享围绕“号键”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享。# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享补充信息：# 号键的六个妙用，很多你都没用过##号键 #短视频创业 #实用小技巧 #知识分享#干货分享关键词：号键、短视频创业、实用小技巧、知识分享、干货分享 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "号键为什么总是做不出来结果？",
+        "先把短视频创业想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕号键组织标题与开头。",
+        "用短视频创业和实用小技巧补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "号键",
+        "短视频创业",
+        "实用小技巧"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-29/7527096811505650979.json",
+      "processed_at": "2026-11-29T16:33:50+08:00"
+    },
+    "last_error": null
+  },
+  "7429220690231856441": {
+    "video_id": "7429220690231856441",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "徐导公关科学家",
+      "video_id": "7429220690231856441",
+      "title": "女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依",
+      "publish_time": "2024-10-24T14:10:55+08:00",
+      "video_url": "https://www.douyin.com/video/7429220690231856441",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUAwEi2bVxM3A5BhjX5ZZtPBYdVnc2HzNIiPO~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111299200&x-signature=j57HZhUURRhKxxNZtsyHkiNK85E%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202611291631404218D8FCED63AAC5E3A7",
+      "like_count": 295,
+      "comment_count": 90,
+      "share_count": 134,
+      "collect_count": 183,
+      "description": "女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依",
+      "text_hint": "女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依",
+      "topic_tags": [
+        "女性独立",
+        "男女情感",
+        "黄晓明叶珂",
+        "郭富城方媛",
+        "黄圣依"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/7bc6bb5ca0ac764a3b06dd5673138ed6/6b0c0de7/video/tos/cn/tos-cn-ve-15c000-ce/ooHxJxhARnwIrAPi3XGZiAtP2jVmMiznDBE2X/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2942&bt=2942&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wVcFRXhd.Y6xneR3-ApQX&mime_type=video_mp4&qs=0&rc=aDRmNTlpZjQzNGc0aDQzN0Bpam13d2o5cnB4djMzbGkzNEBgNi8wMTU2NWExMzA2XzBhYSMwX2pqMmQ0NGBgLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100B_100x_100z_100o_100w&dy_q=1795941100&feature_id=59cb2766d89ae6284516c6a254e9fb61&l=202611291631404218D8FCED63AAC5E3A7",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7429220690231856441.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7429220690231856441.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 203.499,
+      "raw_payload": {
+        "aweme_id": "7429220690231856441",
+        "author_uid": "376487441599459",
+        "sec_uid": "MS4wLjABAAAApdWAVAWIjmFka44sFu5_eDodTpnOYiLFrMq9dKcSW3E",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAApdWAVAWIjmFka44sFu5_eDodTpnOYiLFrMq9dKcSW3E"
+      }
+    },
+    "first_seen_at": "2026-11-29T16:30:54+08:00",
+    "last_seen_at": "2026-11-29T16:30:54+08:00",
+    "fetch_runs": [
+      "2026-11-29"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7429220690231856441.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7429220690231856441.mp3",
+      "source": "download",
+      "processed_at": "2026-11-29T16:33:02+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7429220690231856441",
+      "transcript_raw": "女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依补充信息：女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依关键词：女性独立、男女情感、黄晓明叶珂、郭富城方媛、黄圣依",
+      "transcript_clean": "女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依补充信息：女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依关键词：女性独立、男女情感、黄晓明叶珂、郭富城方媛、黄圣依",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-29/7429220690231856441.json",
+      "processed_at": "2026-11-29T16:33:49+08:00"
+    },
+    "analysis": {
+      "video_id": "7429220690231856441",
+      "summary": "徐导公关科学家围绕“女性独立”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依。女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依补充信息：女人画饼话术第二集：不上名媛班也能让男人变舔狗的方法！ #女性独立 #男女情感 #黄晓明叶珂 #郭富城方媛 #黄圣依关键词：女性独立、男女情感、黄晓明叶珂、郭富城方媛、黄圣依 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "女性独立为什么总是做不出来结果？",
+        "先把男女情感想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕女性独立组织标题与开头。",
+        "用男女情感和黄晓明叶珂补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "女性独立",
+        "男女情感",
+        "黄晓明叶珂"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-29/7429220690231856441.json",
+      "processed_at": "2026-11-29T16:33:50+08:00"
+    },
+    "last_error": null
+  },
+  "7198342991919009076": {
+    "video_id": "7198342991919009076",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7198342991919009076",
+      "title": "#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！",
+      "publish_time": "2023-02-10T02:07:00+08:00",
+      "video_url": "https://www.douyin.com/video/7198342991919009076",
+      "cover_url": "",
+      "like_count": 1432,
+      "comment_count": 351,
+      "share_count": 272,
+      "collect_count": 218,
+      "description": "#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！",
+      "text_hint": "#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！",
+      "topic_tags": [
+        "父母必看系列",
+        "幼儿教育",
+        "家长必看系列",
+        "幼儿园",
+        "日常唠嗑"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/a59be64b8cd5dfe12a39d276396a64df/6b0c0df7/video/tos/cn/tos-cn-ve-0015c800/ocOguhTOATZAaqNj9egBAHbY5DR7hC8LBfK5bn/?a=6383&br=1390&bt=1390&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100w_100B_100x_100z_100o&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1795941116&feature_id=f0150a16a324336cda5d6dd0b69ed299&ft=CZdgCYlIDyjNMRVQ9wTcFRXhd.Y6xneR3-ApQX&is_ssr=1&l=20261129163156D234E8CADBF50569BFD2&lr=all&mime_type=video_mp4&qs=0&rc=ZGkzOmY0NjM7ZDc8NmU4aUBpM3J1aGQ6Zm10aTMzNGkzM0A1Ml5jYGIwNjExYC5hLi8uYSNgMHBmcjRnYGZgLS1kLWFzcw%3D%3D&__vid=7198342991919009076",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7198342991919009076.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7198342991919009076.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7198342991919009076",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-11-29T16:30:54+08:00",
+    "last_seen_at": "2026-11-29T16:30:54+08:00",
+    "fetch_runs": [
+      "2026-11-29"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7198342991919009076.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-29/7198342991919009076.mp3",
+      "source": "download",
+      "processed_at": "2026-11-29T16:33:12+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7198342991919009076",
+      "transcript_raw": "#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！补充信息：#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！关键词：父母必看系列、幼儿教育、家长必看系列、幼儿园、日常唠嗑",
+      "transcript_clean": "#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！补充信息：#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！关键词：父母必看系列、幼儿教育、家长必看系列、幼儿园、日常唠嗑",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-29/7198342991919009076.json",
+      "processed_at": "2026-11-29T16:33:49+08:00"
+    },
+    "analysis": {
+      "video_id": "7198342991919009076",
+      "summary": "知雪围绕“父母必看系列”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！。#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！补充信息：#父母必看系列 #幼儿教育 #家长必看系列 #幼儿园 #日常唠嗑 如果你是大女人，你要看完这条视频！如果你是大女人的外表，小女人的内心，你更要看完！关键词：父母必看系列、幼儿教育、家长必看系列、幼儿园、日常唠嗑 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "父母必看系列为什么总是做不出来结果？",
+        "先把幼儿教育想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕父母必看系列组织标题与开头。",
+        "用幼儿教育和家长必看系列补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "父母必看系列",
+        "幼儿教育",
+        "家长必看系列"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-29/7198342991919009076.json",
+      "processed_at": "2026-11-29T16:33:50+08:00"
+    },
+    "last_error": null
   }
 }
