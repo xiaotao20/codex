@@ -80507,5 +80507,676 @@
       "processed_at": "2026-11-29T16:33:50+08:00"
     },
     "last_error": null
+  },
+  "7713534773013575561": {
+    "video_id": "7713534773013575561",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "我❤️依然",
+      "video_id": "7713534773013575561",
+      "title": "#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊",
+      "publish_time": "2026-11-29T18:14:26+08:00",
+      "video_url": "https://www.douyin.com/video/7713534773013575561",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/osnnWXoEfQI7FDwWATCQ7esFwfgOPFBaBD6CAV~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111389200&x-signature=IXj1wvrF0UAqGgBlpDEg57OI1xA%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261130174037A035269C872CCCD93390",
+      "like_count": 153,
+      "comment_count": 54,
+      "share_count": 26,
+      "collect_count": 53,
+      "description": "#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊",
+      "text_hint": "#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊",
+      "topic_tags": [
+        "学校红榜",
+        "密密麻麻的名字"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/2c2ca4d695fb983c12e2cc18cc1013cc/6b0d6f0f/video/tos/cn/tos-cn-ve-15/oE9DAI0GA3eEOQrLeps2CBAOgnXZoLRefhJoE0/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=3431&bt=3431&cs=0&ds=3&ft=CZdgCYlIDyjNMRVQ9wouN8Xhd.5QYvR03-ApQX&mime_type=video_mp4&qs=0&rc=O2g2O2Q2NzxpNGg2ZGRlOEBpandod205cjd5ZjMzNGkzM0BgYzRjMzEwXy4xYGAxMWNgYSNyaWZoMmQ0aDJhLS1kLWFzcw%3D%3D&btag=80000e00028000&cquery=100B_100x_100z_100o_100w&dy_q=1796031637&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261130174037A035269C872CCCD93390",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7713534773013575561.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7713534773013575561.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 74.791,
+      "raw_payload": {
+        "aweme_id": "7713534773013575561",
+        "author_uid": "109810835283",
+        "sec_uid": "MS4wLjABAAAAzwDemh-5Xm9Caf3LdZjGhpWY79RtDa32_hMBLER2fws",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAzwDemh-5Xm9Caf3LdZjGhpWY79RtDa32_hMBLER2fws"
+      }
+    },
+    "first_seen_at": "2026-11-30T17:40:15+08:00",
+    "last_seen_at": "2026-11-30T17:40:15+08:00",
+    "fetch_runs": [
+      "2026-11-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7713534773013575561.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7713534773013575561.mp3",
+      "source": "download",
+      "processed_at": "2026-11-30T17:41:53+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7713534773013575561",
+      "transcript_raw": "#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊补充信息：#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊关键词：学校红榜、密密麻麻的名字",
+      "transcript_clean": "#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊补充信息：#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊关键词：学校红榜、密密麻麻的名字",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-30/7713534773013575561.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "analysis": {
+      "video_id": "7713534773013575561",
+      "summary": "我❤️依然围绕“学校红榜”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊。#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊补充信息：#学校红榜 #密密麻麻的名字 ，孙子全年级412名加油✊关键词：学校红榜、密密麻麻的名字 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "学校红榜为什么总是做不出来结果？",
+        "先把密密麻麻的名字想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕学校红榜组织标题与开头。",
+        "用密密麻麻的名字和#密密麻麻的名字补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "学校红榜",
+        "密密麻麻的名字",
+        "#密密麻麻的名字"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-30/7713534773013575561.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "last_error": null
+  },
+  "7585880634665520394": {
+    "video_id": "7585880634665520394",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "鹅厂种草姬",
+      "video_id": "7585880634665520394",
+      "title": "赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖",
+      "publish_time": "2025-12-20T18:11:33+08:00",
+      "video_url": "https://www.douyin.com/video/7585880634665520394",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/e8438e5a43e000b7137159fcf75caa00~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111389200&x-signature=ysPmwqHkqtDXf92kp1yvGL0s%2FI0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202611301740401483489455A1D6F0D285",
+      "like_count": 16346,
+      "comment_count": 103,
+      "share_count": 436,
+      "collect_count": 645,
+      "description": "赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖",
+      "text_hint": "赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖",
+      "topic_tags": [
+        "星光大赏",
+        "金鹅荣誉",
+        "赵露思",
+        "赵露思许我耀眼造型获奖"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/614bd669adff33c088f82ed132c6a199/6b0d6f09/video/tos/cn/tos-cn-ve-15/ocJEgi0Qes1I0A1fGzaoNzTTPRMBABiXDooAcJ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1220&bt=1220&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wuuN8Xhd.5QYvR03-ApQX&mime_type=video_mp4&qs=0&rc=ODxkZDM4ZmY2aGU6NGQ4aEBpM2tuNm45cmU6ODMzNGkzM0A0NTMxYDAzNmMxL19fMTYvYSNhZnJoMmRzYDBhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796031640&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=202611301740401483489455A1D6F0D285",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7585880634665520394.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7585880634665520394.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 65.806,
+      "raw_payload": {
+        "aweme_id": "7585880634665520394",
+        "author_uid": "1093358854606696",
+        "sec_uid": "MS4wLjABAAAAN23HCQ_ppnM3FBSdvoX1PkFZCyS1twkpljfvEDtdk7EGDe_gFYGKrfm8Sov0Ynog",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAN23HCQ_ppnM3FBSdvoX1PkFZCyS1twkpljfvEDtdk7EGDe_gFYGKrfm8Sov0Ynog"
+      }
+    },
+    "first_seen_at": "2026-11-30T17:40:15+08:00",
+    "last_seen_at": "2026-11-30T17:40:15+08:00",
+    "fetch_runs": [
+      "2026-11-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7585880634665520394.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7585880634665520394.mp3",
+      "source": "download",
+      "processed_at": "2026-11-30T17:42:00+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7585880634665520394",
+      "transcript_raw": "赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖补充信息：赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖关键词：星光大赏、金鹅荣誉、赵露思、赵露思许我耀眼造型获奖",
+      "transcript_clean": "赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖补充信息：赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖关键词：星光大赏、金鹅荣誉、赵露思、赵露思许我耀眼造型获奖",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-30/7585880634665520394.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "analysis": {
+      "video_id": "7585880634665520394",
+      "summary": "鹅厂种草姬围绕“星光大赏”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖。赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖补充信息：赵露思获得年度造型奖 真就做一行行一行啊 #星光大赏 #金鹅荣誉 #赵露思 #赵露思许我耀眼造型获奖关键词：星光大赏、金鹅荣誉、赵露思、赵露思许我耀眼造型获奖 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "星光大赏为什么总是做不出来结果？",
+        "先把金鹅荣誉想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕星光大赏组织标题与开头。",
+        "用金鹅荣誉和赵露思补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "星光大赏",
+        "金鹅荣誉",
+        "赵露思"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-30/7585880634665520394.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "last_error": null
+  },
+  "7254723213849070903": {
+    "video_id": "7254723213849070903",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "路易.anchor",
+      "video_id": "7254723213849070903",
+      "title": "沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿",
+      "publish_time": "2023-07-12T08:31:25+08:00",
+      "video_url": "https://www.douyin.com/video/7254723213849070903",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8f2d6ba0604c9cbb8829ddf165896038~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111389200&x-signature=XAFhJ7Ulcopo4Bxr1dPqwwJqajQ%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261130174044046EAAD6FA3D7A1B0DBC",
+      "like_count": 7,
+      "comment_count": 2,
+      "share_count": 0,
+      "collect_count": 1,
+      "description": "沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿",
+      "text_hint": "沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿",
+      "topic_tags": [
+        "厦门",
+        "厦门旅游攻略",
+        "鼓浪屿"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/8aa2a1411bce0ca6eaae90f0e775af06/6b0d6fc6/video/tos/cn/tos-cn-ve-0015c800/oE2IaEYVAAPlBHIQ7fNKfJzCCSWnGhBYm5ceRu/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2712&bt=2712&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wduN8Xhd.5QYvR03-ApQX&mime_type=video_mp4&qs=1&rc=M2U5OmY3NjhmaTs7ZjQ4N0BpM2prbDs6Znl5bDMzNGkzM0BfMGJhMTQtNi4xYi0uYDA1YSMwZGcwcjQwNGpgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1796031644&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261130174044046EAAD6FA3D7A1B0DBC",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7254723213849070903.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7254723213849070903.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 250.404,
+      "raw_payload": {
+        "aweme_id": "7254723213849070903",
+        "author_uid": "60727282224",
+        "sec_uid": "MS4wLjABAAAAkwlL3iY-h9lewMxHX2CLF0derPhJaBwGHh8-UgeSHSw",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAkwlL3iY-h9lewMxHX2CLF0derPhJaBwGHh8-UgeSHSw"
+      }
+    },
+    "first_seen_at": "2026-11-30T17:40:15+08:00",
+    "last_seen_at": "2026-11-30T17:40:15+08:00",
+    "fetch_runs": [
+      "2026-11-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7254723213849070903.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7254723213849070903.mp3",
+      "source": "download",
+      "processed_at": "2026-11-30T17:45:30+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7254723213849070903",
+      "transcript_raw": "沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿补充信息：沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿关键词：厦门、厦门旅游攻略、鼓浪屿",
+      "transcript_clean": "沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿补充信息：沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿关键词：厦门、厦门旅游攻略、鼓浪屿",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-30/7254723213849070903.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "analysis": {
+      "video_id": "7254723213849070903",
+      "summary": "路易.anchor围绕“厦门”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿。沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿补充信息：沉浸在耳边音符的旋律，感受着沿海向晚的风，这里藏着自然惬意的生活。鹭岛漫游计划，Day3\n#厦门 #厦门旅游攻略 #鼓浪屿关键词：厦门、厦门旅游攻略、鼓浪屿 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "厦门为什么总是做不出来结果？",
+        "先把厦门旅游攻略想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕厦门组织标题与开头。",
+        "用厦门旅游攻略和鼓浪屿补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "厦门",
+        "厦门旅游攻略",
+        "鼓浪屿"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-30/7254723213849070903.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "last_error": null
+  },
+  "7256047020358569277": {
+    "video_id": "7256047020358569277",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "新视野号出发",
+      "video_id": "7256047020358569277",
+      "title": "冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉",
+      "publish_time": "2023-07-15T22:09:05+08:00",
+      "video_url": "https://www.douyin.com/video/7256047020358569277",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/22934bf371036959a0f985168bc7aca1~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111389200&x-signature=dSDZPWO4aNT531xT3Gv8N%2FbM0xk%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202611301740473E7B5E2ED16277F3AC4C",
+      "like_count": 112,
+      "comment_count": 8,
+      "share_count": 0,
+      "collect_count": 4,
+      "description": "冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉",
+      "text_hint": "冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/ed2e7f57e9d1112b2f2d63ab21ef341a/6b0d70ea/video/tos/cn/tos-cn-ve-15/ocuSXA0usQvPgLHiKSqGQvISBTEZgitoOAgAI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=3615&bt=3615&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wvuN8Xhd.5QYvR03-ApQX&mime_type=video_mp4&qs=1&rc=ZThlZGRpNTk2aDloPDU0ZUBpM2lwN245cjNkbDMzNGkzM0BjYF9jMF8tXy4xLjJjMzAzYSMwcWk1MmRrZW1gLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100D_100J_100o&dy_q=1796031647&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202611301740473E7B5E2ED16277F3AC4C",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7256047020358569277.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7256047020358569277.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 539.238,
+      "raw_payload": {
+        "aweme_id": "7256047020358569277",
+        "author_uid": "1657698235194812",
+        "sec_uid": "MS4wLjABAAAAM2DrvG6Bgcqzoa_D7vv5z_n9a-IRQh5LRHudPDxskcv7WGPOeR6ku-KYjBLtn4dT",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAM2DrvG6Bgcqzoa_D7vv5z_n9a-IRQh5LRHudPDxskcv7WGPOeR6ku-KYjBLtn4dT"
+      }
+    },
+    "first_seen_at": "2026-11-30T17:40:15+08:00",
+    "last_seen_at": "2026-11-30T17:40:15+08:00",
+    "fetch_runs": [
+      "2026-11-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7256047020358569277.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7256047020358569277.mp3",
+      "source": "download",
+      "processed_at": "2026-11-30T17:44:46+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7256047020358569277",
+      "transcript_raw": "冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉补充信息：冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉",
+      "transcript_clean": "冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉补充信息：冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-30/7256047020358569277.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "analysis": {
+      "video_id": "7256047020358569277",
+      "summary": "新视野号出发围绕“冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉补充信息：冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉。冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉补充信息：冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉补充信息：冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉补充信息：冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉补充信息：冬子爬山登顶巍宝山,玩累了直接把房车停山上睡觉",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-30/7256047020358569277.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "last_error": null
+  },
+  "7297156863873895731": {
+    "video_id": "7297156863873895731",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7297156863873895731",
+      "title": "术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级",
+      "publish_time": "2023-11-03T08:55:00+08:00",
+      "video_url": "https://www.douyin.com/video/7297156863873895731",
+      "cover_url": "",
+      "like_count": 55,
+      "comment_count": 25,
+      "share_count": 5,
+      "collect_count": 2,
+      "description": "术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级",
+      "text_hint": "术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级",
+      "topic_tags": [
+        "汽车",
+        "二手车",
+        "撸车日常",
+        "抖音汽车",
+        "奔驰s级"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/991ff4638446284322802412fbb29f5a/6b0d6fa5/video/tos/cn/tos-cn-ve-0015c800/oY8AdqyEHYXzkBijgqDrlthKfAAewQoMngE9bI/?a=6383&br=1133&bt=1133&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100w_100B_100x_100z_100o&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1796031663&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9wZuN8Xhd.5QYvR03-ApQX&is_ssr=1&l=20261130174102EBDE8A55654EB5EA48DE&lr=all&mime_type=video_mp4&qs=12&rc=Zzk8NTdpOzQ3MzpkN2VkZUBpM3E7cGY6Zm9lbzMzNGkzM0AxMGFeMmFeX2MxMmM0NV5iYSNkNTFycjRfXi9gLS1kLTBzcw%3D%3D&__vid=7297156863873895731",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7297156863873895731.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7297156863873895731.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7297156863873895731",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-11-30T17:40:15+08:00",
+    "last_seen_at": "2026-11-30T17:40:15+08:00",
+    "fetch_runs": [
+      "2026-11-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7297156863873895731.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7297156863873895731.mp3",
+      "source": "download",
+      "processed_at": "2026-11-30T17:42:37+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7297156863873895731",
+      "transcript_raw": "术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级补充信息：术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级关键词：汽车、二手车、撸车日常、抖音汽车、奔驰s级",
+      "transcript_clean": "术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级补充信息：术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级关键词：汽车、二手车、撸车日常、抖音汽车、奔驰s级",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-30/7297156863873895731.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "analysis": {
+      "video_id": "7297156863873895731",
+      "summary": "知雪围绕“汽车”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级。术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级补充信息：术业有专攻，永远不要拿自己的爱好挑战别人的饭碗，你听到的不一定是真的，多感受才是最真的#汽车 #二手车 #撸车日常 #抖音汽车 #奔驰s级关键词：汽车、二手车、撸车日常、抖音汽车、奔驰s级 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "汽车为什么总是做不出来结果？",
+        "先把二手车想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕汽车组织标题与开头。",
+        "用二手车和撸车日常补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "汽车",
+        "二手车",
+        "撸车日常"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-30/7297156863873895731.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "last_error": null
+  },
+  "7176975406615039265": {
+    "video_id": "7176975406615039265",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "✿᭄守寡十年 a handsome ma",
+      "video_id": "7176975406615039265",
+      "title": "山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐",
+      "publish_time": "2022-12-14T20:10:09+08:00",
+      "video_url": "https://www.douyin.com/video/7176975406615039265",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a4f52b887653a143ee18ecaa56f5cb26~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111389200&x-signature=t3uHd7ibH9sUrrakAX%2B0ZRC7k%2B4%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261130174111C9BFC7B817C0E6D5F1AC",
+      "like_count": 70,
+      "comment_count": 7,
+      "share_count": 21,
+      "collect_count": 19,
+      "description": "山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐",
+      "text_hint": "山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐",
+      "topic_tags": [
+        "希望我的作品给您带来最美的回忆与快乐",
+        "热门音乐🔥",
+        "人美歌甜",
+        "音乐"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/b69dbe9465e62937c8099a3927eda397/6b0d6fb4/video/tos/cn/tos-cn-ve-15/owDgFfAb7HDkJGBfCtnmFl83reCMAAQhVv9RRB/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2090&bt=2090&cs=0&ds=3&ft=CZdgCYlIDyjNMRVQ9wJuN8Xhd.5QYvR03-ApQX&mime_type=video_mp4&qs=0&rc=OWYzZGY2NWQ6Nzs1OzZpPEBpM3Jnbjc6Zml1aDMzNGkzM0BeLzYzL19iNS4xXmJjYDJeYSMtL18vcjRvbWBgLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1796031671&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261130174111C9BFC7B817C0E6D5F1AC",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7176975406615039265.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7176975406615039265.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 205.434,
+      "raw_payload": {
+        "aweme_id": "7176975406615039265",
+        "author_uid": "96162194698",
+        "sec_uid": "MS4wLjABAAAAwjq3yFwZs2talpEeUhDTbEu_8D8td-W7YjP5YqxyTsE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAwjq3yFwZs2talpEeUhDTbEu_8D8td-W7YjP5YqxyTsE"
+      }
+    },
+    "first_seen_at": "2026-11-30T17:40:15+08:00",
+    "last_seen_at": "2026-11-30T17:40:15+08:00",
+    "fetch_runs": [
+      "2026-11-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7176975406615039265.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7176975406615039265.mp3",
+      "source": "download",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7176975406615039265",
+      "transcript_raw": "山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐补充信息：山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐关键词：希望我的作品给您带来最美的回忆与快乐、热门音乐🔥、人美歌甜、音乐",
+      "transcript_clean": "山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐补充信息：山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐关键词：希望我的作品给您带来最美的回忆与快乐、热门音乐🔥、人美歌甜、音乐",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-30/7176975406615039265.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "analysis": {
+      "video_id": "7176975406615039265",
+      "summary": "✿᭄守寡十年 a handsome ma围绕“希望我的作品给您带来最美的回忆与快乐”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐。山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐补充信息：山口百惠的歌曲中文谢谢你日文《ありがとうあなた》演唱武田华恋#希望我的作品给您带来最美的回忆与快乐 #热门音乐🔥 #人美歌甜 #音乐关键词：希望我的作品给您带来最美的回忆与快乐、热门音乐🔥、人美歌甜、音乐 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "希望我的作品给您带来最美的回忆与快乐为什么总是做不出来结果？",
+        "先把热门音乐🔥想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕希望我的作品给您带来最美的回忆与快乐组织标题与开头。",
+        "用热门音乐🔥和人美歌甜补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "希望我的作品给您带来最美的回忆与快乐",
+        "热门音乐🔥",
+        "人美歌甜"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-30/7176975406615039265.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "last_error": null
+  },
+  "7519352156790754575": {
+    "video_id": "7519352156790754575",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "最强NBA满师傅（技术教学）",
+      "video_id": "7519352156790754575",
+      "title": "总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游",
+      "publish_time": "2025-06-24T11:26:50+08:00",
+      "video_url": "https://www.douyin.com/video/7519352156790754575",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a549d0d79a55cfa710e615d840738752~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111389200&x-signature=vwGYeN7J1Ws6y%2BKsHbypBP9bESE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026113017411466EE44B60E7BB06DBC9B",
+      "like_count": 586,
+      "comment_count": 198,
+      "share_count": 180,
+      "collect_count": 84,
+      "description": "总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游",
+      "text_hint": "总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游",
+      "topic_tags": [
+        "最强nba",
+        "最强nba满师傅",
+        "步行者",
+        "雷霆队",
+        "易手游"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/c8648d52caceac58fe971fab190a446c/6b0d6f9e/video/tos/cn/tos-cn-ve-0015c800/oAWKbpBGIiA1E7BLsQiDlLAaA4QAfeda0oZ1gz/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1209&bt=1209&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9w-uN8Xhd.5QYvR03-ApQX&mime_type=video_mp4&qs=0&rc=ZjQ6OWc4NjM2OWRoOmk6OUBpM21uZHI5cjY0NDMzNGkzM0A2LTRfLjYtX2IxLWExMjQvYSNqaTBfMmRjaWFhLS1kLTBzcw%3D%3D&btag=40000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1796031674&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=2026113017411466EE44B60E7BB06DBC9B",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7519352156790754575.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7519352156790754575.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 180.067,
+      "raw_payload": {
+        "aweme_id": "7519352156790754575",
+        "author_uid": "4222559229317735",
+        "sec_uid": "MS4wLjABAAAAOOCBnBfxnBg5wHvzHEMvtF6_iM2rjGZq9EeImIRxjK_m2WKJS5TjFL__xmhH9hak",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAOOCBnBfxnBg5wHvzHEMvtF6_iM2rjGZq9EeImIRxjK_m2WKJS5TjFL__xmhH9hak"
+      }
+    },
+    "first_seen_at": "2026-11-30T17:40:15+08:00",
+    "last_seen_at": "2026-11-30T17:40:15+08:00",
+    "fetch_runs": [
+      "2026-11-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7519352156790754575.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-11-30/7519352156790754575.mp3",
+      "source": "download",
+      "processed_at": "2026-11-30T17:42:23+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7519352156790754575",
+      "transcript_raw": "总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游补充信息：总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游关键词：最强nba、最强nba满师傅、步行者、雷霆队、易手游",
+      "transcript_clean": "总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游补充信息：总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游关键词：最强nba、最强nba满师傅、步行者、雷霆队、易手游",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-11-30/7519352156790754575.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "analysis": {
+      "video_id": "7519352156790754575",
+      "summary": "最强NBA满师傅（技术教学）围绕“最强nba”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游。总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游补充信息：总决赛活动速通攻略 #最强nba #最强nba满师傅 #步行者 #雷霆队 #易手游关键词：最强nba、最强nba满师傅、步行者、雷霆队、易手游 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "最强nba为什么总是做不出来结果？",
+        "先把最强nba满师傅想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕最强nba组织标题与开头。",
+        "用最强nba满师傅和步行者补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "最强nba",
+        "最强nba满师傅",
+        "步行者"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-11-30/7519352156790754575.json",
+      "processed_at": "2026-11-30T17:45:53+08:00"
+    },
+    "last_error": null
+  },
+  "7367316093506964772": {
+    "video_id": "7367316093506964772",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7367316093506964772",
+      "title": "贾东普钓鱼技巧#钓鱼的乐趣只有钓鱼人懂 #钓鱼技巧 #黑坑盘老板 @抖音来客官方助推官",
+      "publish_time": "2024-05-10T10:29:00+08:00",
+      "video_url": "https://www.douyin.com/video/7367316093506964772",
+      "cover_url": "",
+      "like_count": 115,
+      "comment_count": 32,
+      "share_count": 17,
+      "collect_count": 11,
+      "description": "贾东普钓鱼技巧#钓鱼的乐趣只有钓鱼人懂 #钓鱼技巧 #黑坑盘老板 @抖音来客官方助推官",
+      "text_hint": "贾东普钓鱼技巧#钓鱼的乐趣只有钓鱼人懂 #钓鱼技巧 #黑坑盘老板 @抖音来客官方助推官",
+      "topic_tags": [
+        "钓鱼的乐趣只有钓鱼人懂",
+        "钓鱼技巧",
+        "黑坑盘老板"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/b791b7ce-4e3f-4638-950f-f022abc2d7fc",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7367316093506964772",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-11-30T17:40:15+08:00",
+    "last_seen_at": "2026-11-30T17:40:15+08:00",
+    "fetch_runs": [
+      "2026-11-30"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
   }
 }
