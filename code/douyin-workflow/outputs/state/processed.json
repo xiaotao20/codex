@@ -81755,5 +81755,317 @@
       "processed_at": "2026-12-02T01:15:10+08:00"
     },
     "last_error": null
+  },
+  "7662647161586339112": {
+    "video_id": "7662647161586339112",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7662647161586339112",
+      "title": "目标博主 1 视频 7662647161586339112",
+      "publish_time": "2026-12-03T06:37:40+08:00",
+      "video_url": "https://www.douyin.com/video/7662647161586339112",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/55a54a38-1466-4bc2-9c3a-1f3ff0eb7fa8",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7662647161586339112",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-03T06:34:56+08:00",
+    "last_seen_at": "2026-12-03T06:34:56+08:00",
+    "fetch_runs": [
+      "2026-12-03"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7248942144986172709": {
+    "video_id": "7248942144986172709",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7248942144986172709",
+      "title": "目标博主 1 视频 7248942144986172709",
+      "publish_time": "2026-12-03T06:37:40+08:00",
+      "video_url": "https://www.douyin.com/video/7248942144986172709",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/fd139327-7eca-4d00-bed1-d365731dd5f2",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7248942144986172709",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-03T06:34:56+08:00",
+    "last_seen_at": "2026-12-03T06:34:56+08:00",
+    "fetch_runs": [
+      "2026-12-03"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7237805905104866616": {
+    "video_id": "7237805905104866616",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7237805905104866616",
+      "title": "目标博主 1 视频 7237805905104866616",
+      "publish_time": "2026-12-03T06:37:40+08:00",
+      "video_url": "https://www.douyin.com/video/7237805905104866616",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/4fb6def4-7f45-4ffa-9e40-dc49776f34ef",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7237805905104866616",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-03T06:34:56+08:00",
+    "last_seen_at": "2026-12-03T06:34:56+08:00",
+    "fetch_runs": [
+      "2026-12-03"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7530262377229552939": {
+    "video_id": "7530262377229552939",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7530262377229552939",
+      "title": "一个很变态...但能把五十音焊进脑子里的邪修方法！ #日语 #学日语 #日语学习 #五十音 #日语网课",
+      "publish_time": "2025-07-23T13:04:00+08:00",
+      "video_url": "https://www.douyin.com/video/7530262377229552939",
+      "cover_url": "",
+      "like_count": 92,
+      "comment_count": 9,
+      "share_count": 37,
+      "collect_count": 6,
+      "description": "一个很变态...但能把五十音焊进脑子里的邪修方法！ #日语 #学日语 #日语学习 #五十音 #日语网课",
+      "text_hint": "一个很变态...但能把五十音焊进脑子里的邪修方法！ #日语 #学日语 #日语学习 #五十音 #日语网课",
+      "topic_tags": [
+        "日语",
+        "学日语",
+        "日语学习",
+        "五十音",
+        "日语网课"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v26-webf.douyinvod.com/7ccbe75fe3bf0d35ca23dae58dc37aa2/6b10c938/video/tos/cn/tos-cn-ve-0015c800/ogc2HAQeNefnHAIGDlDf4JAgM8A1WCAAVEoi2R/?a=6383&br=308&bt=308&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100H_100K_100o_100w_100B&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1796250993&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=4rzAgkIKDyjNNRVQ9w2qXGXhd.PpnP103-ApQX&is_ssr=1&l=20261203063633F6C6D5821722B9393D89&lr=all&mime_type=video_mp4&qs=1&rc=PDZnNGloOWZkOGY7PGY0OkBpampneGo5cmlnNTMzNGkzM0BjYjEwXmIyNmExMGFiYDI0YSMwXl5zMmRzZC1hLS1kLS9zcw%3D%3D&__vid=7530262377229552939",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7530262377229552939",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-03T06:34:56+08:00",
+    "last_seen_at": "2026-12-03T06:34:56+08:00",
+    "fetch_runs": [
+      "2026-12-03"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7537100757201882402": {
+    "video_id": "7537100757201882402",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7537100757201882402",
+      "title": "目标博主 1 视频 7537100757201882402",
+      "publish_time": "2026-12-03T06:37:40+08:00",
+      "video_url": "https://www.douyin.com/video/7537100757201882402",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/77afb803-05f6-4a85-bf38-04bf17e1e390",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7537100757201882402",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-03T06:34:56+08:00",
+    "last_seen_at": "2026-12-03T06:34:56+08:00",
+    "fetch_runs": [
+      "2026-12-03"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7326205416826850579": {
+    "video_id": "7326205416826850579",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7326205416826850579",
+      "title": "目标博主 1 视频 7326205416826850579",
+      "publish_time": "2026-12-03T06:37:40+08:00",
+      "video_url": "https://www.douyin.com/video/7326205416826850579",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/ba6cf295-63ab-43d6-979c-e772e0beb802",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7326205416826850579",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-03T06:34:56+08:00",
+    "last_seen_at": "2026-12-03T06:34:56+08:00",
+    "fetch_runs": [
+      "2026-12-03"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7481928871303056640": {
+    "video_id": "7481928871303056640",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7481928871303056640",
+      "title": "格查尔全剧情【二周目01超梦和梦幻】 #精灵宝可梦 #口袋妖怪#格查尔 #游戏攻略",
+      "publish_time": "2025-03-15T07:09:00+08:00",
+      "video_url": "https://www.douyin.com/video/7481928871303056640",
+      "cover_url": "",
+      "like_count": 4909,
+      "comment_count": 278,
+      "share_count": 1719,
+      "collect_count": 348,
+      "description": "格查尔全剧情【二周目01超梦和梦幻】 #精灵宝可梦 #口袋妖怪#格查尔 #游戏攻略",
+      "text_hint": "格查尔全剧情【二周目01超梦和梦幻】 #精灵宝可梦 #口袋妖怪#格查尔 #游戏攻略",
+      "topic_tags": [
+        "精灵宝可梦",
+        "口袋妖怪",
+        "格查尔",
+        "游戏攻略"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v26-webf.douyinvod.com/0e95a7d0e06ad06d6c3535ad81c2e363/6b10c8a4/video/tos/cn/tos-cn-ve-15c001-alinc2/oQXTQV2IkFQiq0YPABgI7KzLVefyDuBaBGeCAr/?a=6383&br=1083&bt=1083&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100B_100H_100K_100o_100w&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1796251055&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=4rzAgkIKDyjNNRVQ9wZ8XGXhd.PpnP103-ApQX&is_ssr=1&l=202612030637349E132EDB200A564C99EF&lr=all&mime_type=video_mp4&qs=1&rc=ZGY5Zzk3ZmRpNDs8ZDplZkBpanJtOm85cmpseTMzNGkzM0BfXl81Y14zNmExYWA2MV82YSNraTNsMmRrYV5gLS1kLWFzcw%3D%3D&__vid=7481928871303056640",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7481928871303056640",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-03T06:34:56+08:00",
+    "last_seen_at": "2026-12-03T06:34:56+08:00",
+    "fetch_runs": [
+      "2026-12-03"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
   }
 }
