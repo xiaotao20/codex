@@ -82067,5 +82067,544 @@
     "transcript": null,
     "analysis": null,
     "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7603038873941314857": {
+    "video_id": "7603038873941314857",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "牛排大王",
+      "video_id": "7603038873941314857",
+      "title": "你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏",
+      "publish_time": "2026-02-05T11:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7603038873941314857",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/b3fa7bb0ded8a4b7d61f817816420144~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111706000&x-signature=hNOMopIUSa6NTSqDfIza0pxhvdE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261204095452A84F7A6C0D151E8112D6",
+      "like_count": 163389,
+      "comment_count": 11732,
+      "share_count": 14450,
+      "collect_count": 9080,
+      "description": "你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏",
+      "text_hint": "你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏",
+      "topic_tags": [
+        "我的世界",
+        "抖音acg新春会",
+        "我的世界为你而建",
+        "游戏破壁计划",
+        "宁夏"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/eb0a4951e5e80406ba9e4fb514007b45/6b1247af/video/tos/cn/tos-cn-ve-15/o4ICeE7BIBAeME2EQT6AjL1UaCLYeDBGtiVpN4/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2073&bt=2073&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wVq3GXhd.JJ.EN03-ApQX&mime_type=video_mp4&qs=0&rc=ZTU4ZzRmOTRlZDQ3PGkzNEBpanh2cHg5cjhwOTMzNGkzM0AtYzQtMDMxX2IxXzU0Xy0yYSMyaDQzMmQ0ai5hLS1kLWFzcw%3D%3D&btag=80000e00010000&cquery=100B_100H_100K_100o_100w&dy_q=1796349292&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=20261204095452A84F7A6C0D151E8112D6",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7603038873941314857.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7603038873941314857.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 19.436,
+      "raw_payload": {
+        "aweme_id": "7603038873941314857",
+        "author_uid": "292939105058523",
+        "sec_uid": "MS4wLjABAAAA7U8DgSURZyWKRMaBWabQAqbGwVNyY4eFpk_tDABSkHY",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA7U8DgSURZyWKRMaBWabQAqbGwVNyY4eFpk_tDABSkHY"
+      }
+    },
+    "first_seen_at": "2026-12-04T09:54:29+08:00",
+    "last_seen_at": "2026-12-04T09:54:29+08:00",
+    "fetch_runs": [
+      "2026-12-04"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7603038873941314857.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7603038873941314857.mp3",
+      "source": "download",
+      "processed_at": "2026-12-04T09:55:37+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7603038873941314857",
+      "transcript_raw": "你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏补充信息：你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏关键词：我的世界、抖音acg新春会、我的世界为你而建、游戏破壁计划、宁夏",
+      "transcript_clean": "你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏补充信息：你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏关键词：我的世界、抖音acg新春会、我的世界为你而建、游戏破壁计划、宁夏",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-04/7603038873941314857.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "analysis": {
+      "video_id": "7603038873941314857",
+      "summary": "牛排大王围绕“我的世界”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏。你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏补充信息：你说你是宁夏人，于是我把宁夏搬进了mc里 #我的世界 #抖音acg新春会 #我的世界为你而建 #游戏破壁计划 #宁夏关键词：我的世界、抖音acg新春会、我的世界为你而建、游戏破壁计划、宁夏 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "我的世界为什么总是做不出来结果？",
+        "先把抖音acg新春会想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕我的世界组织标题与开头。",
+        "用抖音acg新春会和我的世界为你而建补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "我的世界",
+        "抖音acg新春会",
+        "我的世界为你而建"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-04/7603038873941314857.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "last_error": null
+  },
+  "7358359108665330996": {
+    "video_id": "7358359108665330996",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "浑水报告",
+      "video_id": "7358359108665330996",
+      "title": "同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒",
+      "publish_time": "2024-04-16T16:37:30+08:00",
+      "video_url": "https://www.douyin.com/video/7358359108665330996",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/7b2115245037677396d72e2ffd6962b2~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111706000&x-signature=XChUjbccH%2FOQXlR4DP9E%2BBo8vHc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261204095455ED14D7DACF46386B3A97",
+      "like_count": 24590,
+      "comment_count": 503,
+      "share_count": 227,
+      "collect_count": 588,
+      "description": "同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒",
+      "text_hint": "同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒",
+      "topic_tags": [
+        "唐太宗家训",
+        "高校",
+        "民族企业",
+        "茅源窖池",
+        "风云酱父酒"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/b2550ccc5e37d6eb125dc128d1d88290/6b1248e3/video/tos/cn/tos-cn-ve-0015c800/ogAABsveMTmRbBvfLwnixgNyCHO9DF8guUmAg3/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=803&bt=803&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wZq3GXhd.JJ.EN03-ApQX&mime_type=video_mp4&qs=0&rc=MztoZzNpOmg4OTkzOjU3aUBpM3U5aTU6Zm01cjMzNGkzM0A2LTMxYS9hXmMxYl5jMTQtYSNwbGNucjRfL2NgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1796349295&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261204095455ED14D7DACF46386B3A97",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7358359108665330996.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7358359108665330996.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 324.686,
+      "raw_payload": {
+        "aweme_id": "7358359108665330996",
+        "author_uid": "59127593204",
+        "sec_uid": "MS4wLjABAAAAfPggMFHkpTe6ep1zwIpV01SMl9Gd1MUbEtYZLcVPjwE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAfPggMFHkpTe6ep1zwIpV01SMl9Gd1MUbEtYZLcVPjwE"
+      }
+    },
+    "first_seen_at": "2026-12-04T09:54:29+08:00",
+    "last_seen_at": "2026-12-04T09:54:29+08:00",
+    "fetch_runs": [
+      "2026-12-04"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7358359108665330996.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7358359108665330996.mp3",
+      "source": "download",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7358359108665330996",
+      "transcript_raw": "同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒补充信息：同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒关键词：唐太宗家训、高校、民族企业、茅源窖池、风云酱父酒",
+      "transcript_clean": "同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒补充信息：同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒关键词：唐太宗家训、高校、民族企业、茅源窖池、风云酱父酒",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-04/7358359108665330996.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "analysis": {
+      "video_id": "7358359108665330996",
+      "summary": "浑水报告围绕“唐太宗家训”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒。同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒补充信息：同样是资本力量，为何福耀大学能众望所归？ #唐太宗家训 #高校 #民族企业 #茅源窖池 #风云酱父酒关键词：唐太宗家训、高校、民族企业、茅源窖池、风云酱父酒 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "唐太宗家训为什么总是做不出来结果？",
+        "先把高校想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕唐太宗家训组织标题与开头。",
+        "用高校和民族企业补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "唐太宗家训",
+        "高校",
+        "民族企业"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-04/7358359108665330996.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "last_error": null
+  },
+  "7340404858266111271": {
+    "video_id": "7340404858266111271",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7340404858266111271",
+      "title": "在抖音记录美好生活20261204",
+      "publish_time": "2026-12-04T09:55:33+08:00",
+      "video_url": "https://www.douyin.com/video/7340404858266111271",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261204",
+      "text_hint": "在抖音记录美好生活20261204",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/4e0ea87e-004b-4931-ae48-a64b5cf96b0a",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7340404858266111271",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-04T09:54:29+08:00",
+    "last_seen_at": "2026-12-04T09:54:29+08:00",
+    "fetch_runs": [
+      "2026-12-04"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7539004118440152377": {
+    "video_id": "7539004118440152377",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7539004118440152377",
+      "title": "#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛",
+      "publish_time": "2025-08-16T02:26:00+08:00",
+      "video_url": "https://www.douyin.com/video/7539004118440152377",
+      "cover_url": "",
+      "like_count": 43,
+      "comment_count": 5,
+      "share_count": 1,
+      "collect_count": 0,
+      "description": "#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛",
+      "text_hint": "#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛",
+      "topic_tags": [
+        "盘锦本田专修",
+        "第一视角",
+        "修车",
+        "雅阁",
+        "奥德赛"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/aeb33fe97d6642399c0384b37398ec01/6b1248ad/video/tos/cn/tos-cn-ve-15c000-ce/o8Jh2ReCNqrEBqF7EAIgYQA8E8gf8RhfYkPQuD/?a=6383&br=895&bt=895&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100z_100o_100w_100B_100x&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1796349317&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9wt83GXhd.JJ.EN03-ApQX&is_ssr=1&l=20261204095517DCB2A224361257ECA565&lr=all&mime_type=video_mp4&qs=12&rc=Ozk7OWQzNWc0OjxoZ2ZkZEBpMzM8Zmo5cm54NTMzbGkzNEBfLzFeMy81XjQxMTRfXmI2YSNjXjFnMmRjaWNhLS1kLWJzcw%3D%3D&__vid=7539004118440152377",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7539004118440152377.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7539004118440152377.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7539004118440152377",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-04T09:54:29+08:00",
+    "last_seen_at": "2026-12-04T09:54:29+08:00",
+    "fetch_runs": [
+      "2026-12-04"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7539004118440152377.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7539004118440152377.mp3",
+      "source": "download",
+      "processed_at": "2026-12-04T09:55:44+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7539004118440152377",
+      "transcript_raw": "#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛补充信息：#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛关键词：盘锦本田专修、第一视角、修车、雅阁、奥德赛",
+      "transcript_clean": "#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛补充信息：#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛关键词：盘锦本田专修、第一视角、修车、雅阁、奥德赛",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-04/7539004118440152377.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "analysis": {
+      "video_id": "7539004118440152377",
+      "summary": "知雪围绕“盘锦本田专修”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛。#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛补充信息：#盘锦本田专修 小维保日常#第一视角 #修车 #雅阁 #奥德赛关键词：盘锦本田专修、第一视角、修车、雅阁、奥德赛 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "盘锦本田专修为什么总是做不出来结果？",
+        "先把第一视角想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕盘锦本田专修组织标题与开头。",
+        "用第一视角和修车补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "盘锦本田专修",
+        "第一视角",
+        "修车"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-04/7539004118440152377.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "last_error": null
+  },
+  "7438198023659769139": {
+    "video_id": "7438198023659769139",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "七彩金孔雀 婷婷",
+      "video_id": "7438198023659769139",
+      "title": "#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷",
+      "publish_time": "2024-11-17T18:47:32+08:00",
+      "video_url": "https://www.douyin.com/video/7438198023659769139",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/3fb9a73fa0e37f99015f417635857b3a~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111706000&x-signature=RaYQ40q0gj16FuK%2FMfaAjh91SzU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026120409552497C644D434D5D1DBA2A9",
+      "like_count": 145,
+      "comment_count": 82,
+      "share_count": 4,
+      "collect_count": 10,
+      "description": "#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷",
+      "text_hint": "#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷",
+      "topic_tags": [
+        "刀妹梓莀",
+        "演出现场视频",
+        "七彩金孔雀婷婷",
+        "抖音音乐分享人"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/cd5ff51190c48e1099c009710d8eee47/6b124885/video/cn/mps/realtime/v1/r/p/v0200fg10000csssghnog65nrbro61kg/34d8d33f86104ceeaf9ece184fc2873c/506d58ed5fef720129dd2469fd6d5f13/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=3173&bt=3173&cs=0&ds=3&eid=64256&ft=InFJ3Y-5DyjNMRVQ9wn83GXhd.JJ.EN03-ApQX&mime_type=video_mp4&qs=0&rc=Zjo1aTtoaGloZjM5aTY7N0BpajRyZXE5cmt2djMzNGkzM0AwNWAxLmA2XmIxLjUwYWEwYSNoM29vMmRrZHBgLS1kLS9zcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100w_100B_100x_100z_100o&definition=720p&dy_q=1796349324&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7438198023659769139&l=2026120409552497C644D434D5D1DBA2A9&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7438198023659769139.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7438198023659769139.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 201.619,
+      "raw_payload": {
+        "aweme_id": "7438198023659769139",
+        "author_uid": "2878976355741699",
+        "sec_uid": "MS4wLjABAAAAnDV0ZKbp0m3CbytQfzM8I_GebLqjTgd81QO_qDorPYmYkAHFNasbt9iDoDTQYFPl",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAnDV0ZKbp0m3CbytQfzM8I_GebLqjTgd81QO_qDorPYmYkAHFNasbt9iDoDTQYFPl"
+      }
+    },
+    "first_seen_at": "2026-12-04T09:54:29+08:00",
+    "last_seen_at": "2026-12-04T09:54:29+08:00",
+    "fetch_runs": [
+      "2026-12-04"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7438198023659769139.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7438198023659769139.mp3",
+      "source": "download",
+      "processed_at": "2026-12-04T09:56:27+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7438198023659769139",
+      "transcript_raw": "#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷补充信息：#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷关键词：刀妹梓莀、演出现场视频、七彩金孔雀婷婷、抖音音乐分享人",
+      "transcript_clean": "#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷补充信息：#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷关键词：刀妹梓莀、演出现场视频、七彩金孔雀婷婷、抖音音乐分享人",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-04/7438198023659769139.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "analysis": {
+      "video_id": "7438198023659769139",
+      "summary": "七彩金孔雀 婷婷围绕“刀妹梓莀”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷。#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷补充信息：#刀妹梓莀 演唱东北腔歌曲《争什么争》好听又有趣#演出现场视频#抖音音乐分享人 #七彩金孔雀婷婷关键词：刀妹梓莀、演出现场视频、七彩金孔雀婷婷、抖音音乐分享人 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "刀妹梓莀为什么总是做不出来结果？",
+        "先把演出现场视频想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕刀妹梓莀组织标题与开头。",
+        "用演出现场视频和七彩金孔雀婷婷补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "刀妹梓莀",
+        "演出现场视频",
+        "七彩金孔雀婷婷"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-04/7438198023659769139.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "last_error": null
+  },
+  "7408714146952400154": {
+    "video_id": "7408714146952400154",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "小何弯弯（烟熏腊肉）",
+      "video_id": "7408714146952400154",
+      "title": "没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活",
+      "publish_time": "2024-08-30T07:55:13+08:00",
+      "video_url": "https://www.douyin.com/video/7408714146952400154",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/9a1784f9a9cc667275e02ec70b958d8f~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111706000&x-signature=kEMeKo4apmVAJxO5Aw%2BSOqIhA9A%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612040955260856EF64B5ED11561977",
+      "like_count": 335,
+      "comment_count": 85,
+      "share_count": 18,
+      "collect_count": 11,
+      "description": "没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活",
+      "text_hint": "没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活",
+      "topic_tags": [
+        "农村美食",
+        "洋芋粉凉粉",
+        "分享家乡美食",
+        "我的农村生活"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/ab0d8cc1aa1a337a66c0205c6edb3bd6/6b124895/video/tos/cn/tos-cn-ve-0015c800/oU9BiFACRVSfnj0RhmXkANNROlIAE5ieDQOjEg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=4629&bt=4629&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wx83GXhd.JJ.EN03-ApQX&mime_type=video_mp4&qs=0&rc=Nzk1ZGk8ZWhlZjgzNWg8PEBpajZ0ZGs5cjdqdTMzNGkzM0AtLl8zNWAxNTUxMWItY19jYSMzMmtoMmRrZTVgLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1796349326&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=202612040955260856EF64B5ED11561977",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7408714146952400154.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7408714146952400154.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 215.167,
+      "raw_payload": {
+        "aweme_id": "7408714146952400154",
+        "author_uid": "82285070356",
+        "sec_uid": "MS4wLjABAAAAqScETDrq1k4ZRo2Pc05H8Azs78vSHG6RDvsXOdvDgfE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAqScETDrq1k4ZRo2Pc05H8Azs78vSHG6RDvsXOdvDgfE"
+      }
+    },
+    "first_seen_at": "2026-12-04T09:54:29+08:00",
+    "last_seen_at": "2026-12-04T09:54:29+08:00",
+    "fetch_runs": [
+      "2026-12-04"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7408714146952400154.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-04/7408714146952400154.mp3",
+      "source": "download",
+      "processed_at": "2026-12-04T09:57:33+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7408714146952400154",
+      "transcript_raw": "没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活补充信息：没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活关键词：农村美食、洋芋粉凉粉、分享家乡美食、我的农村生活",
+      "transcript_clean": "没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活补充信息：没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活关键词：农村美食、洋芋粉凉粉、分享家乡美食、我的农村生活",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-04/7408714146952400154.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "analysis": {
+      "video_id": "7408714146952400154",
+      "summary": "小何弯弯（烟熏腊肉）围绕“农村美食”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活。没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活补充信息：没有凉皮，那就弄个洋芋粉凉粉来代替#农村美食  #洋芋粉凉粉 #分享家乡美食 #我的农村生活关键词：农村美食、洋芋粉凉粉、分享家乡美食、我的农村生活 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "农村美食为什么总是做不出来结果？",
+        "先把洋芋粉凉粉想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕农村美食组织标题与开头。",
+        "用洋芋粉凉粉和分享家乡美食补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "农村美食",
+        "洋芋粉凉粉",
+        "分享家乡美食"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-04/7408714146952400154.json",
+      "processed_at": "2026-12-04T09:57:50+08:00"
+    },
+    "last_error": null
+  },
+  "7522699875554495802": {
+    "video_id": "7522699875554495802",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7522699875554495802",
+      "title": "在抖音记录美好生活20261204",
+      "publish_time": "2026-12-04T09:55:33+08:00",
+      "video_url": "https://www.douyin.com/video/7522699875554495802",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261204",
+      "text_hint": "在抖音记录美好生活20261204",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/52dbe228-35d4-47da-95da-8f4460776b9f",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7522699875554495802",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-04T09:54:29+08:00",
+    "last_seen_at": "2026-12-04T09:54:29+08:00",
+    "fetch_runs": [
+      "2026-12-04"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
   }
 }
