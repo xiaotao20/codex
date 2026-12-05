@@ -82606,5 +82606,337 @@
     "transcript": null,
     "analysis": null,
     "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7604689294049447090": {
+    "video_id": "7604689294049447090",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "蓝色妖姬",
+      "video_id": "7604689294049447090",
+      "title": "医生提醒你这五个体检千万别漏了#互联网资讯 #还有这种操作",
+      "publish_time": "2026-02-09T10:38:25+08:00",
+      "video_url": "https://www.douyin.com/video/7604689294049447090",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oYI7STwBDCplZA7ba6QA8LIBAkGHAECffeW1TE~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111817600&x-signature=y%2FVyFYQnUrtVxKipYfEiB1dAaoc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261205165456E5DECB037C2E056D4216",
+      "like_count": 5,
+      "comment_count": 1,
+      "share_count": 2,
+      "collect_count": 4,
+      "description": "医生提醒你这五个体检千万别漏了#互联网资讯 #还有这种操作",
+      "text_hint": "医生提醒你这五个体检千万别漏了#互联网资讯 #还有这种操作",
+      "topic_tags": [
+        "互联网资讯",
+        "还有这种操作"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/37dbc113999612c7da6ac88636119dad/6b13fc11/video/tos/cn/tos-cn-ve-0015c800/oMIPjiJvilHIOuYEApg9vQtKANaBAL2dYISGQ/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=671&bt=671&cs=0&ds=3&ft=_nmGT-WHDyjNb~VQ9wKG1GXhd.9s4Sf03-ApQX&mime_type=video_mp4&qs=0&rc=Zjk6O2c0aDxnNmU4PDk6N0BpajNvdXA5cjluOTMzNGkzM0AxXzIzYGIxXl8xYDI0LTE1YSMyZGNrMmRrZDFhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1796460896&feature_id=fea919893f650a8c49286568590446ef&l=20261205165456E5DECB037C2E056D4216",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 129.9,
+      "raw_payload": {
+        "aweme_id": "7604689294049447090",
+        "author_uid": "1681587315946361",
+        "sec_uid": "MS4wLjABAAAAriqUpW0dRUW0NaW7R27R5DbGrh5KuPanIpcfL5xfAKSMhgNRjr2mlcgkyeVfCwFj",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAriqUpW0dRUW0NaW7R27R5DbGrh5KuPanIpcfL5xfAKSMhgNRjr2mlcgkyeVfCwFj"
+      }
+    },
+    "first_seen_at": "2026-12-05T16:54:35+08:00",
+    "last_seen_at": "2026-12-05T16:54:35+08:00",
+    "fetch_runs": [
+      "2026-12-05"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7258584595938020649": {
+    "video_id": "7258584595938020649",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "海芮说教育",
+      "video_id": "7258584595938020649",
+      "title": "初中物理怎么预习#初一#初二#中考",
+      "publish_time": "2023-07-22T18:15:35+08:00",
+      "video_url": "https://www.douyin.com/video/7258584595938020649",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8cb555037de159a49c2d6f4056a8efb4~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111817600&x-signature=O0yKes5gcu5Mf7UjNXVmDIVAOd8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261205165459A09B582FDFF02BA45D86",
+      "like_count": 5152,
+      "comment_count": 65,
+      "share_count": 2283,
+      "collect_count": 6962,
+      "description": "初中物理怎么预习#初一#初二#中考",
+      "text_hint": "初中物理怎么预习#初一#初二#中考",
+      "topic_tags": [
+        "初一",
+        "初二",
+        "中考"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/ebebac7657567263f60379a17ab0c3b6/6b13fc4a/video/tos/cn/tos-cn-ve-15c001-alinc2/okAh38GTuuofnhvG9b0B6bAegDD4AdFIykQSQK/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1567&bt=1567&cs=0&ds=4&ft=_nmGT-WHDyjNb~VQ9wmG1GXhd.9s4Sf03-ApQX&mime_type=video_mp4&qs=0&rc=ZzNpN2dmaDU6ZGY5MzxoOkBpanM3OWk6Zjd0bDMzNGkzM0AvYGBhXjYyNjMxNV8uNTBjYSMvM2VecjRva3FgLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1796460899&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261205165459A09B582FDFF02BA45D86",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 183.167,
+      "raw_payload": {
+        "aweme_id": "7258584595938020649",
+        "author_uid": "185131958807959",
+        "sec_uid": "MS4wLjABAAAAXOld4FUr2og015sw_B7j7RT788kHy4-zw_oU-E2V4OI",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAXOld4FUr2og015sw_B7j7RT788kHy4-zw_oU-E2V4OI"
+      }
+    },
+    "first_seen_at": "2026-12-05T16:54:35+08:00",
+    "last_seen_at": "2026-12-05T16:54:35+08:00",
+    "fetch_runs": [
+      "2026-12-05"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7239997779588746533": {
+    "video_id": "7239997779588746533",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "健忘的行摄世界",
+      "video_id": "7239997779588746533",
+      "title": "健忘的行摄世界 新疆 06#新疆 #伊犁 #惠远古城 #喀赞其 #伊犁将军府 #林则徐 #霍尔果斯口岸 #新疆是个好地方 #林则徐故居 #新疆历史",
+      "publish_time": "2023-06-02T16:09:11+08:00",
+      "video_url": "https://www.douyin.com/video/7239997779588746533",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0026/a4b0f14164eb4ce1a8bfae37e8247eb2~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111817600&x-signature=%2FECL1Et2XQwk9TwPL1DLXMIpvoU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261205165501A0DF5C20361D1E09CE87",
+      "like_count": 15,
+      "comment_count": 4,
+      "share_count": 5,
+      "collect_count": 1,
+      "description": "健忘的行摄世界 新疆 06#新疆 #伊犁 #惠远古城 #喀赞其 #伊犁将军府 #林则徐 #霍尔果斯口岸 #新疆是个好地方 #林则徐故居 #新疆历史",
+      "text_hint": "健忘的行摄世界 新疆 06#新疆 #伊犁 #惠远古城 #喀赞其 #伊犁将军府 #林则徐 #霍尔果斯口岸 #新疆是个好地方 #林则徐故居 #新疆历史",
+      "topic_tags": [
+        "新疆",
+        "伊犁",
+        "惠远古城",
+        "喀赞其",
+        "霍尔果斯口岸",
+        "新疆是个好地方",
+        "林则徐故居",
+        "新疆历史",
+        "伊犁将军府",
+        "林则徐"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/be08ec703464bd3101a49fb111dd7ea6/6b13fd97/video/tos/cn/tos-cn-ve-0015c800/oIadgEkvRGAflrQPO0LKB7IJ3BbAbCu8RneemI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2362&bt=2362&cs=0&ds=3&ft=_nmGT-WHDyjNb~VQ9wWG1GXhd.9s4Sf03-ApQX&mime_type=video_mp4&qs=0&rc=NTk7aDwzZGQ1M2k8ZWQ2ZEBpanA6eGw5cmR0azMzNGkzM0A0MDQ2Mi8uXzIxYy40NDIuYSNwYWtpMmQ0NHBgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100D_100J_100o_100w_100B&dy_q=1796460902&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261205165501A0DF5C20361D1E09CE87",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 513.366,
+      "raw_payload": {
+        "aweme_id": "7239997779588746533",
+        "author_uid": "95535914250",
+        "sec_uid": "MS4wLjABAAAAhf6_XjFW-iF4Rw1wTfJ-JpSwWYz_YkLAwgnhnxn67bY",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAhf6_XjFW-iF4Rw1wTfJ-JpSwWYz_YkLAwgnhnxn67bY"
+      }
+    },
+    "first_seen_at": "2026-12-05T16:54:35+08:00",
+    "last_seen_at": "2026-12-05T16:54:35+08:00",
+    "fetch_runs": [
+      "2026-12-05"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7580190892586175807": {
+    "video_id": "7580190892586175807",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7580190892586175807",
+      "title": "在抖音记录美好生活20261205",
+      "publish_time": "2026-12-05T16:55:34+08:00",
+      "video_url": "https://www.douyin.com/video/7580190892586175807",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261205",
+      "text_hint": "在抖音记录美好生活20261205",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/def9f414-75de-4aa9-aef2-340fd30fb3b7",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7580190892586175807",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-05T16:54:35+08:00",
+    "last_seen_at": "2026-12-05T16:54:35+08:00",
+    "fetch_runs": [
+      "2026-12-05"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7306037042947968267": {
+    "video_id": "7306037042947968267",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "花花大花花儿",
+      "video_id": "7306037042947968267",
+      "title": "崇拜jj20首唱！！#林俊杰 #崇拜 #jj20 感谢jj20给的好位置5555",
+      "publish_time": "2023-11-27T15:15:24+08:00",
+      "video_url": "https://www.douyin.com/video/7306037042947968267",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/ab698337e396718caf047ab17a9cc0a0~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111817600&x-signature=dltKkrJIyLl%2BoiSRWbKKeDSXz1Q%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261205165511A6C053D930E881B82A13",
+      "like_count": 108,
+      "comment_count": 16,
+      "share_count": 17,
+      "collect_count": 13,
+      "description": "崇拜jj20首唱！！#林俊杰 #崇拜 #jj20 感谢jj20给的好位置5555",
+      "text_hint": "崇拜jj20首唱！！#林俊杰 #崇拜 #jj20 感谢jj20给的好位置5555",
+      "topic_tags": [
+        "林俊杰",
+        "崇拜",
+        "jj20"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/a4bb9104cabfd573b0e61c94bed56787/6b13fcc0/video/cn/mps/realtime/v1/r/p/v0300fg10000cli3q73c77u8cevsa840/b3cce3c9dbb8407eacc54ae22fc28b4e/fab5ea32089873700db7fef268527970/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=695&bt=695&cs=0&ds=3&eid=64256&ft=_nmGT-WHDyjNb~VQ9wZG1GXhd.9s4Sf03-ApQX&mime_type=video_mp4&qs=0&rc=aGU1aTVkOGZoMztlPDZmNkBpMzt2aDs6Zjo2bzMzNGkzM0AxNWAvYjFgXjQxX2FgYmBfYSMxXnNgcjQwbmZgLS1kLTBzcw%3D%3D&btag=c0000e00030000&codec=h264&cquery=100o_100w_100B_100x_100z&definition=720p&dy_q=1796460911&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7306037042947968267&l=20261205165511A6C053D930E881B82A13&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 290.27,
+      "raw_payload": {
+        "aweme_id": "7306037042947968267",
+        "author_uid": "87129500147",
+        "sec_uid": "MS4wLjABAAAAMxpO6JYtUVb3QOG-4thqw81kVmn1F-jJ3ITiZ4X7tHc",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAMxpO6JYtUVb3QOG-4thqw81kVmn1F-jJ3ITiZ4X7tHc"
+      }
+    },
+    "first_seen_at": "2026-12-05T16:54:35+08:00",
+    "last_seen_at": "2026-12-05T16:54:35+08:00",
+    "fetch_runs": [
+      "2026-12-05"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7452287686653562127": {
+    "video_id": "7452287686653562127",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "道爸",
+      "video_id": "7452287686653562127",
+      "title": "简单点，生活就是童话，一复杂，童话就成了生活。#道爸无端访谈  #道爸路过人间",
+      "publish_time": "2024-12-25T18:05:05+08:00",
+      "video_url": "https://www.douyin.com/video/7452287686653562127",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/e4d431b8b825c37225d643662f55ce33~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111817600&x-signature=lo66R%2FJouXXLXknbCx%2BK8hSD0Gw%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261205165513970AAB66E7B6A866EF4D",
+      "like_count": 1075,
+      "comment_count": 138,
+      "share_count": 139,
+      "collect_count": 75,
+      "description": "简单点，生活就是童话，一复杂，童话就成了生活。#道爸无端访谈  #道爸路过人间",
+      "text_hint": "简单点，生活就是童话，一复杂，童话就成了生活。#道爸无端访谈  #道爸路过人间",
+      "topic_tags": [
+        "道爸无端访谈",
+        "道爸路过人间"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/c5251e80047236a447fab5415bcf8ba5/6b13fc95/video/tos/cn/tos-cn-ve-0015c800/o4fZsJvAAiBEeWghj9DXCnI0aQCWXp9q9FCA97/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2190&bt=2190&cs=0&ds=4&ft=_nmGT-WHDyjNb~VQ9w2G1GXhd.9s4Sf03-ApQX&mime_type=video_mp4&qs=0&rc=Zzw8PDxnaTczOzo2Nzc3PEBpamVsaWs5cmV3dzMzNGkzM0BiYmI1MWMvX14xNWNjYzVjYSNkamFsMmRzX2lgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100B_100H_100K_100o_100w&dy_q=1796460913&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261205165513970AAB66E7B6A866EF4D",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 244.92,
+      "raw_payload": {
+        "aweme_id": "7452287686653562127",
+        "author_uid": "105956036009",
+        "sec_uid": "MS4wLjABAAAAYDSQYPWGlCdKYV9phyTY9JIHLZvH1nXh9wkrS63ZAf8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAYDSQYPWGlCdKYV9phyTY9JIHLZvH1nXh9wkrS63ZAf8"
+      }
+    },
+    "first_seen_at": "2026-12-05T16:54:35+08:00",
+    "last_seen_at": "2026-12-05T16:54:35+08:00",
+    "fetch_runs": [
+      "2026-12-05"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7454493677994478888": {
+    "video_id": "7454493677994478888",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7454493677994478888",
+      "title": "《苹果香》歌曲带唱 大帅老师带你唱《苹果香》#零基础学唱歌 #歌曲教唱教学视频 #一起学音乐 #教你唱 #抖音学唱歌",
+      "publish_time": "2024-12-31T11:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7454493677994478888",
+      "cover_url": "",
+      "like_count": 1010,
+      "comment_count": 105,
+      "share_count": 313,
+      "collect_count": 137,
+      "description": "《苹果香》歌曲带唱 大帅老师带你唱《苹果香》#零基础学唱歌 #歌曲教唱教学视频 #一起学音乐 #教你唱 #抖音学唱歌",
+      "text_hint": "《苹果香》歌曲带唱 大帅老师带你唱《苹果香》#零基础学唱歌 #歌曲教唱教学视频 #一起学音乐 #教你唱 #抖音学唱歌",
+      "topic_tags": [
+        "零基础学唱歌",
+        "歌曲教唱教学视频",
+        "一起学音乐",
+        "教你唱",
+        "抖音学唱歌"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/015f520db231804028a1925e1564b7f1/6b13fc76/video/tos/cn/tos-cn-ve-0015c800/ogsyPQNDnB3r99XFES06BAIfAAdzfcAgO9EBZ1/?a=6383&br=781&bt=781&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100o_100w_100B_100H_100K&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1796460929&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=_nmGT-WHDyjNb~VQ9wIY1GXhd.9s4Sf03-ApQX&is_ssr=1&l=20261205165529FB9E43AEF366912BF9F8&lr=all&mime_type=video_mp4&qs=12&rc=M2kzNDQ3aTo8OzZmNWRnPEBpM3dvbW85cmd0dzMzNGkzM0BfNGEvYl4xNTMxX2AuMjZjYSNqY2dzMmRjbW1gLS1kLWFzcw%3D%3D&__vid=7454493677994478888",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7454493677994478888",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-05T16:54:35+08:00",
+    "last_seen_at": "2026-12-05T16:54:35+08:00",
+    "fetch_runs": [
+      "2026-12-05"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
   }
 }
