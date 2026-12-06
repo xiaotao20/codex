@@ -82938,5 +82938,406 @@
     "transcript": null,
     "analysis": null,
     "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7715535287501229363": {
+    "video_id": "7715535287501229363",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7715535287501229363",
+      "title": "目标博主 1 视频 7715535287501229363",
+      "publish_time": "2026-12-06T16:43:58+08:00",
+      "video_url": "https://www.douyin.com/video/7715535287501229363",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/6ab6d52b-cf7e-4be1-8399-4ecec9a27135",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7715535287501229363",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-06T16:41:00+08:00",
+    "last_seen_at": "2026-12-06T16:41:00+08:00",
+    "fetch_runs": [
+      "2026-12-06"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7606251718241783040": {
+    "video_id": "7606251718241783040",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7606251718241783040",
+      "title": "目标博主 1 视频 7606251718241783040",
+      "publish_time": "2026-12-06T16:43:58+08:00",
+      "video_url": "https://www.douyin.com/video/7606251718241783040",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/be318c12-10c5-47b3-95a4-30d6c9bb6de9",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7606251718241783040",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-06T16:41:00+08:00",
+    "last_seen_at": "2026-12-06T16:41:00+08:00",
+    "fetch_runs": [
+      "2026-12-06"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7161015607272443150": {
+    "video_id": "7161015607272443150",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7161015607272443150",
+      "title": "目标博主 1 视频 7161015607272443150",
+      "publish_time": "2026-12-06T16:43:58+08:00",
+      "video_url": "https://www.douyin.com/video/7161015607272443150",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/f9a93e85-b2c2-43af-8d9a-0ee54e28c105",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7161015607272443150",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-06T16:41:00+08:00",
+    "last_seen_at": "2026-12-06T16:41:00+08:00",
+    "fetch_runs": [
+      "2026-12-06"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7130113903975058696": {
+    "video_id": "7130113903975058696",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7130113903975058696",
+      "title": "目标博主 1 视频 7130113903975058696",
+      "publish_time": "2026-12-06T16:43:58+08:00",
+      "video_url": "https://www.douyin.com/video/7130113903975058696",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/239632bb-a2e1-42a3-9b36-9027243eaac7",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7130113903975058696",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-06T16:41:00+08:00",
+    "last_seen_at": "2026-12-06T16:41:00+08:00",
+    "fetch_runs": [
+      "2026-12-06"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7544217131278175529": {
+    "video_id": "7544217131278175529",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7544217131278175529",
+      "title": "以郭德纲的方式打开《凡人修仙传》第九回 #凡人修仙传 #韩立 #郭德纲 #单口相声 #评书",
+      "publish_time": "2025-08-30T03:35:00+08:00",
+      "video_url": "https://www.douyin.com/video/7544217131278175529",
+      "cover_url": "",
+      "like_count": 43,
+      "comment_count": 2,
+      "share_count": 15,
+      "collect_count": 3,
+      "description": "以郭德纲的方式打开《凡人修仙传》第九回 #凡人修仙传 #韩立 #郭德纲 #单口相声 #评书",
+      "text_hint": "以郭德纲的方式打开《凡人修仙传》第九回 #凡人修仙传 #韩立 #郭德纲 #单口相声 #评书",
+      "topic_tags": [
+        "凡人修仙传",
+        "韩立",
+        "郭德纲",
+        "单口相声",
+        "评书"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/06b1c9c2-a24e-404c-ac3b-64624e80e95d",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7544217131278175529",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-06T16:41:00+08:00",
+    "last_seen_at": "2026-12-06T16:41:00+08:00",
+    "fetch_runs": [
+      "2026-12-06"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7348798981608197428": {
+    "video_id": "7348798981608197428",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7348798981608197428",
+      "title": "目标博主 1 视频 7348798981608197428",
+      "publish_time": "2026-12-06T16:43:58+08:00",
+      "video_url": "https://www.douyin.com/video/7348798981608197428",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/d4732801-fceb-4c5f-8a72-eaa721ed0cdc",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7348798981608197428",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-06T16:41:00+08:00",
+    "last_seen_at": "2026-12-06T16:41:00+08:00",
+    "fetch_runs": [
+      "2026-12-06"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7484932440729996553": {
+    "video_id": "7484932440729996553",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7484932440729996553",
+      "title": "目标博主 1 视频 7484932440729996553",
+      "publish_time": "2026-12-06T16:43:58+08:00",
+      "video_url": "https://www.douyin.com/video/7484932440729996553",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/2a03c8d6-6921-4137-aa87-dcbc59c8dc53",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7484932440729996553",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-06T16:41:00+08:00",
+    "last_seen_at": "2026-12-06T16:41:00+08:00",
+    "fetch_runs": [
+      "2026-12-06"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7061365106101308685": {
+    "video_id": "7061365106101308685",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7061365106101308685",
+      "title": "10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动",
+      "publish_time": "2022-02-05T23:03:00+08:00",
+      "video_url": "https://www.douyin.com/video/7061365106101308685",
+      "cover_url": "",
+      "like_count": 20000,
+      "comment_count": 1222,
+      "share_count": 7014,
+      "collect_count": 9639,
+      "description": "10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动",
+      "text_hint": "10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动",
+      "topic_tags": [
+        "新农人",
+        "农村生活",
+        "三农",
+        "共享菜园",
+        "乡村振兴",
+        "家庭农场",
+        "返乡创业",
+        "乡村振兴dou行动"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/6af78f97cb93a82a43f993123c261e41/6b154b57/video/cn/mps/realtime/v1/r/p/v0200fg10000c7vg2f3c77ueehc88edg/d5ca4fb5f7a34d259aaa6ae2001f2047/f5656a0f9f19cbdafc319e65a17fedd2/mp4/main.mp4?a=6383&br=1191&bt=1191&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&codec=h264&cquery=100w_100B_100x_102u_100o&cr=3&cs=0&cv=1&definition=720p&dr=0&ds=3&dy_q=1796546634&eid=64256&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&ft=InFJ3Y-5DyjNMRVQ9wAnsLXhd.o8K3f03-ApQX&is_ssr=1&item_id=7061365106101308685&l=202612061643533DD7B67B3CFB8DAA6E6E&logo_type=&lr=all&mime_type=video_mp4&qs=0&rc=OjNpMzVkZGQ4ZzY6OGlkOEBpamg7a2g6ZmlqOjMzNGkzM0AxLy4tYjNeNi8xXmNfMWBhYSNhNWBicjQwL3NgLS1kLS9zcw%3D%3D&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type&__vid=7061365106101308685",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-06/7061365106101308685.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-06/7061365106101308685.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7061365106101308685",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-06T16:41:00+08:00",
+    "last_seen_at": "2026-12-06T16:41:00+08:00",
+    "fetch_runs": [
+      "2026-12-06"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-06/7061365106101308685.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-06/7061365106101308685.mp3",
+      "source": "download",
+      "processed_at": "2026-12-06T16:44:15+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7061365106101308685",
+      "transcript_raw": "10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动补充信息：10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动关键词：新农人、农村生活、三农、共享菜园、乡村振兴、家庭农场、返乡创业、乡村振兴dou行动",
+      "transcript_clean": "10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动补充信息：10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动关键词：新农人、农村生活、三农、共享菜园、乡村振兴、家庭农场、返乡创业、乡村振兴dou行动",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-06/7061365106101308685.json",
+      "processed_at": "2026-12-06T16:44:15+08:00"
+    },
+    "analysis": {
+      "video_id": "7061365106101308685",
+      "summary": "目标博主 1围绕“新农人”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动。10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动补充信息：10亩地如何年入100W？如果你距离市中心50km有一块农田，可以看看这种模式，对于休闲采摘、体验农场、有机农业，自然农耕科普基地及会员拓展都有鼎力相助。 #新农人 #农村生活 #三农 #共享菜园 #乡村振兴 #家庭农场 #返乡创业 #乡村振兴dou行动关键词：新农人、农村生活、三农、共享菜园、乡村振兴、家庭农场、返乡创业、乡村振兴dou行动 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "新农人为什么总是做不出来结果？",
+        "先把农村生活想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕新农人组织标题与开头。",
+        "用农村生活和三农补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "新农人",
+        "农村生活",
+        "三农"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-06/7061365106101308685.json",
+      "processed_at": "2026-12-06T16:44:15+08:00"
+    },
+    "last_error": null
   }
 }
