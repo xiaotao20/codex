@@ -83339,5 +83339,323 @@
       "processed_at": "2026-12-06T16:44:15+08:00"
     },
     "last_error": null
+  },
+  "7585546107204193576": {
+    "video_id": "7585546107204193576",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "新京报",
+      "video_id": "7585546107204193576",
+      "title": "贵阳一地铁车厢弥漫白色喷雾 客服：乘客不慎踢到灭火器触发喷洒，非火灾",
+      "publish_time": "2025-12-19T20:33:39+08:00",
+      "video_url": "https://www.douyin.com/video/7585546107204193576",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/12f38ad810be0fe9a3d9c9747341ac0b~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111994000&x-signature=ty%2FYrOVo2Ei4St9oSQ%2Brwh5Ul1s%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612071738575C83E800825467E4FEE1",
+      "like_count": 991,
+      "comment_count": 74,
+      "share_count": 868,
+      "collect_count": 75,
+      "description": "贵阳一地铁车厢弥漫白色喷雾 客服：乘客不慎踢到灭火器触发喷洒，非火灾",
+      "text_hint": "贵阳一地铁车厢弥漫白色喷雾 客服：乘客不慎踢到灭火器触发喷洒，非火灾",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/fa26fe94fedd28198382d09c99942f51/6b16a8eb/video/tos/cn/tos-cn-ve-0015c800/ocDwIGN3pGAXSYCvmoLlB7SQ1BDAeCuiEfepFI/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2316&bt=2316&cs=0&ds=4&ft=_nmGT-WHDyjNeRVQ9wzI4LXhd.Q3Tif03-ApQX&mime_type=video_mp4&qs=0&rc=Zjw3NTNnOWU2aWgzPDplM0Bpanh4d3M5cjhuODMzNGkzM0BiM181XjEzNmAxNDJgLzI0YSMzMGViMmQ0YC9hLS1kLTBzcw%3D%3D&btag=c0000e00008000&cquery=100K_100o_100w_100B_100H&dy_q=1796636338&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=202612071738575C83E800825467E4FEE1",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 9.219,
+      "raw_payload": {
+        "aweme_id": "7585546107204193576",
+        "author_uid": "105098277179",
+        "sec_uid": "MS4wLjABAAAAaVFvYZZTKPYplqc_fCQMtjX5beWexaq9ySMl_06aOxU",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAaVFvYZZTKPYplqc_fCQMtjX5beWexaq9ySMl_06aOxU"
+      }
+    },
+    "first_seen_at": "2026-12-07T17:38:46+08:00",
+    "last_seen_at": "2026-12-07T17:38:46+08:00",
+    "fetch_runs": [
+      "2026-12-07"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7306916109255494948": {
+    "video_id": "7306916109255494948",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "南猫手工",
+      "video_id": "7306916109255494948",
+      "title": "依马壁挂炉红灯不断闪，绿灯不闪故障自己也能判断原因买配件搞好#壁挂炉维修 #壁挂炉配件 #依马壁挂炉维修 #依马壁挂炉常见故障码",
+      "publish_time": "2023-11-30T00:06:56+08:00",
+      "video_url": "https://www.douyin.com/video/7306916109255494948",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/33d4bc3ca6e16aad02c753842bb49d3c~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111994000&x-signature=2olWCpSwBplM2vtABqAVn2T4bnQ%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261207173900E723900D8ADF66D015F2",
+      "like_count": 245,
+      "comment_count": 60,
+      "share_count": 104,
+      "collect_count": 274,
+      "description": "依马壁挂炉红灯不断闪，绿灯不闪故障自己也能判断原因买配件搞好#壁挂炉维修 #壁挂炉配件 #依马壁挂炉维修 #依马壁挂炉常见故障码",
+      "text_hint": "依马壁挂炉红灯不断闪，绿灯不闪故障自己也能判断原因买配件搞好#壁挂炉维修 #壁挂炉配件 #依马壁挂炉维修 #依马壁挂炉常见故障码",
+      "topic_tags": [
+        "壁挂炉维修",
+        "壁挂炉配件",
+        "依马壁挂炉维修",
+        "依马壁挂炉常见故障码"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/1d41d3c4d33468fb44818bdc82ec1180/6b16a9a6/video/cn/mps/realtime/v1/r/p/v0300fg10000cljm387og65vg4dnumj0/ad1dd8d71f6f498493bbf2cd65ea9514/d7b84e984115490d82cfea96f809de19/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1279&bt=1279&cs=0&ds=3&eid=64256&ft=_nmGT-WHDyjNeRVQ9w6I4LXhd.Q3Tif03-ApQX&mime_type=video_mp4&qs=0&rc=NzhkOGc1ZTY3PGlpOjtnZ0BpM3BxN3k5cjtwbzMzNGkzM0AuNmIzYGNfNjUxMy5hYS5eYSNncmFkMmQ0MGdgLS1kLTBzcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100D_100J_100o_100w_100B&definition=720p&dy_q=1796636340&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7306916109255494948&l=20261207173900E723900D8ADF66D015F2&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 195.094,
+      "raw_payload": {
+        "aweme_id": "7306916109255494948",
+        "author_uid": "51797431897",
+        "sec_uid": "MS4wLjABAAAA0PRZa_t4kSx8suiAHlyzuQtTKynMKRJU9H-fvXZ-vB4",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA0PRZa_t4kSx8suiAHlyzuQtTKynMKRJU9H-fvXZ-vB4"
+      }
+    },
+    "first_seen_at": "2026-12-07T17:38:46+08:00",
+    "last_seen_at": "2026-12-07T17:38:46+08:00",
+    "fetch_runs": [
+      "2026-12-07"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7313135903654808841": {
+    "video_id": "7313135903654808841",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "靖江车来车往商务车改装",
+      "video_id": "7313135903654808841",
+      "title": "兄弟们，钓鱼车快了#露营车改装 #破车改造计划 #有故事的面包车",
+      "publish_time": "2023-12-16T18:22:47+08:00",
+      "video_url": "https://www.douyin.com/video/7313135903654808841",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/de40bf9f7ef3fd4c8c472d06eed27ba9~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111994000&x-signature=uXVvzeqlNrqM1nQ39dEYWIKhtGs%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026120717390382772FCB7A477B701E06",
+      "like_count": 190,
+      "comment_count": 11,
+      "share_count": 6,
+      "collect_count": 18,
+      "description": "兄弟们，钓鱼车快了#露营车改装 #破车改造计划 #有故事的面包车",
+      "text_hint": "兄弟们，钓鱼车快了#露营车改装 #破车改造计划 #有故事的面包车",
+      "topic_tags": [
+        "露营车改装",
+        "破车改造计划",
+        "有故事的面包车"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/470f2a34c6f449f2f24bbfe02fab5650/6b16a9a6/video/tos/cn/tos-cn-ve-0015c800/oAUAKAbRafIh4T77B2ArQLeD6Vx7IK7PneBXCS/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2424&bt=2424&cs=0&ds=4&ft=_nmGT-WHDyjNeRVQ9wJI4LXhd.Q3Tif03-ApQX&mime_type=video_mp4&qs=0&rc=N2Y7Ozo4NTo3aDo0Zjc1ZEBpM3dwNTg6ZmdxbzMzNGkzM0AwMS8zYTNjXzAxMjFfMzI0YSNyXzMtcjRnXnJgLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1796636343&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=2026120717390382772FCB7A477B701E06",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 191.122,
+      "raw_payload": {
+        "aweme_id": "7313135903654808841",
+        "author_uid": "3724777138696244",
+        "sec_uid": "MS4wLjABAAAAQjMw4-FNfhgfAUf2m3S8Om6k_PswuFEkGplcmNvrW1CF83byYCubxPbTT9dW6WKs",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAQjMw4-FNfhgfAUf2m3S8Om6k_PswuFEkGplcmNvrW1CF83byYCubxPbTT9dW6WKs"
+      }
+    },
+    "first_seen_at": "2026-12-07T17:38:46+08:00",
+    "last_seen_at": "2026-12-07T17:38:46+08:00",
+    "fetch_runs": [
+      "2026-12-07"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7591210605907639929": {
+    "video_id": "7591210605907639929",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7591210605907639929",
+      "title": "在抖音记录美好生活20261207",
+      "publish_time": "2026-12-07T17:39:40+08:00",
+      "video_url": "https://www.douyin.com/video/7591210605907639929",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261207",
+      "text_hint": "在抖音记录美好生活20261207",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/46b9d71b-b88d-4254-96a0-f0fecddac96c",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7591210605907639929",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-07T17:38:46+08:00",
+    "last_seen_at": "2026-12-07T17:38:46+08:00",
+    "fetch_runs": [
+      "2026-12-07"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7120307684141829406": {
+    "video_id": "7120307684141829406",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7120307684141829406",
+      "title": "在抖音记录美好生活20261207",
+      "publish_time": "2026-12-07T17:39:40+08:00",
+      "video_url": "https://www.douyin.com/video/7120307684141829406",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261207",
+      "text_hint": "在抖音记录美好生活20261207",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/30b7e288-c393-435a-966c-0b7f501e415d",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7120307684141829406",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-07T17:38:46+08:00",
+    "last_seen_at": "2026-12-07T17:38:46+08:00",
+    "fetch_runs": [
+      "2026-12-07"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7274162970756681014": {
+    "video_id": "7274162970756681014",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "悠然雪儿飘",
+      "video_id": "7274162970756681014",
+      "title": "刀郎新歌《路南柯》写给谁——浅析《路南柯》背景故事歌曲旨意 #刀郎新歌 #刀郎新专辑 #刀郎新专辑山歌寥哉 #刀郎新歌歌词引发热议 #刀郎新歌歌词解析",
+      "publish_time": "2023-09-02T17:47:58+08:00",
+      "video_url": "https://www.douyin.com/video/7274162970756681014",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/872fbc5914a41f180aeefd871068f126~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2111994000&x-signature=xeDlsbgNjZaXa3guGE3ts0oyHCk%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261207173919B05E4E140340DC49D620",
+      "like_count": 4985,
+      "comment_count": 543,
+      "share_count": 48,
+      "collect_count": 249,
+      "description": "刀郎新歌《路南柯》写给谁——浅析《路南柯》背景故事歌曲旨意 #刀郎新歌 #刀郎新专辑 #刀郎新专辑山歌寥哉 #刀郎新歌歌词引发热议 #刀郎新歌歌词解析",
+      "text_hint": "刀郎新歌《路南柯》写给谁——浅析《路南柯》背景故事歌曲旨意 #刀郎新歌 #刀郎新专辑 #刀郎新专辑山歌寥哉 #刀郎新歌歌词引发热议 #刀郎新歌歌词解析",
+      "topic_tags": [
+        "刀郎新歌",
+        "刀郎新专辑",
+        "刀郎新专辑山歌寥哉",
+        "刀郎新歌歌词解析",
+        "刀郎新歌歌词引发热议"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/da1c58915829cb196d5015d8f2c3071c/6b16aac0/video/tos/cn/tos-cn-ve-0015c800/oIwODFDj9AA52ItP8zEQqTBARiQg9jNo8kfkqf/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1269&bt=1269&cs=0&ds=4&ft=_nmGT-WHDyjNeRVQ9w3k4LXhd.Q3Tif03-ApQX&mime_type=video_mp4&qs=0&rc=NTo0OWU7M2doOTw6NDNlaEBpM29qb2s5cm1qbTMzNGkzM0AwLWI0NmNfXzExXy40NTBjYSM2ZF5nMmRzNm1gLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100D_100J_100o_100w_100B&dy_q=1796636359&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261207173919B05E4E140340DC49D620",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 457.4,
+      "raw_payload": {
+        "aweme_id": "7274162970756681014",
+        "author_uid": "2664819664893903",
+        "sec_uid": "MS4wLjABAAAAIAq2FWLBL2dr2apxq0hT6y8_MTufwuW8V6gjS_YnALCDz3OfU85-RFIzuFl09Voe",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAIAq2FWLBL2dr2apxq0hT6y8_MTufwuW8V6gjS_YnALCDz3OfU85-RFIzuFl09Voe"
+      }
+    },
+    "first_seen_at": "2026-12-07T17:38:46+08:00",
+    "last_seen_at": "2026-12-07T17:38:46+08:00",
+    "fetch_runs": [
+      "2026-12-07"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7432867203759787299": {
+    "video_id": "7432867203759787299",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7432867203759787299",
+      "title": "中微子是什么？ #张朝阳约全抖音一起亮绝活儿",
+      "publish_time": "2024-11-03T02:01:00+08:00",
+      "video_url": "https://www.douyin.com/video/7432867203759787299",
+      "cover_url": "",
+      "like_count": 1952,
+      "comment_count": 173,
+      "share_count": 208,
+      "collect_count": 116,
+      "description": "中微子是什么？ #张朝阳约全抖音一起亮绝活儿",
+      "text_hint": "中微子是什么？ #张朝阳约全抖音一起亮绝活儿",
+      "topic_tags": [
+        "张朝阳约全抖音一起亮绝活儿"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-web.douyinvod.com/1d69fee831342f335c165cbb2065454f/6b16aa41/video/tos/cn/tos-cn-ve-0015c800/ogUrfxkgse6tAupVAggm0NnO3k98JAmgZRdBB3/?a=6383&br=819&bt=819&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100B_100x_100z_100o_100w&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1796636375&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=_nmGT-WHDyjNeRVQ9wOk4LXhd.Q3Tif03-ApQX&is_ssr=1&l=20261207173935A3AEEF4C3CD2A2E28008&lr=all&mime_type=video_mp4&qs=12&rc=aTg3OmdpZDc1OzZnM2k2OUBpajh3aTtrb2RndjMzNGkzM0A0X15fMDVjNjQxX2AzLzQ2YSMycjUycWdeZmdgLS1kLWFzcw%3D%3D&__vid=7432867203759787299",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7432867203759787299",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-07T17:38:46+08:00",
+    "last_seen_at": "2026-12-07T17:38:46+08:00",
+    "fetch_runs": [
+      "2026-12-07"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "HTTP Error 403: Forbidden"
   }
 }
