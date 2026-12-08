@@ -83657,5 +83657,630 @@
     "transcript": null,
     "analysis": null,
     "last_error": "HTTP Error 403: Forbidden"
+  },
+  "7716554369461701865": {
+    "video_id": "7716554369461701865",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "꧁💞无人管💞꧂",
+      "video_id": "7716554369461701865",
+      "title": "全国大学英语四六级考试 ，宝贝女儿加油！",
+      "publish_time": "2026-12-07T21:32:01+08:00",
+      "video_url": "https://www.douyin.com/video/7716554369461701865",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/oATPgA0ULAcxWO1BiIIA82atBPEAQgXYziAAa~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112087600&x-signature=A55VzO5nDqxP5CS%2FrPr2lZZVcps%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261208194626C991084B37F30CE58040",
+      "like_count": 51,
+      "comment_count": 5,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "全国大学英语四六级考试 ，宝贝女儿加油！",
+      "text_hint": "全国大学英语四六级考试 ，宝贝女儿加油！",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/eb8de5b0685be095fec4fd31df5f4abc/6b18184d/video/tos/cn/tos-cn-ve-15/oIXLM8VzBQTEIVtfZgWAXCIWQb7WAfJesBjDE1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1366&bt=1366&cs=0&ds=3&ft=CZdgCYlIDyjNMRVQ9wfLFLXhd.4SAZF03-ApQX&mime_type=video_mp4&qs=0&rc=PGQzNmc0aTZlM2YzOzVlOkBpamk1bHQ5cnhlZjMzNGkzM0A0NWEzNDAvNjAxMWNhNTQwYSNzLzVpMmRjMl9hLS1kLS9zcw%3D%3D&btag=c0000e00008000&cquery=100z_100o_100w_100E_100x&dy_q=1796730386&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261208194626C991084B37F30CE58040",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7716554369461701865.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7716554369461701865.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 11.967,
+      "raw_payload": {
+        "aweme_id": "7716554369461701865",
+        "author_uid": "84855974426",
+        "sec_uid": "MS4wLjABAAAA6FWV2x1CMPvB8lyU4gtgkctaKEBJ3B-yZdFF_waS_O8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA6FWV2x1CMPvB8lyU4gtgkctaKEBJ3B-yZdFF_waS_O8"
+      }
+    },
+    "first_seen_at": "2026-12-08T19:46:05+08:00",
+    "last_seen_at": "2026-12-08T19:46:05+08:00",
+    "fetch_runs": [
+      "2026-12-08"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7716554369461701865.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7716554369461701865.mp3",
+      "source": "download",
+      "processed_at": "2026-12-08T19:47:26+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7716554369461701865",
+      "transcript_raw": "全国大学英语四六级考试 ，宝贝女儿加油！全国大学英语四六级考试 ，宝贝女儿加油！补充信息：全国大学英语四六级考试 ，宝贝女儿加油！",
+      "transcript_clean": "全国大学英语四六级考试 ，宝贝女儿加油！全国大学英语四六级考试 ，宝贝女儿加油！补充信息：全国大学英语四六级考试 ，宝贝女儿加油！",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-08/7716554369461701865.json",
+      "processed_at": "2026-12-08T19:49:12+08:00"
+    },
+    "analysis": {
+      "video_id": "7716554369461701865",
+      "summary": "꧁💞无人管💞꧂围绕“全国大学英语四六级考试”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "全国大学英语四六级考试 ，宝贝女儿加油！。全国大学英语四六级考试 ，宝贝女儿加油！全国大学英语四六级考试 ，宝贝女儿加油！补充信息：全国大学英语四六级考试 ，宝贝女儿加油！ 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "全国大学英语四六级考试为什么总是做不出来结果？",
+        "先把宝贝女儿加油！全国大学英语四六级考试想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕全国大学英语四六级考试组织标题与开头。",
+        "用宝贝女儿加油！全国大学英语四六级考试和宝贝女儿加油！补充信息：全国大学英语四六级考试补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "全国大学英语四六级考试",
+        "宝贝女儿加油！全国大学英语四六级考试",
+        "宝贝女儿加油！补充信息：全国大学英语四六级考试"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-08/7716554369461701865.json",
+      "processed_at": "2026-12-08T19:49:13+08:00"
+    },
+    "last_error": null
+  },
+  "7621559764773899546": {
+    "video_id": "7621559764773899546",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "青岛观",
+      "video_id": "7621559764773899546",
+      "title": "小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。",
+      "publish_time": "2026-03-26T21:44:37+08:00",
+      "video_url": "https://www.douyin.com/video/7621559764773899546",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/bfdf696407dd561984091ead99535663~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112087600&x-signature=8ByQpzOhdfO6vgYFRvyDp5XZEv8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612081946294C6BFEC985910693932C",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。",
+      "text_hint": "小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/6673fb44dfabfe997f1e2260ebefb430/6b18185b/video/tos/cn/tos-cn-ve-15/ogH2yQCgpLARzhiFBvFEggD4AxA9wjNEIff4DT/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=798&bt=798&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9woLFLXhd.4SAZF03-ApQX&mime_type=video_mp4&qs=1&rc=Mzw1ODQ3ZGY7aWc0ZTs7N0BpMzRla3E5cmhtOjMzNGkzM0AvM2IzMWA2XzAxM2MuLy01YSNkZXBzMmQ0ZC9hLS1kLTBzcw%3D%3D&btag=c0000e00010000&cquery=100w_100B_100H_100K_100o&dy_q=1796730389&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612081946294C6BFEC985910693932C",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7621559764773899546.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7621559764773899546.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 22.617,
+      "raw_payload": {
+        "aweme_id": "7621559764773899546",
+        "author_uid": "99432385575",
+        "sec_uid": "MS4wLjABAAAAeZ0acqKw8xn23E3EwZh_bJkWU4sWwIpaCtL6u4sqIhU",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAeZ0acqKw8xn23E3EwZh_bJkWU4sWwIpaCtL6u4sqIhU"
+      }
+    },
+    "first_seen_at": "2026-12-08T19:46:05+08:00",
+    "last_seen_at": "2026-12-08T19:46:05+08:00",
+    "fetch_runs": [
+      "2026-12-08"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7621559764773899546.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7621559764773899546.mp3",
+      "source": "download",
+      "processed_at": "2026-12-08T19:47:29+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7621559764773899546",
+      "transcript_raw": "小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。补充信息：小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。",
+      "transcript_clean": "小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。补充信息：小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-08/7621559764773899546.json",
+      "processed_at": "2026-12-08T19:49:12+08:00"
+    },
+    "analysis": {
+      "video_id": "7621559764773899546",
+      "summary": "青岛观围绕“小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。补充信息：小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威””给出了一条可直接执行的短视频经验。",
+      "clean_copy": "小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。。小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。补充信息：小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。补充信息：小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。补充信息：小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”。补充信息：小狗看病被打针后“记仇”8年，每次路过宠物医院都要去“示威”",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-08/7621559764773899546.json",
+      "processed_at": "2026-12-08T19:49:13+08:00"
+    },
+    "last_error": null
+  },
+  "7388782778906594569": {
+    "video_id": "7388782778906594569",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "蓝天 （陪读妈妈）",
+      "video_id": "7388782778906594569",
+      "title": "儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录",
+      "publish_time": "2024-07-07T14:51:04+08:00",
+      "video_url": "https://www.douyin.com/video/7388782778906594569",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/osLcfADizOCAkF9mmb3PpADAgE0KC18IAA1jEe~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112087600&x-signature=WIM1L3%2BgzObBr7O24fdbvkpNYkQ%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261208194632B49BCEB153CAB9D70917",
+      "like_count": 18,
+      "comment_count": 3,
+      "share_count": 1,
+      "collect_count": 0,
+      "description": "儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录",
+      "text_hint": "儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录",
+      "topic_tags": [
+        "以梦为马不负韶华",
+        "镜头下的毕业季",
+        "每一个瞬间都值得被记录"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/0aa62a2558b6ae9b966b8bd18978a42a/6b18196d/video/cn/mps/realtime/v1/r/p/v0300fg10000cq53i7nog65kg2lofaig/1cd65ca6978141b490b17d7846a61cef/bd976dcbae13cb0bdf003d2fecd1c2ee/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=881&bt=881&cs=0&ds=6&eid=64256&ft=InFJ3Y-5DyjNMRVQ9wuLFLXhd.4SAZF03-ApQX&mime_type=video_mp4&qs=0&rc=aWY5OTtnNDM3NDQ6OWY5ZkBpamRyNW45cjo2dDMzNGkzM0BiLl4xNDRfNl8xNTZeMmEuYSNmY2lkMmRrZjJgLS1kLTBzcw%3D%3D&btag=c0000e00030000&codec=h264&cquery=100B_100x_100z_100o_100w&definition=540p&dy_q=1796730392&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7388782778906594569&l=20261208194632B49BCEB153CAB9D70917&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7388782778906594569.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7388782778906594569.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 294.253,
+      "raw_payload": {
+        "aweme_id": "7388782778906594569",
+        "author_uid": "69531450186",
+        "sec_uid": "MS4wLjABAAAAtxsZilUECcKzAD0BjHtqyehLiCX6YPQ_vxNX7K0SXPY",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAtxsZilUECcKzAD0BjHtqyehLiCX6YPQ_vxNX7K0SXPY"
+      }
+    },
+    "first_seen_at": "2026-12-08T19:46:05+08:00",
+    "last_seen_at": "2026-12-08T19:46:05+08:00",
+    "fetch_runs": [
+      "2026-12-08"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7388782778906594569.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7388782778906594569.mp3",
+      "source": "download",
+      "processed_at": "2026-12-08T19:49:12+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7388782778906594569",
+      "transcript_raw": "儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录补充信息：儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录关键词：以梦为马不负韶华、镜头下的毕业季、每一个瞬间都值得被记录",
+      "transcript_clean": "儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录补充信息：儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录关键词：以梦为马不负韶华、镜头下的毕业季、每一个瞬间都值得被记录",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-08/7388782778906594569.json",
+      "processed_at": "2026-12-08T19:49:12+08:00"
+    },
+    "analysis": {
+      "video_id": "7388782778906594569",
+      "summary": "蓝天 （陪读妈妈）围绕“以梦为马不负韶华”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录。儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录补充信息：儿子的毕业典礼视频出来啦一一那年夏天我们一起毕业，我们不说再见#以梦为马不负韶华 #镜头下的毕业季  #每一个瞬间都值得被记录关键词：以梦为马不负韶华、镜头下的毕业季、每一个瞬间都值得被记录 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "以梦为马不负韶华为什么总是做不出来结果？",
+        "先把镜头下的毕业季想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕以梦为马不负韶华组织标题与开头。",
+        "用镜头下的毕业季和每一个瞬间都值得被记录补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "以梦为马不负韶华",
+        "镜头下的毕业季",
+        "每一个瞬间都值得被记录"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-08/7388782778906594569.json",
+      "processed_at": "2026-12-08T19:49:13+08:00"
+    },
+    "last_error": null
+  },
+  "7393716657409019155": {
+    "video_id": "7393716657409019155",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "得一扬扬",
+      "video_id": "7393716657409019155",
+      "title": "#纸飞机 #歼20 #折纸",
+      "publish_time": "2024-07-20T21:56:52+08:00",
+      "video_url": "https://www.douyin.com/video/7393716657409019155",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oUPbLBZp40w7PIQAuvOitpwAMiqApBiiIEyhG~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112087600&x-signature=%2BBoTLdzba3HTOBQMY2F9Tv1XARI%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261208194635F2A1FA19138592849CF0",
+      "like_count": 10,
+      "comment_count": 3,
+      "share_count": 1,
+      "collect_count": 1,
+      "description": "#纸飞机 #歼20 #折纸",
+      "text_hint": "#纸飞机 #歼20 #折纸",
+      "topic_tags": [
+        "纸飞机",
+        "歼20",
+        "折纸"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/20fccb4c6ca2d453641ceff7751e3716/6b181a25/video/tos/cn/tos-cn-ve-0015c800/oIPbLBZpv0w7PIQQ1vCitGwA1iNApBsiEIydG/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=504&bt=504&cs=0&ds=3&ft=CZdgCYlIDyjNMRVQ9wYLFLXhd.4SAZF03-ApQX&mime_type=video_mp4&qs=0&rc=OTg5M2ZkOmVmZjozZTYzM0BpMzxyZXU5cm52dDMzNGkzM0A2LS5gX2NfX2ExM18wMDJiYSNtazVlMmQ0MGFgLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_100z&dy_q=1796730396&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261208194635F2A1FA19138592849CF0",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7393716657409019155.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7393716657409019155.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 474.243,
+      "raw_payload": {
+        "aweme_id": "7393716657409019155",
+        "author_uid": "259090544859524",
+        "sec_uid": "MS4wLjABAAAAJiMb-tCsjeX9dz1ygPSRQyMyMr7GTM8DOJNXym2oKlg",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAJiMb-tCsjeX9dz1ygPSRQyMyMr7GTM8DOJNXym2oKlg"
+      }
+    },
+    "first_seen_at": "2026-12-08T19:46:05+08:00",
+    "last_seen_at": "2026-12-08T19:46:05+08:00",
+    "fetch_runs": [
+      "2026-12-08"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7393716657409019155.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7393716657409019155.mp3",
+      "source": "download",
+      "processed_at": "2026-12-08T19:48:32+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7393716657409019155",
+      "transcript_raw": "#纸飞机 #歼20 #折纸#纸飞机 #歼20 #折纸补充信息：#纸飞机 #歼20 #折纸关键词：纸飞机、歼20、折纸",
+      "transcript_clean": "#纸飞机 #歼20 #折纸#纸飞机 #歼20 #折纸补充信息：#纸飞机 #歼20 #折纸关键词：纸飞机、歼20、折纸",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-08/7393716657409019155.json",
+      "processed_at": "2026-12-08T19:49:12+08:00"
+    },
+    "analysis": {
+      "video_id": "7393716657409019155",
+      "summary": "得一扬扬围绕“纸飞机”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#纸飞机 #歼20 #折纸。#纸飞机 #歼20 #折纸#纸飞机 #歼20 #折纸补充信息：#纸飞机 #歼20 #折纸关键词：纸飞机、歼20、折纸 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "纸飞机为什么总是做不出来结果？",
+        "先把歼20想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕纸飞机组织标题与开头。",
+        "用歼20和折纸补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "纸飞机",
+        "歼20",
+        "折纸"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-08/7393716657409019155.json",
+      "processed_at": "2026-12-08T19:49:13+08:00"
+    },
+    "last_error": null
+  },
+  "7542143303173541174": {
+    "video_id": "7542143303173541174",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7542143303173541174",
+      "title": "2025一建机电案例分析 #建造师 #一建 #一级建造师 #一建机电",
+      "publish_time": "2025-08-24T13:28:00+08:00",
+      "video_url": "https://www.douyin.com/video/7542143303173541174",
+      "cover_url": "",
+      "like_count": 44,
+      "comment_count": 2,
+      "share_count": 25,
+      "collect_count": 5,
+      "description": "2025一建机电案例分析 #建造师 #一建 #一级建造师 #一建机电",
+      "text_hint": "2025一建机电案例分析 #建造师 #一建 #一级建造师 #一建机电",
+      "topic_tags": [
+        "建造师",
+        "一建",
+        "一级建造师",
+        "一建机电"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/9dd167fa-df19-4752-8c55-76ae90a98617",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7542143303173541174",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-08T19:46:05+08:00",
+    "last_seen_at": "2026-12-08T19:46:05+08:00",
+    "fetch_runs": [
+      "2026-12-08"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7536380710976064822": {
+    "video_id": "7536380710976064822",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "公众中介官方号",
+      "video_id": "7536380710976064822",
+      "title": "建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278",
+      "publish_time": "2025-08-09T08:46:21+08:00",
+      "video_url": "https://www.douyin.com/video/7536380710976064822",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ocisvm1JaBAPBmI4aLA2avP7TlPI6EAQWLi4r~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112087600&x-signature=PhC5uB2dyg2mjZthzTsIbt%2Bq9tc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612081946595B1A6C263C365DE3DAC4",
+      "like_count": 25,
+      "comment_count": 10,
+      "share_count": 18,
+      "collect_count": 7,
+      "description": "建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278",
+      "text_hint": "建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278",
+      "topic_tags": [
+        "松阳",
+        "松阳买房",
+        "叠墅",
+        "公众中介",
+        "18814853278"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/ea01f7734b480c904809d95e4066d920/6b181996/video/tos/cn/tos-cn-ve-0015c800/oYTuaLGG7BB4IIWdhgIQvRCARg8AhgeWLRee8K/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=807&bt=807&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9w_LFLXhd.4SAZF03-ApQX&mime_type=video_mp4&qs=1&rc=NDkzM2hnM2ZkaWZoOzNnOkBpamlwdHI5cmU8NTMzNGkzM0AtNi1jXy5fXi0xNF82MDQwYSM0cnIyMmRraF9hLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100z_100o_100w_100B_100x&dy_q=1796730419&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=202612081946595B1A6C263C365DE3DAC4",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7536380710976064822.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7536380710976064822.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 307.767,
+      "raw_payload": {
+        "aweme_id": "7536380710976064822",
+        "author_uid": "6325563482",
+        "sec_uid": "MS4wLjABAAAAhOxlyXHDsmJG0pF-yv5DKtxzZZtixCSOiKEIBUMeRm4",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAhOxlyXHDsmJG0pF-yv5DKtxzZZtixCSOiKEIBUMeRm4"
+      }
+    },
+    "first_seen_at": "2026-12-08T19:46:05+08:00",
+    "last_seen_at": "2026-12-08T19:46:05+08:00",
+    "fetch_runs": [
+      "2026-12-08"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7536380710976064822.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7536380710976064822.mp3",
+      "source": "download",
+      "processed_at": "2026-12-08T19:47:49+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7536380710976064822",
+      "transcript_raw": "建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278补充信息：建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278关键词：松阳、松阳买房、叠墅、公众中介、18814853278",
+      "transcript_clean": "建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278补充信息：建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278关键词：松阳、松阳买房、叠墅、公众中介、18814853278",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-08/7536380710976064822.json",
+      "processed_at": "2026-12-08T19:49:12+08:00"
+    },
+    "analysis": {
+      "video_id": "7536380710976064822",
+      "summary": "公众中介官方号围绕“松阳”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278。建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278补充信息：建议您花上五分钟去看完这个视频，这套房子迄今为止在年轻人装修里属于非常注重细节审美，每一个不起眼的小装饰都像是一个单品，但搭配起来却不会突兀，融进了整套房屋的装修，在空间设计上也满足了窝在家里的各种需求，比如有舒服的客厅，坐在客厅里一侧头能看到一片绿色的院子，而且这套房子是三面空的，静中还能取静，宽大的一楼设置了壁炉，类似这种繁重的设计，很难在一个商品房里展现，但出现在这套房子里，并不会觉得繁重反而让一个较大的客厅有了“重心”，当然客厅大，不能没有修身，养性的地方，一个茶室配上大长桌，背后一整面的书架，是多少人想以各种姿势养性的环境，（润六月人主心浮气躁，建议多读书，少有情绪，多学习，多沉淀），厨餐区域也突出个宽敞，同时容纳三四个人操作的厨房，以及一张6、7人座的圆桌，家庭气氛浓郁，厨餐区域是为数不多一家人一天坐的最近的地方，舒适和凝聚力最重要，一楼为生活区，负一楼可以说是这套房子的点睛之笔，麻将汤是松阳人的一大美食，配上空调卡机，一坐就是天昏地暗，还有巨大的地下室，有采光井，地下室的设计可以完全满足你的脑洞，儿童乐园，老年活动室，唱歌娱乐，超级大圆桌，只要你敢想，回到生活上，走到二楼，一股子想要瘫在床上的冲动就来了，静闹分离的设计，舒服的审美感非常容易让人放下心中的紧张感，躺在床上突然看到一个单品的设计，会让人心生一笑，又会觉得特别的降戒，就像童年时看到自己被子上的皮卡丘，都会做个好梦，这是一套非常注重生活，美感，细节的房屋，也能非常能满足对大耗丝的幻想#松阳 #松阳买房 #叠墅 #公众中介 #18814853278关键词：松阳、松阳买房、叠墅、公众中介、18814853278 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "松阳为什么总是做不出来结果？",
+        "先把松阳买房想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕松阳组织标题与开头。",
+        "用松阳买房和叠墅补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "松阳",
+        "松阳买房",
+        "叠墅"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-08/7536380710976064822.json",
+      "processed_at": "2026-12-08T19:49:13+08:00"
+    },
+    "last_error": null
+  },
+  "7416941689383750947": {
+    "video_id": "7416941689383750947",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "小徐说车",
+      "video_id": "7416941689383750947",
+      "title": "二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车",
+      "publish_time": "2024-09-28T14:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7416941689383750947",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8aa3bc4f6cc6485d8db277ada61cb846~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112087600&x-signature=jCmMnmmnYbiGnZoBmBF6HwjlSa0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261208194703DC0FC1CAB2E836E9F83D",
+      "like_count": 446,
+      "comment_count": 49,
+      "share_count": 45,
+      "collect_count": 97,
+      "description": "二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车",
+      "text_hint": "二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车",
+      "topic_tags": [
+        "领克",
+        "领克08",
+        "领克汽车"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/62d8768702c6f03ccdb74edbbf084083/6b1819bb/video/tos/cn/tos-cn-ve-15/o87ASfkbNg39DexIgz9EAcBNxA7FQXaimAPozC/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=599&bt=599&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wJLFLXhd.4SAZF03-ApQX&mime_type=video_mp4&qs=0&rc=ZzllZjRnaTRnNjc8Nzc1Z0BpajM5N3g5cnE3dTMzNGkzM0BjMF8vNTNgNjUxNi0xNDRfYSMxYV9uMmQ0NGtgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100H_100K_100o_100w_100B&dy_q=1796730423&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261208194703DC0FC1CAB2E836E9F83D",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7416941689383750947.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7416941689383750947.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 340.1,
+      "raw_payload": {
+        "aweme_id": "7416941689383750947",
+        "author_uid": "1519991506353913",
+        "sec_uid": "MS4wLjABAAAAg6EwlVZk-wdNS4GAK4WFnFUdus-S8QYsPrViR_YRtj5Q5egLNtUIP-TCCE8zBOR8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAg6EwlVZk-wdNS4GAK4WFnFUdus-S8QYsPrViR_YRtj5Q5egLNtUIP-TCCE8zBOR8"
+      }
+    },
+    "first_seen_at": "2026-12-08T19:46:05+08:00",
+    "last_seen_at": "2026-12-08T19:46:05+08:00",
+    "fetch_runs": [
+      "2026-12-08"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7416941689383750947.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-08/7416941689383750947.mp3",
+      "source": "download",
+      "processed_at": "2026-12-08T19:48:08+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7416941689383750947",
+      "transcript_raw": "二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车补充信息：二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车关键词：领克、领克08、领克汽车",
+      "transcript_clean": "二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车补充信息：二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车关键词：领克、领克08、领克汽车",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-08/7416941689383750947.json",
+      "processed_at": "2026-12-08T19:49:12+08:00"
+    },
+    "analysis": {
+      "video_id": "7416941689383750947",
+      "summary": "小徐说车围绕“领克”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车。二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车补充信息：二手领克08现在多少钱？值不值得买？ #领克 #领克08 #领克汽车关键词：领克、领克08、领克汽车 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "领克为什么总是做不出来结果？",
+        "先把领克08想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕领克组织标题与开头。",
+        "用领克08和领克汽车补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "领克",
+        "领克08",
+        "领克汽车"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-08/7416941689383750947.json",
+      "processed_at": "2026-12-08T19:49:13+08:00"
+    },
+    "last_error": null
+  },
+  "7569549553607832442": {
+    "video_id": "7569549553607832442",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7569549553607832442",
+      "title": "郑俊弘的ost 你喜欢哪一首？ 这首《投降吧》，唱出郑俊弘的生命伏线。#郑俊弘 #郑俊弘广州音乐会#投降吧 #黎耀祥 #港剧ost",
+      "publish_time": "2025-11-06T09:58:00+08:00",
+      "video_url": "https://www.douyin.com/video/7569549553607832442",
+      "cover_url": "",
+      "like_count": 1003,
+      "comment_count": 73,
+      "share_count": 86,
+      "collect_count": 143,
+      "description": "郑俊弘的ost 你喜欢哪一首？ 这首《投降吧》，唱出郑俊弘的生命伏线。#郑俊弘 #郑俊弘广州音乐会#投降吧 #黎耀祥 #港剧ost",
+      "text_hint": "郑俊弘的ost 你喜欢哪一首？ 这首《投降吧》，唱出郑俊弘的生命伏线。#郑俊弘 #郑俊弘广州音乐会#投降吧 #黎耀祥 #港剧ost",
+      "topic_tags": [
+        "郑俊弘",
+        "郑俊弘广州音乐会",
+        "投降吧",
+        "黎耀祥",
+        "港剧ost"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/0f7ca9cc-8e55-41d6-8e72-38a9be040bb9",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7569549553607832442",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-08T19:46:05+08:00",
+    "last_seen_at": "2026-12-08T19:46:05+08:00",
+    "fetch_runs": [
+      "2026-12-08"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
   }
 }
