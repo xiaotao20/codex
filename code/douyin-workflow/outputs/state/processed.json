@@ -84282,5 +84282,578 @@
     "transcript": null,
     "analysis": null,
     "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7717232561852553536": {
+    "video_id": "7717232561852553536",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "大连重工集团有限公司技工学校",
+      "video_id": "7717232561852553536",
+      "title": "从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校",
+      "publish_time": "2026-12-09T17:23:45+08:00",
+      "video_url": "https://www.douyin.com/video/7717232561852553536",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oQgZEE2vVQvPkxEikricGtIHBDIawi4Z7ABAE~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112177600&x-signature=2DbadKczxFyex0ql3HX%2FPVawLx8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261209203131550C2B65863C342238EB",
+      "like_count": 37,
+      "comment_count": 0,
+      "share_count": 7,
+      "collect_count": 2,
+      "description": "从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校",
+      "text_hint": "从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校",
+      "topic_tags": [
+        "大连重工集团技工学校",
+        "就业实习",
+        "校园",
+        "中职学校"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/d0286d0572bfe45f72a25cdc9639265f/6b197507/video/tos/cn/tos-cn-ve-15/oEjlMYg4QIais0rBjPWByGeCMIOvGfAeAAaLw7/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=976&bt=976&cs=0&ds=3&ft=CZdgCYlIDyjNbRVQ9wm6NcXhd.49UZC73-ApQX&mime_type=video_mp4&qs=0&rc=Nzo3OGk3aGc7OTYzO2ZpO0BpM2c1ZHA5cjdrZjMzNGkzM0AyMS1gLzQvXzAxLTVjXzJgYSNic3MwMmRrZ2BhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1796819491&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261209203131550C2B65863C342238EB",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7717232561852553536.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7717232561852553536.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 180.372,
+      "raw_payload": {
+        "aweme_id": "7717232561852553536",
+        "author_uid": "92329078143",
+        "sec_uid": "MS4wLjABAAAAqanFhWZlLKrIwKY_JLUiHtiz3dxxbeTqWu0o5Od4ix8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAqanFhWZlLKrIwKY_JLUiHtiz3dxxbeTqWu0o5Od4ix8"
+      }
+    },
+    "first_seen_at": "2026-12-09T20:31:10+08:00",
+    "last_seen_at": "2026-12-09T20:31:10+08:00",
+    "fetch_runs": [
+      "2026-12-09"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7717232561852553536.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7717232561852553536.mp3",
+      "source": "download",
+      "processed_at": "2026-12-09T20:32:47+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7717232561852553536",
+      "transcript_raw": "从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校补充信息：从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校关键词：大连重工集团技工学校、就业实习、校园、中职学校",
+      "transcript_clean": "从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校补充信息：从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校关键词：大连重工集团技工学校、就业实习、校园、中职学校",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-09/7717232561852553536.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "analysis": {
+      "video_id": "7717232561852553536",
+      "summary": "大连重工集团有限公司技工学校围绕“大连重工集团技工学校”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校。从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校补充信息：从校园到职场，他们带着什么离开，又带着什么期待？\n镜头对准刚就业的同学们，聊了聊：\n那些年在校收获的底气，对未来小心翼翼的憧憬，以及想对学弟学妹说的真心话。\n有人怀念教室的窗，有人感谢当年的自己，有人把祝福说得很轻，却很有分量。\n愿在校的你们珍惜当下，愿毕业的我们不负期待。\n#大连重工集团技工学校#就业实习#校园#中职学校关键词：大连重工集团技工学校、就业实习、校园、中职学校 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "大连重工集团技工学校为什么总是做不出来结果？",
+        "先把就业实习想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕大连重工集团技工学校组织标题与开头。",
+        "用就业实习和校园补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "大连重工集团技工学校",
+        "就业实习",
+        "校园"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-09/7717232561852553536.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "last_error": null
+  },
+  "7621190704575860014": {
+    "video_id": "7621190704575860014",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "无恙先生",
+      "video_id": "7621190704575860014",
+      "title": "U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌",
+      "publish_time": "2026-03-25T21:52:32+08:00",
+      "video_url": "https://www.douyin.com/video/7621190704575860014",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d24c56ba95b092ca41dc174fe4d77d59~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112177600&x-signature=%2FR3aEWQdG6KF%2BcrZ5217ufQmCfI%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261209203134DD74A0582446498B87C5",
+      "like_count": 69,
+      "comment_count": 8,
+      "share_count": 18,
+      "collect_count": 9,
+      "description": "U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌",
+      "text_hint": "U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/1117a3c13a0aa0328426aab707f15e2b/6b1974af/video/tos/cn/tos-cn-ve-0015c800/oUihDflDBEQaIe3NUgTAFCmHQF7eA4RoWB2U8m/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=960&bt=960&cs=0&ds=6&ft=CZdgCYlIDyjNbRVQ9wW6NcXhd.49UZC73-ApQX&mime_type=video_mp4&qs=1&rc=NmgzOjRkODw6ZmdpZjxnaUBpMzlyN2w5cjN4OjMzNGkzM0AyMTQvNF9gNTYxYTJiYTYvYSNuZW9pMmRzZS5hLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1796819494&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261209203134DD74A0582446498B87C5",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7621190704575860014.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7621190704575860014.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 89.072,
+      "raw_payload": {
+        "aweme_id": "7621190704575860014",
+        "author_uid": "2845188668529451",
+        "sec_uid": "MS4wLjABAAAA8zJdZFCW5eREmOABaw0Wq3Ua7180wC4NKAejhMimE-_k2bm6lJ6PFVCt_lXmGgLB",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA8zJdZFCW5eREmOABaw0Wq3Ua7180wC4NKAejhMimE-_k2bm6lJ6PFVCt_lXmGgLB"
+      }
+    },
+    "first_seen_at": "2026-12-09T20:31:10+08:00",
+    "last_seen_at": "2026-12-09T20:31:10+08:00",
+    "fetch_runs": [
+      "2026-12-09"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7621190704575860014.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7621190704575860014.mp3",
+      "source": "download",
+      "processed_at": "2026-12-09T20:32:54+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7621190704575860014",
+      "transcript_raw": "U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌补充信息：U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌",
+      "transcript_clean": "U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌补充信息：U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-09/7621190704575860014.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "analysis": {
+      "video_id": "7621190704575860014",
+      "summary": "无恙先生围绕“U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌补充信息：U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌。U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌补充信息：U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌补充信息：U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌补充信息：U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌补充信息：U23国足和泰国队冲突！互相推搡，中国球员倒地，裁判掏2红牌",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-09/7621190704575860014.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "last_error": null
+  },
+  "7215513815562128699": {
+    "video_id": "7215513815562128699",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7215513815562128699",
+      "title": "在抖音记录美好生活20261209",
+      "publish_time": "2026-12-09T20:32:34+08:00",
+      "video_url": "https://www.douyin.com/video/7215513815562128699",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261209",
+      "text_hint": "在抖音记录美好生活20261209",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/00b866e0-0c81-4c2c-9194-aff84db1b4cc",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7215513815562128699",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-09T20:31:10+08:00",
+    "last_seen_at": "2026-12-09T20:31:10+08:00",
+    "fetch_runs": [
+      "2026-12-09"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7220184819509038336": {
+    "video_id": "7220184819509038336",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7220184819509038336",
+      "title": "在抖音记录美好生活20261209",
+      "publish_time": "2026-12-09T20:32:34+08:00",
+      "video_url": "https://www.douyin.com/video/7220184819509038336",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261209",
+      "text_hint": "在抖音记录美好生活20261209",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/b836483d-f49c-4aaf-a554-fadf7715f5e6",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7220184819509038336",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-09T20:31:10+08:00",
+    "last_seen_at": "2026-12-09T20:31:10+08:00",
+    "fetch_runs": [
+      "2026-12-09"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7515330930551115045": {
+    "video_id": "7515330930551115045",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7515330930551115045",
+      "title": "（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团",
+      "publish_time": "2025-06-13T07:22:00+08:00",
+      "video_url": "https://www.douyin.com/video/7515330930551115045",
+      "cover_url": "",
+      "like_count": 1128,
+      "comment_count": 47,
+      "share_count": 140,
+      "collect_count": 42,
+      "description": "（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团",
+      "text_hint": "（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团",
+      "topic_tags": [
+        "好品故事",
+        "好客山东好品山东",
+        "光威集团"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/06876c92e30b31bb3c5d0193bab7cc3d/6b197595/video/tos/cn/tos-cn-ve-15/oA161CiEIAgohPSfK2iDixukxjf6cAAzBB89Q5/?a=6383&br=1527&bt=1527&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100w_100B_100H_100K_100o&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1796819524&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNbRVQ9wi~NcXhd.49UZC73-ApQX&is_ssr=1&l=202612092032033A6AA85A4A8F100D26FA&lr=all&mime_type=video_mp4&qs=1&rc=MzRkO2lnN2hmaWk8ZTxpNkBpam9kbHM5cmp2NDMzNGkzM0AwMF9jMi1fXzAxMzNgXl9eYSNsNmttMmRzczJhLS1kLTBzcw%3D%3D&__vid=7515330930551115045",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7515330930551115045.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7515330930551115045.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7515330930551115045",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-09T20:31:10+08:00",
+    "last_seen_at": "2026-12-09T20:31:10+08:00",
+    "fetch_runs": [
+      "2026-12-09"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7515330930551115045.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7515330930551115045.mp3",
+      "source": "download",
+      "processed_at": "2026-12-09T20:33:23+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7515330930551115045",
+      "transcript_raw": "（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团补充信息：（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团关键词：好品故事、好客山东好品山东、光威集团",
+      "transcript_clean": "（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团补充信息：（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团关键词：好品故事、好客山东好品山东、光威集团",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-09/7515330930551115045.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "analysis": {
+      "video_id": "7515330930551115045",
+      "summary": "知雪围绕“好品故事”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团。（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团补充信息：（三）一家鱼竿厂，死磕碳纤维38年！烧光利润、砸穿壁垒，只为让中国碳纤维不再受制于人。 90年代末，光威集团凭预浸料技术站上行业之巅。然而，巅峰之后，却是惊涛骇浪——20亿巨额负债！“脱富致贫”，这才是光威真正的生死之战……#好品故事 #好客山东好品山东 #光威集团关键词：好品故事、好客山东好品山东、光威集团 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "好品故事为什么总是做不出来结果？",
+        "先把好客山东好品山东想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕好品故事组织标题与开头。",
+        "用好客山东好品山东和光威集团补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "好品故事",
+        "好客山东好品山东",
+        "光威集团"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-09/7515330930551115045.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "last_error": null
+  },
+  "7426184050802543924": {
+    "video_id": "7426184050802543924",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "风华依旧笑春风",
+      "video_id": "7426184050802543924",
+      "title": "灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]",
+      "publish_time": "2024-10-16T09:47:26+08:00",
+      "video_url": "https://www.douyin.com/video/7426184050802543924",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/0af0139b12844d779bce130c7cdec029~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112177600&x-signature=ZUDoyg5xPJu1O84t7zOmIP14JQc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261209203211FB48033D00F8162F6E51",
+      "like_count": 2254,
+      "comment_count": 140,
+      "share_count": 114,
+      "collect_count": 301,
+      "description": "灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]",
+      "text_hint": "灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/ed36a00547323adcacb20b0b5b3f140f/6b19757b/video/tos/cn/tos-cn-ve-0015c800/okMhNIKEBWA24BGqgif1AZQMpizTbzAAE7neQP/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&br=868&bt=868&cs=0&ds=2&ft=CZdgCYlIDyjNbRVQ9wl~NcXhd.49UZC73-ApQX&mime_type=video_mp4&qs=0&rc=ZmlmNmRmNjc7PGU6NGc1aUBpamR0bnU5cjhrdjMzNGkzM0BgYS8zM2AxXzExYTU1NTE1YSNnZ25tMmRjajRgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100z_100o_100w_100B_100x&dy_q=1796819531&feature_id=aa7df520beeae8e397df15f38df0454c&l=20261209203211FB48033D00F8162F6E51",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7426184050802543924.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7426184050802543924.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 256.349,
+      "raw_payload": {
+        "aweme_id": "7426184050802543924",
+        "author_uid": "1151876660993847",
+        "sec_uid": "MS4wLjABAAAARvhuzB8JbfQwByDL4cYuOWuxoSNDWYJKHBSMQi3mUqK7Hd9rluQBztTcWKuE22m_",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAARvhuzB8JbfQwByDL4cYuOWuxoSNDWYJKHBSMQi3mUqK7Hd9rluQBztTcWKuE22m_"
+      }
+    },
+    "first_seen_at": "2026-12-09T20:31:10+08:00",
+    "last_seen_at": "2026-12-09T20:31:10+08:00",
+    "fetch_runs": [
+      "2026-12-09"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7426184050802543924.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7426184050802543924.mp3",
+      "source": "download",
+      "processed_at": "2026-12-09T20:33:39+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7426184050802543924",
+      "transcript_raw": "灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]补充信息：灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]",
+      "transcript_clean": "灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]补充信息：灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-09/7426184050802543924.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "analysis": {
+      "video_id": "7426184050802543924",
+      "summary": "风华依旧笑春风围绕“灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]补充信息：灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]。灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]补充信息：灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞] 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]补充信息：灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]补充信息：灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]补充信息：灵魂歌者，旷世奇才，大气磅礴的歌词，把戍边战士不畏艰辛，勇往直前，守卫祖国边疆豪迈气概，用他的歌声展现出来。刀郎老师唱《召唤》太震撼了！他是这个时代最伟大的歌唱家，词作家，编曲大师。[赞][赞][赞]",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-09/7426184050802543924.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "last_error": null
+  },
+  "7345777419065789732": {
+    "video_id": "7345777419065789732",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "货运之旅成哥新能源二手车",
+      "video_id": "7345777419065789732",
+      "title": "跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输",
+      "publish_time": "2024-03-13T17:28:49+08:00",
+      "video_url": "https://www.douyin.com/video/7345777419065789732",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/07e64b96023084278ebb459a561021de~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112177600&x-signature=IbMrd4tSendnru6W%2B840cnnzUIQ%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026120920321380299E8DFF37B75F5F55",
+      "like_count": 331,
+      "comment_count": 125,
+      "share_count": 17,
+      "collect_count": 29,
+      "description": "跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输",
+      "text_hint": "跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输",
+      "topic_tags": [
+        "货车司机",
+        "卡车司机生活",
+        "货运行业",
+        "货运",
+        "货车司机的生活",
+        "货物运输",
+        "货车司机的心酸"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/6241f5b6b873c4c3446f76c57230a042/6b197582/video/tos/cn/tos-cn-ve-15/oQvaTF0DfBAibgPIQEXjyhAP7ixg8ykkBAeYij/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1052&bt=1052&cs=0&ds=6&ft=CZdgCYlIDyjNbRVQ9w8~NcXhd.49UZC73-ApQX&mime_type=video_mp4&qs=1&rc=OTdkO2Y3Nzc4OjNnaGk5aEBpanVnPGw5cm5xcTMzNGkzM0BiXjItX2EuNV4xYjNfMC8zYSM0YzBlMmRrMGxgLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100D_100J_100o&dy_q=1796819533&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026120920321380299E8DFF37B75F5F55",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7345777419065789732.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7345777419065789732.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 261.1,
+      "raw_payload": {
+        "aweme_id": "7345777419065789732",
+        "author_uid": "3197010150432173",
+        "sec_uid": "MS4wLjABAAAAgQobEjag23HE6_av1WOa9D2sgbq6B4UMr-j3_fSDrFpsJNMK2Ww06WFE-KqNVjSv",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAgQobEjag23HE6_av1WOa9D2sgbq6B4UMr-j3_fSDrFpsJNMK2Ww06WFE-KqNVjSv"
+      }
+    },
+    "first_seen_at": "2026-12-09T20:31:10+08:00",
+    "last_seen_at": "2026-12-09T20:31:10+08:00",
+    "fetch_runs": [
+      "2026-12-09"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7345777419065789732.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-09/7345777419065789732.mp3",
+      "source": "download",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7345777419065789732",
+      "transcript_raw": "跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输补充信息：跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输关键词：货车司机、卡车司机生活、货运行业、货运、货车司机的生活、货物运输、货车司机的心酸",
+      "transcript_clean": "跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输补充信息：跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输关键词：货车司机、卡车司机生活、货运行业、货运、货车司机的生活、货物运输、货车司机的心酸",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-09/7345777419065789732.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "analysis": {
+      "video_id": "7345777419065789732",
+      "summary": "货运之旅成哥新能源二手车围绕“货车司机”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输。跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输补充信息：跑货运也要靠运气，能干一单离开鹤山吗？今天还能做多少流水#货车司机 #货车司机的心酸 #卡车司机生活 #货运行业 #货运 #货车司机的生活 #货物运输关键词：货车司机、卡车司机生活、货运行业、货运、货车司机的生活、货物运输、货车司机的心酸 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "货车司机为什么总是做不出来结果？",
+        "先把卡车司机生活想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕货车司机组织标题与开头。",
+        "用卡车司机生活和货运行业补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "货车司机",
+        "卡车司机生活",
+        "货运行业"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-09/7345777419065789732.json",
+      "processed_at": "2026-12-09T20:34:00+08:00"
+    },
+    "last_error": null
+  },
+  "7367885990993677607": {
+    "video_id": "7367885990993677607",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7367885990993677607",
+      "title": "黄梅戏（小辞店）《送哥送到大河口》#黄梅戏经典唱段 谢思琴 国家一级演员@谢思琴",
+      "publish_time": "2024-05-11T23:20:00+08:00",
+      "video_url": "https://www.douyin.com/video/7367885990993677607",
+      "cover_url": "",
+      "like_count": 269,
+      "comment_count": 60,
+      "share_count": 47,
+      "collect_count": 34,
+      "description": "黄梅戏（小辞店）《送哥送到大河口》#黄梅戏经典唱段 谢思琴 国家一级演员@谢思琴",
+      "text_hint": "黄梅戏（小辞店）《送哥送到大河口》#黄梅戏经典唱段 谢思琴 国家一级演员@谢思琴",
+      "topic_tags": [
+        "黄梅戏经典唱段"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/1abc695c-7ee9-4496-8b6c-9d070aa08467",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7367885990993677607",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-09T20:31:10+08:00",
+    "last_seen_at": "2026-12-09T20:31:10+08:00",
+    "fetch_runs": [
+      "2026-12-09"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
   }
 }
