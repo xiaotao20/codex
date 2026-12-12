@@ -85433,5 +85433,585 @@
       "processed_at": "2026-12-12T00:19:09+08:00"
     },
     "last_error": null
+  },
+  "7596978436120268084": {
+    "video_id": "7596978436120268084",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "奈小妹",
+      "video_id": "7596978436120268084",
+      "title": "高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025",
+      "publish_time": "2026-01-19T15:56:38+08:00",
+      "video_url": "https://www.douyin.com/video/7596978436120268084",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d00905b684eb57f3953afa7ed201c39b~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112447600&x-signature=GDf%2BgTficHbtjI3weqG4UK0hRVc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261212233012601C87CF7EE8C9313425",
+      "like_count": 965,
+      "comment_count": 1,
+      "share_count": 21,
+      "collect_count": 29,
+      "description": "高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025",
+      "text_hint": "高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025",
+      "topic_tags": [
+        "沈梦辰说高旭给自己爽文男主",
+        "声鸣远扬2025"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/6fa9c27101c74403005f76058942beaa/6b1d92e4/video/tos/cn/tos-cn-ve-0015c800/oUhAWBAQZ0iIRE2rPIgSoudQatIP4IjR35iQY/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1485&bt=1485&cs=0&ds=6&ft=CZdgCYlIDyjNl~VQ9wiO-nXhd.RWN.eR3-ApQX&mime_type=video_mp4&qs=1&rc=PDNnNjxpPGQ5ZWc2aGRnN0BpamptZHA5cjt4ODMzNGkzM0A1NmFhLV5hNjExYy8wYTJfYSNgZHJgMmQ0NGphLS1kLS9zcw%3D%3D&btag=c0000e00020000&cquery=100w_100B_100H_100K_100o&dy_q=1797089412&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=20261212233012601C87CF7EE8C9313425",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7596978436120268084.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7596978436120268084.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 48.136,
+      "raw_payload": {
+        "aweme_id": "7596978436120268084",
+        "author_uid": "98503084673",
+        "sec_uid": "MS4wLjABAAAAkX6CLk73_4wpwEmhzroYKtu7Br9jjY9WFJk6MY75lAs",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAkX6CLk73_4wpwEmhzroYKtu7Br9jjY9WFJk6MY75lAs"
+      }
+    },
+    "first_seen_at": "2026-12-12T23:29:51+08:00",
+    "last_seen_at": "2026-12-12T23:29:51+08:00",
+    "fetch_runs": [
+      "2026-12-12"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7596978436120268084.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7596978436120268084.mp3",
+      "source": "download",
+      "processed_at": "2026-12-12T23:31:14+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7596978436120268084",
+      "transcript_raw": "高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025补充信息：高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025关键词：沈梦辰说高旭给自己爽文男主、声鸣远扬2025",
+      "transcript_clean": "高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025补充信息：高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025关键词：沈梦辰说高旭给自己爽文男主、声鸣远扬2025",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-12/7596978436120268084.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "analysis": {
+      "video_id": "7596978436120268084",
+      "summary": "奈小妹围绕“沈梦辰说高旭给自己爽文男主”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025。高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025补充信息：高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主 #声鸣远扬2025关键词：沈梦辰说高旭给自己爽文男主、声鸣远扬2025 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "沈梦辰说高旭给自己爽文男主为什么总是做不出来结果？",
+        "先把声鸣远扬2025想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕沈梦辰说高旭给自己爽文男主组织标题与开头。",
+        "用声鸣远扬2025和高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "沈梦辰说高旭给自己爽文男主",
+        "声鸣远扬2025",
+        "高旭：我给自己写点爽文剧本怎么了#沈梦辰说高旭给自己爽文男主"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-12/7596978436120268084.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "last_error": null
+  },
+  "7369798797553061160": {
+    "video_id": "7369798797553061160",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "焊工小高焊接技术中心",
+      "video_id": "7369798797553061160",
+      "title": "为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接",
+      "publish_time": "2024-05-17T11:03:27+08:00",
+      "video_url": "https://www.douyin.com/video/7369798797553061160",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/f273040bda71d422d0c9d65433ace103~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112447600&x-signature=4IrKyhQAt5Z1FwONr26Vy4bW1e4%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612122330158EDF6BDCCB36AE1EFEBB",
+      "like_count": 722,
+      "comment_count": 36,
+      "share_count": 63,
+      "collect_count": 272,
+      "description": "为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接",
+      "text_hint": "为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接",
+      "topic_tags": [
+        "立焊",
+        "焊接",
+        "电焊"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/84fb38efe8620c3efafca7279b3f4217/6b1d943c/video/tos/cn/tos-cn-ve-0015c800/oQfdQCDnBlbAeo5h4msMAhyI258HM9ARviBy1g/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1274&bt=1274&cs=0&ds=6&ft=CZdgCYlIDyjNl~VQ9w3O-nXhd.RWN.eR3-ApQX&mime_type=video_mp4&qs=1&rc=OWdpZTY3PDtkOTU2NmY2aUBpamppbmQ6ZnJmczMzNGkzM0AwNS8uYi41XjMxYTZiYzIvYSNwcm0xcjRnYjBgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1797089415&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=202612122330158EDF6BDCCB36AE1EFEBB",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7369798797553061160.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7369798797553061160.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 389.067,
+      "raw_payload": {
+        "aweme_id": "7369798797553061160",
+        "author_uid": "85072464275",
+        "sec_uid": "MS4wLjABAAAAJ9XEj4LNtiBaibrCcQl8NcJqZ3p7cPopxKbp5Ha-DPY",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAJ9XEj4LNtiBaibrCcQl8NcJqZ3p7cPopxKbp5Ha-DPY"
+      }
+    },
+    "first_seen_at": "2026-12-12T23:29:51+08:00",
+    "last_seen_at": "2026-12-12T23:29:51+08:00",
+    "fetch_runs": [
+      "2026-12-12"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7369798797553061160.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7369798797553061160.mp3",
+      "source": "download",
+      "processed_at": "2026-12-12T23:32:57+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7369798797553061160",
+      "transcript_raw": "为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接补充信息：为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接关键词：立焊、焊接、电焊",
+      "transcript_clean": "为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接补充信息：为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接关键词：立焊、焊接、电焊",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-12/7369798797553061160.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "analysis": {
+      "video_id": "7369798797553061160",
+      "summary": "焊工小高焊接技术中心围绕“立焊”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接。为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接补充信息：为什么立焊焊不好，是不是你也遇到这种问题了#立焊#电焊 #焊接关键词：立焊、焊接、电焊 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "立焊为什么总是做不出来结果？",
+        "先把焊接想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕立焊组织标题与开头。",
+        "用焊接和电焊补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "立焊",
+        "焊接",
+        "电焊"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-12/7369798797553061160.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "last_error": null
+  },
+  "7361323535966473512": {
+    "video_id": "7361323535966473512",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "成都航空装备展",
+      "video_id": "7361323535966473512",
+      "title": "涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天",
+      "publish_time": "2024-04-24T14:55:09+08:00",
+      "video_url": "https://www.douyin.com/video/7361323535966473512",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/233d3625ce8ef26901ad3fcdd42dc909~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112447600&x-signature=Y%2B2Sbe9lJJpyyuDVoh1X%2Bmzv4LM%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261212233017962FBAFAC558E49C6072",
+      "like_count": 617,
+      "comment_count": 7,
+      "share_count": 121,
+      "collect_count": 363,
+      "description": "涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天",
+      "text_hint": "涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天",
+      "topic_tags": [
+        "科普",
+        "大型机械",
+        "航空航天"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/b951cadce1a8d8e0781cf62f2082467e/6b1d9395/video/tos/cn/tos-cn-ve-15/oIAzFQzRIABhO3NStAAgElDfOFDZpkCYEmdeDA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=521&bt=521&cs=0&ds=6&ft=CZdgCYlIDyjNl~VQ9wpO-nXhd.RWN.eR3-ApQX&mime_type=video_mp4&qs=1&rc=aWRmNTRmM2VmMzk2aTYzOEBpMzVzamc6ZmZkcjMzNGkzM0AuLjEtNjFeNS8xLmAtM2MxYSNmLy5icjRvbGhgLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1797089417&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261212233017962FBAFAC558E49C6072",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7361323535966473512.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7361323535966473512.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 220.938,
+      "raw_payload": {
+        "aweme_id": "7361323535966473512",
+        "author_uid": "4471062696824104",
+        "sec_uid": "MS4wLjABAAAA53YGmhCehlU4fNRwV_2kB6ZhsBhQiQH33mMV0xMLGc-yzB8_JPIO9I-cgJoJZNo_",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA53YGmhCehlU4fNRwV_2kB6ZhsBhQiQH33mMV0xMLGc-yzB8_JPIO9I-cgJoJZNo_"
+      }
+    },
+    "first_seen_at": "2026-12-12T23:29:51+08:00",
+    "last_seen_at": "2026-12-12T23:29:51+08:00",
+    "fetch_runs": [
+      "2026-12-12"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7361323535966473512.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7361323535966473512.mp3",
+      "source": "download",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7361323535966473512",
+      "transcript_raw": "涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天补充信息：涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天关键词：科普、大型机械、航空航天",
+      "transcript_clean": "涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天补充信息：涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天关键词：科普、大型机械、航空航天",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-12/7361323535966473512.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "analysis": {
+      "video_id": "7361323535966473512",
+      "summary": "成都航空装备展围绕“科普”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天。涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天补充信息：涡桨、涡轴、涡扇三款航空发动机讲解#科普 #大型机械 #航空航天关键词：科普、大型机械、航空航天 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "科普为什么总是做不出来结果？",
+        "先把大型机械想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕科普组织标题与开头。",
+        "用大型机械和航空航天补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "科普",
+        "大型机械",
+        "航空航天"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-12/7361323535966473512.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "last_error": null
+  },
+  "7480559805216656699": {
+    "video_id": "7480559805216656699",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7480559805216656699",
+      "title": "北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音",
+      "publish_time": "2025-03-11T14:32:00+08:00",
+      "video_url": "https://www.douyin.com/video/7480559805216656699",
+      "cover_url": "",
+      "like_count": 33,
+      "comment_count": 4,
+      "share_count": 7,
+      "collect_count": 6,
+      "description": "北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音",
+      "text_hint": "北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音",
+      "topic_tags": [
+        "京剧",
+        "戏曲",
+        "国粹",
+        "青年戏曲传播者",
+        "谁说戏曲不抖音"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/af6be69db463794a0783dcd7e9dd0a39/6b1d94ba/video/tos/cn/tos-cn-ve-15c000-ce/oAFExlnIiZuDxCbtwGe9EfExFAA92g02ek4HuQ/?a=6383&br=385&bt=385&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100o_100w_100B_100x_100z&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797089434&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNl~VQ9wrO-nXhd.RWN.eR3-ApQX&is_ssr=1&l=202612122330338231208F042883CD9697&lr=all&mime_type=video_mp4&qs=12&rc=ZGY5NjtlN2Y4ZGVkZGU1aUBpM3FxdXU5cms3eTMzbGkzNEBjMl80NTQyNjYxXzRhLS1jYSM2bDIuMmRrZjVgLS1kLWJzcw%3D%3D&__vid=7480559805216656699",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7480559805216656699.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7480559805216656699.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7480559805216656699",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-12T23:29:51+08:00",
+    "last_seen_at": "2026-12-12T23:29:51+08:00",
+    "fetch_runs": [
+      "2026-12-12"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7480559805216656699.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7480559805216656699.mp3",
+      "source": "download",
+      "processed_at": "2026-12-12T23:31:29+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7480559805216656699",
+      "transcript_raw": "北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音补充信息：北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音关键词：京剧、戏曲、国粹、青年戏曲传播者、谁说戏曲不抖音",
+      "transcript_clean": "北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音补充信息：北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音关键词：京剧、戏曲、国粹、青年戏曲传播者、谁说戏曲不抖音",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-12/7480559805216656699.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "analysis": {
+      "video_id": "7480559805216656699",
+      "summary": "知雪围绕“京剧”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音。北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音补充信息：北京京剧院优秀演员王超，演唱的京剧《温凉盏》。#京剧 #戏曲 #国粹 #青年戏曲传播者 #谁说戏曲不抖音关键词：京剧、戏曲、国粹、青年戏曲传播者、谁说戏曲不抖音 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "京剧为什么总是做不出来结果？",
+        "先把戏曲想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕京剧组织标题与开头。",
+        "用戏曲和国粹补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "京剧",
+        "戏曲",
+        "国粹"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-12/7480559805216656699.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "last_error": null
+  },
+  "7182172778131361084": {
+    "video_id": "7182172778131361084",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7182172778131361084",
+      "title": "在抖音记录美好生活20261212",
+      "publish_time": "2026-12-12T23:31:08+08:00",
+      "video_url": "https://www.douyin.com/video/7182172778131361084",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261212",
+      "text_hint": "在抖音记录美好生活20261212",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/5f9e8241-5027-419c-b67d-2f87c8e2f2c7",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7182172778131361084",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-12T23:29:51+08:00",
+    "last_seen_at": "2026-12-12T23:29:51+08:00",
+    "fetch_runs": [
+      "2026-12-12"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7442522419425774889": {
+    "video_id": "7442522419425774889",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "茶农不会玩说唱（不一样的云南）",
+      "video_id": "7442522419425774889",
+      "title": "这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行",
+      "publish_time": "2024-11-29T10:28:47+08:00",
+      "video_url": "https://www.douyin.com/video/7442522419425774889",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/90e1f138763cdab7e2ec2380518518ea~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112447600&x-signature=fAV3hiMG3CFgfofrt3AHGPOZIGk%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612122330474370B5E42CDDDDE5B516",
+      "like_count": 7562,
+      "comment_count": 251,
+      "share_count": 484,
+      "collect_count": 276,
+      "description": "这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行",
+      "text_hint": "这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行",
+      "topic_tags": [
+        "让全世界看到不一样的云南",
+        "执子之手",
+        "旅行"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/bf9dd3fb3a9bc081674eeed7321207d2/6b1d9397/video/tos/cn/tos-cn-ve-0015c800/oM9JKA9rA1fIsiUnESCFEWLSQBtf8UMJGgDNA1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=3165&bt=3165&cs=0&ds=4&ft=CZdgCYlIDyjNl~VQ9wFO-nXhd.RWN.eR3-ApQX&mime_type=video_mp4&qs=0&rc=ODdlaWVmPGhnZmk7ZGZlZEBpM3BwZ3Q5cmlsdzMzNGkzM0A2MF9iYS81NTMxXzQuNWBeYSMuX2pxMmRjXzFgLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100x_100z_100o_100w_100B&dy_q=1797089447&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=202612122330474370B5E42CDDDDE5B516",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7442522419425774889.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7442522419425774889.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 192.771,
+      "raw_payload": {
+        "aweme_id": "7442522419425774889",
+        "author_uid": "3943267761394739",
+        "sec_uid": "MS4wLjABAAAATxQPSGyeMlkqWYbhPFvN82TW4RygY3B5q51PUHPB4lFz3DGZDd4C9N95CQK5X8z2",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAATxQPSGyeMlkqWYbhPFvN82TW4RygY3B5q51PUHPB4lFz3DGZDd4C9N95CQK5X8z2"
+      }
+    },
+    "first_seen_at": "2026-12-12T23:29:51+08:00",
+    "last_seen_at": "2026-12-12T23:29:51+08:00",
+    "fetch_runs": [
+      "2026-12-12"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7442522419425774889.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7442522419425774889.mp3",
+      "source": "download",
+      "processed_at": "2026-12-12T23:32:21+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7442522419425774889",
+      "transcript_raw": "这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行补充信息：这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行关键词：让全世界看到不一样的云南、执子之手、旅行",
+      "transcript_clean": "这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行补充信息：这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行关键词：让全世界看到不一样的云南、执子之手、旅行",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-12/7442522419425774889.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "analysis": {
+      "video_id": "7442522419425774889",
+      "summary": "茶农不会玩说唱（不一样的云南）围绕“让全世界看到不一样的云南”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行。这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行补充信息：这里面的这些地方，你都去过吗？ 哪里有你的记忆呢？#让全世界看到不一样的云南 #执子之手  #旅行关键词：让全世界看到不一样的云南、执子之手、旅行 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "让全世界看到不一样的云南为什么总是做不出来结果？",
+        "先把执子之手想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕让全世界看到不一样的云南组织标题与开头。",
+        "用执子之手和旅行补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "让全世界看到不一样的云南",
+        "执子之手",
+        "旅行"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-12/7442522419425774889.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "last_error": null
+  },
+  "7448119496306380032": {
+    "video_id": "7448119496306380032",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7448119496306380032",
+      "title": "12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手",
+      "publish_time": "2024-12-14T04:27:00+08:00",
+      "video_url": "https://www.douyin.com/video/7448119496306380032",
+      "cover_url": "",
+      "like_count": 512,
+      "comment_count": 15,
+      "share_count": 402,
+      "collect_count": 223,
+      "description": "12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手",
+      "text_hint": "12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手",
+      "topic_tags": [
+        "辅食教程",
+        "辅食",
+        "宝宝辅食",
+        "辅食分享",
+        "每日辅食"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/64d5243adbd1bbc0b7ffac7d6c1904c6/6b1d93d5/video/tos/cn/tos-cn-ve-0015c800/oge1IABnAgnEad91aEvgfQPAdnGDXFwgQN4iMA/?a=6383&br=913&bt=913&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100B_100x_100z_100o_100w&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797089463&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNl~VQ9wJO-nXhd.RWN.eR3-ApQX&is_ssr=1&l=20261212233103AADB216B8AF6EC6EA65E&lr=all&mime_type=video_mp4&qs=12&rc=aDZnZmk4Z2Y0OzhlaTxpPEBpamltZ3I5cjxqdzMzNGkzM0AuYzQxYl4vX2ExYy5iMzBiYSNuZDZjMmRzZGJgLS1kLWFzcw%3D%3D&__vid=7448119496306380032",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7448119496306380032.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7448119496306380032.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7448119496306380032",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-12T23:29:51+08:00",
+    "last_seen_at": "2026-12-12T23:29:51+08:00",
+    "fetch_runs": [
+      "2026-12-12"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7448119496306380032.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-12/7448119496306380032.mp3",
+      "source": "download",
+      "processed_at": "2026-12-12T23:31:46+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7448119496306380032",
+      "transcript_raw": "12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手补充信息：12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手关键词：辅食教程、辅食、宝宝辅食、辅食分享、每日辅食",
+      "transcript_clean": "12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手补充信息：12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手关键词：辅食教程、辅食、宝宝辅食、辅食分享、每日辅食",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-12/7448119496306380032.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "analysis": {
+      "video_id": "7448119496306380032",
+      "summary": "知雪围绕“辅食教程”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手。12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手补充信息：12月龄宝宝辅食来啦 妈妈们直接抄作业，简单营养 换着口味给宝宝尝试 看看宝宝喜欢吃啥#辅食教程 #辅食 #宝宝辅食 #辅食分享 #每日辅食 @DOU+小助手关键词：辅食教程、辅食、宝宝辅食、辅食分享、每日辅食 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "辅食教程为什么总是做不出来结果？",
+        "先把辅食想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕辅食教程组织标题与开头。",
+        "用辅食和宝宝辅食补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "辅食教程",
+        "辅食",
+        "宝宝辅食"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-12/7448119496306380032.json",
+      "processed_at": "2026-12-12T23:33:07+08:00"
+    },
+    "last_error": null
   }
 }
