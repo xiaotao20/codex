@@ -86013,5 +86013,586 @@
       "processed_at": "2026-12-12T23:33:07+08:00"
     },
     "last_error": null
+  },
+  "7655045234539824838": {
+    "video_id": "7655045234539824838",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "国家预警发布",
+      "video_id": "7655045234539824838",
+      "title": "镇宁县气象台发布雷电黄色预警[Ⅲ/较重]",
+      "publish_time": "2026-06-25T03:25:12+08:00",
+      "video_url": "https://www.douyin.com/video/7655045234539824838",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/76dacd4ace740293cc5c4406f066b0ee~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112530400&x-signature=o%2FQ50VO%2FP2BTcQoKj99aeYghSd8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261213221853DEE9BD31167F04827E22",
+      "like_count": 2,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "镇宁县气象台发布雷电黄色预警[Ⅲ/较重]",
+      "text_hint": "镇宁县气象台发布雷电黄色预警[Ⅲ/较重]",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-dy-o.zjcdn.com/c8fb5d93e313c6d1317ec327ecc07fdf/6b1ed38c/video/tos/cn/tos-cn-ve-0015c800/oQgX6sCfqAEOLjLMA4BN8wWP9MeIDEq9yA5j86/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=421&bt=421&cs=0&ds=3&ft=CZdgCYlIDyjNxIVQ9w8dhnXhd.UsdbC73-ApQX&mime_type=video_mp4&qs=0&rc=MzZpZWQ6aWc2aTkzMzY3N0BpMzZ5eTlrbzg1OzMzNGkzM0AwMmJiNl5eNi0xMi0tYDAwYSNxaTQ1cWducnJhLS1kLTBzcw%3D%3D&btag=c0000e00010000&cc=1f&cquery=100B_100Y_100J_100o_100w&dy_q=1797171533&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261213221853DEE9BD31167F04827E22&req_cdn_type=",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7655045234539824838.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7655045234539824838.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 15.0,
+      "raw_payload": {
+        "aweme_id": "7655045234539824838",
+        "author_uid": "89923475432",
+        "sec_uid": "MS4wLjABAAAA8P_jnqEiVvLPkJF0-XqvMOiY_62I1B5spwwFOk9a9ig",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA8P_jnqEiVvLPkJF0-XqvMOiY_62I1B5spwwFOk9a9ig"
+      }
+    },
+    "first_seen_at": "2026-12-13T22:18:02+08:00",
+    "last_seen_at": "2026-12-13T22:18:02+08:00",
+    "fetch_runs": [
+      "2026-12-13"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7655045234539824838.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7655045234539824838.mp3",
+      "source": "download",
+      "processed_at": "2026-12-13T22:20:22+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7655045234539824838",
+      "transcript_raw": "镇宁县气象台发布雷电黄色预警[Ⅲ/较重]镇宁县气象台发布雷电黄色预警[Ⅲ/较重]补充信息：镇宁县气象台发布雷电黄色预警[Ⅲ/较重]",
+      "transcript_clean": "镇宁县气象台发布雷电黄色预警[Ⅲ/较重]镇宁县气象台发布雷电黄色预警[Ⅲ/较重]补充信息：镇宁县气象台发布雷电黄色预警[Ⅲ/较重]",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-13/7655045234539824838.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "analysis": {
+      "video_id": "7655045234539824838",
+      "summary": "国家预警发布围绕“镇宁县气象台发布雷电黄色预警[Ⅲ/较重]镇宁县气象台发布雷电黄色预警[Ⅲ/较重]补充信息：镇宁县气象台发布雷电黄色预警[Ⅲ/较重]”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "镇宁县气象台发布雷电黄色预警[Ⅲ/较重]。镇宁县气象台发布雷电黄色预警[Ⅲ/较重]镇宁县气象台发布雷电黄色预警[Ⅲ/较重]补充信息：镇宁县气象台发布雷电黄色预警[Ⅲ/较重] 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "镇宁县气象台发布雷电黄色预警[Ⅲ/较重]镇宁县气象台发布雷电黄色预警[Ⅲ/较重]补充信息：镇宁县气象台发布雷电黄色预警[Ⅲ/较重]为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕镇宁县气象台发布雷电黄色预警[Ⅲ/较重]镇宁县气象台发布雷电黄色预警[Ⅲ/较重]补充信息：镇宁县气象台发布雷电黄色预警[Ⅲ/较重]组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "镇宁县气象台发布雷电黄色预警[Ⅲ/较重]镇宁县气象台发布雷电黄色预警[Ⅲ/较重]补充信息：镇宁县气象台发布雷电黄色预警[Ⅲ/较重]",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-13/7655045234539824838.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "last_error": null
+  },
+  "7386907982493224255": {
+    "video_id": "7386907982493224255",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7386907982493224255",
+      "title": "在抖音记录美好生活20261213",
+      "publish_time": "2026-12-13T22:20:20+08:00",
+      "video_url": "https://www.douyin.com/video/7386907982493224255",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261213",
+      "text_hint": "在抖音记录美好生活20261213",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/c677ec85-3d5d-474c-908d-f33ee997c185",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7386907982493224255",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-13T22:18:02+08:00",
+    "last_seen_at": "2026-12-13T22:18:02+08:00",
+    "fetch_runs": [
+      "2026-12-13"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7394772631615999272": {
+    "video_id": "7394772631615999272",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "历史校尉",
+      "video_id": "7394772631615999272",
+      "title": "平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举",
+      "publish_time": "2024-07-23T18:14:39+08:00",
+      "video_url": "https://www.douyin.com/video/7394772631615999272",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/4f8a900eb9f436b19f7b818f10561fec~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112530400&x-signature=oJSNWPVRgAqpjIsOUkaoJhr2qg8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612132219324FC9A3EEDFC41C2E62A5",
+      "like_count": 274,
+      "comment_count": 22,
+      "share_count": 27,
+      "collect_count": 35,
+      "description": "平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举",
+      "text_hint": "平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举",
+      "topic_tags": [
+        "贵州方言",
+        "科举",
+        "陈氏家族"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/b0cc85ef1f55d21dfb61c5776e97268f/6b1ed4b9/video/tos/cn/tos-cn-ve-15/oUtS8AMPse9B9W7fNGfjKhEBAQPACtuI9q9wQY/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1857&bt=1857&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9w6dhnXhd.UsdbC73-ApQX&mime_type=video_mp4&qs=0&rc=OjRoODg0ZzpmNmQ6NzRoZkBpM2l5Z3E5cm5ydDMzNGkzM0A1XzUxXi0wXjAxX181NjFjYSNvYGFoMmRjL2NgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1797171572&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=202612132219324FC9A3EEDFC41C2E62A5",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7394772631615999272.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7394772631615999272.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 277.134,
+      "raw_payload": {
+        "aweme_id": "7394772631615999272",
+        "author_uid": "101659138056",
+        "sec_uid": "MS4wLjABAAAAflTPJ4sBKm6HfTCLwoI4jCNvO_avL-GviCeRAFTugTs",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAflTPJ4sBKm6HfTCLwoI4jCNvO_avL-GviCeRAFTugTs"
+      }
+    },
+    "first_seen_at": "2026-12-13T22:18:02+08:00",
+    "last_seen_at": "2026-12-13T22:18:02+08:00",
+    "fetch_runs": [
+      "2026-12-13"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7394772631615999272.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7394772631615999272.mp3",
+      "source": "download",
+      "processed_at": "2026-12-13T22:21:53+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7394772631615999272",
+      "transcript_raw": "平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举补充信息：平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举关键词：贵州方言、科举、陈氏家族",
+      "transcript_clean": "平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举补充信息：平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举关键词：贵州方言、科举、陈氏家族",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-13/7394772631615999272.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "analysis": {
+      "video_id": "7394772631615999272",
+      "summary": "历史校尉围绕“贵州方言”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举。平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举补充信息：平坝白云陈家“一门四进士•父子两翰林”具体情况 在陈法的带动下，平坝白云陈家于清康熙至嘉庆年间，出进士四人，其中陈法、陈庆升父子二人被钦定为翰林院庶吉士，彰显了读书人的高度荣光。#贵州方言#陈氏家族 #科举关键词：贵州方言、科举、陈氏家族 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "贵州方言为什么总是做不出来结果？",
+        "先把科举想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕贵州方言组织标题与开头。",
+        "用科举和陈氏家族补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "贵州方言",
+        "科举",
+        "陈氏家族"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-13/7394772631615999272.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "last_error": null
+  },
+  "7556494164909952307": {
+    "video_id": "7556494164909952307",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7556494164909952307",
+      "title": "一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱",
+      "publish_time": "2025-10-02T05:36:00+08:00",
+      "video_url": "https://www.douyin.com/video/7556494164909952307",
+      "cover_url": "",
+      "like_count": 410000,
+      "comment_count": 6869,
+      "share_count": 258000,
+      "collect_count": 134000,
+      "description": "一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱",
+      "text_hint": "一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱",
+      "topic_tags": [
+        "涨知识",
+        "经济学思维",
+        "财富思维",
+        "青年创作者计划",
+        "赚钱"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/c1280bee9253868551ac9610a626e001/6b1ed64e/video/tos/cn/tos-cn-ve-15/o0GQHJDoEFALVeiAItDDof6bC8pnfrGeoEMfJE/?a=6383&br=1027&bt=1027&btag=c0000e00038000&cd=0%7C0%7C0%7C3&ch=26&cquery=100z_100o_100w_100B_100x&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1797171588&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&ft=CZdgCYlIDyjNxIVQ9wiHhnXhd.UsdbC73-ApQX&is_ssr=1&l=202612132219484E02E0E6F5368EC47D70&lr=all&mime_type=video_mp4&qs=1&rc=Ojc5ZDVmNjo7ZWlkNzRkPEBpM3huc285cnkzNjMzNGkzM0A2MjUwMjQuNjUxNWBeYmJgYSNeb2dmMmRza2NhLS1kLWFzcw%3D%3D&__vid=7556494164909952307",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7556494164909952307.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7556494164909952307.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7556494164909952307",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-13T22:18:02+08:00",
+    "last_seen_at": "2026-12-13T22:18:02+08:00",
+    "fetch_runs": [
+      "2026-12-13"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7556494164909952307.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7556494164909952307.mp3",
+      "source": "download",
+      "processed_at": "2026-12-13T22:20:57+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7556494164909952307",
+      "transcript_raw": "一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱补充信息：一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱关键词：涨知识、经济学思维、财富思维、青年创作者计划、赚钱",
+      "transcript_clean": "一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱补充信息：一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱关键词：涨知识、经济学思维、财富思维、青年创作者计划、赚钱",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-13/7556494164909952307.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "analysis": {
+      "video_id": "7556494164909952307",
+      "summary": "知雪围绕“涨知识”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱。一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱补充信息：一条鱼让你搞懂经济学，碾压身边90%的人#涨知识 #经济学思维 #财富思维 #青年创作者计划 #赚钱关键词：涨知识、经济学思维、财富思维、青年创作者计划、赚钱 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "涨知识为什么总是做不出来结果？",
+        "先把经济学思维想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕涨知识组织标题与开头。",
+        "用经济学思维和财富思维补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "涨知识",
+        "经济学思维",
+        "财富思维"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-13/7556494164909952307.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "last_error": null
+  },
+  "7547300542096559417": {
+    "video_id": "7547300542096559417",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "四锅水母",
+      "video_id": "7547300542096559417",
+      "title": "种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂",
+      "publish_time": "2025-09-07T19:00:45+08:00",
+      "video_url": "https://www.douyin.com/video/7547300542096559417",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/73df2e693ae331e9bea1304989d06393~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112530400&x-signature=H7hNaWtUijdaiOrAP%2BKsoKuDKC0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612132219569B6733E778F75E1CBF2F",
+      "like_count": 1241,
+      "comment_count": 83,
+      "share_count": 230,
+      "collect_count": 1354,
+      "description": "种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂",
+      "text_hint": "种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂",
+      "topic_tags": [
+        "dou来运动吧",
+        "真实生活分享计划",
+        "运动穿搭",
+        "燃脂的一百种方式",
+        "全身燃脂"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/99f0dc86f368c85627083f2ba12099d3/6b1ed481/video/tos/cn/tos-cn-ve-15c000-ce/o4QVqfsPe0ik6eE8C0B9aJirkbIXwA9I2nmmEA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1600&bt=1600&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9wnHhnXhd.UsdbC73-ApQX&mime_type=video_mp4&qs=0&rc=Zjo6NGg7Z2k7OzZmNzQ2NkBpM29rZHc5cnlwNTMzbGkzNEBfMjYtNC4tX2MxYC4xMjA1YSNqaGpvMmQ0NnJhLS1kLWJzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1797171596&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=202612132219569B6733E778F75E1CBF2F",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7547300542096559417.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7547300542096559417.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 197.434,
+      "raw_payload": {
+        "aweme_id": "7547300542096559417",
+        "author_uid": "106641952139",
+        "sec_uid": "MS4wLjABAAAASjO1vMShBw9BO2ektUn8fnraE4y9T-mD7j37CNU3oaE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAASjO1vMShBw9BO2ektUn8fnraE4y9T-mD7j37CNU3oaE"
+      }
+    },
+    "first_seen_at": "2026-12-13T22:18:02+08:00",
+    "last_seen_at": "2026-12-13T22:18:02+08:00",
+    "fetch_runs": [
+      "2026-12-13"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7547300542096559417.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7547300542096559417.mp3",
+      "source": "download",
+      "processed_at": "2026-12-13T22:21:21+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7547300542096559417",
+      "transcript_raw": "种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂补充信息：种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂关键词：dou来运动吧、真实生活分享计划、运动穿搭、燃脂的一百种方式、全身燃脂",
+      "transcript_clean": "种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂补充信息：种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂关键词：dou来运动吧、真实生活分享计划、运动穿搭、燃脂的一百种方式、全身燃脂",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-13/7547300542096559417.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "analysis": {
+      "video_id": "7547300542096559417",
+      "summary": "四锅水母围绕“dou来运动吧”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂。种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂补充信息：种草一件又薄又结实的正反两面穿上衣！！ \n#dou来运动吧 #真实生活分享计划 #运动穿搭 #燃脂的一百种方式 #全身燃脂关键词：dou来运动吧、真实生活分享计划、运动穿搭、燃脂的一百种方式、全身燃脂 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "dou来运动吧为什么总是做不出来结果？",
+        "先把真实生活分享计划想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕dou来运动吧组织标题与开头。",
+        "用真实生活分享计划和运动穿搭补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "dou来运动吧",
+        "真实生活分享计划",
+        "运动穿搭"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-13/7547300542096559417.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "last_error": null
+  },
+  "7358808959215619366": {
+    "video_id": "7358808959215619366",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "布丁手作",
+      "video_id": "7358808959215619366",
+      "title": "双层向日葵视频教程二",
+      "publish_time": "2024-04-17T20:17:14+08:00",
+      "video_url": "https://www.douyin.com/video/7358808959215619366",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/f78c1cfbb06ad65119d0093b6185faa3~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112530400&x-signature=bZNy3nA0kbGUhGvvrVMh2Ly0Nwo%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261213221959F2E3BBFE02413CA5A66F",
+      "like_count": 359,
+      "comment_count": 15,
+      "share_count": 86,
+      "collect_count": 514,
+      "description": "双层向日葵视频教程二",
+      "text_hint": "双层向日葵视频教程二",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/9d95398e7f6f9b703ea1a2e58c65295f/6b1ed587/video/tos/cn/tos-cn-ve-0015c800/os9fICeQGxNaIyulARnAEyHc9NmguBEAn7DDbd/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1848&bt=1848&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9wBHhnXhd.UsdbC73-ApQX&mime_type=video_mp4&qs=0&rc=NmQzNzY0NWQ8ZzlmNjM7PEBpM2w6aGg6Zjl1cjMzNGkzM0AzYDEwNS8xXl8xNDIyY140YSMuczEwcjRnbWNgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1797171599&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261213221959F2E3BBFE02413CA5A66F",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7358808959215619366.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7358808959215619366.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 456.9,
+      "raw_payload": {
+        "aweme_id": "7358808959215619366",
+        "author_uid": "3439737775334461",
+        "sec_uid": "MS4wLjABAAAAMFfiZdQv0-2adHl63Qv4EnkNErVp3CUEO-zoU_l4SMdww0hZSwEwe2hQhMdhAOtn",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAMFfiZdQv0-2adHl63Qv4EnkNErVp3CUEO-zoU_l4SMdww0hZSwEwe2hQhMdhAOtn"
+      }
+    },
+    "first_seen_at": "2026-12-13T22:18:02+08:00",
+    "last_seen_at": "2026-12-13T22:18:02+08:00",
+    "fetch_runs": [
+      "2026-12-13"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7358808959215619366.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7358808959215619366.mp3",
+      "source": "download",
+      "processed_at": "2026-12-13T22:22:42+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7358808959215619366",
+      "transcript_raw": "双层向日葵视频教程二双层向日葵视频教程二补充信息：双层向日葵视频教程二",
+      "transcript_clean": "双层向日葵视频教程二双层向日葵视频教程二补充信息：双层向日葵视频教程二",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-13/7358808959215619366.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "analysis": {
+      "video_id": "7358808959215619366",
+      "summary": "布丁手作围绕“双层向日葵视频教程二双层向日葵视频教程二补充信息：双层向日葵视频教程二”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "双层向日葵视频教程二。双层向日葵视频教程二双层向日葵视频教程二补充信息：双层向日葵视频教程二 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "双层向日葵视频教程二双层向日葵视频教程二补充信息：双层向日葵视频教程二为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕双层向日葵视频教程二双层向日葵视频教程二补充信息：双层向日葵视频教程二组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "双层向日葵视频教程二双层向日葵视频教程二补充信息：双层向日葵视频教程二",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-13/7358808959215619366.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "last_error": null
+  },
+  "7132380717518163215": {
+    "video_id": "7132380717518163215",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7132380717518163215",
+      "title": "什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人",
+      "publish_time": "2022-08-16T08:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7132380717518163215",
+      "cover_url": "",
+      "like_count": 1378,
+      "comment_count": 92,
+      "share_count": 171,
+      "collect_count": 115,
+      "description": "什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人",
+      "text_hint": "什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人",
+      "topic_tags": [
+        "佛教文化",
+        "我执",
+        "执念",
+        "执念太深",
+        "佛学知识",
+        "佛家文化",
+        "佛学正能量",
+        "学佛修行",
+        "学佛修心",
+        "信佛人",
+        "信佛的人"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/c524820718aed70fa2cead62559ddf64/6b1ed4cc/video/tos/cn/tos-cn-ve-0015c800/9fa8bab8e6744847b164eb769511e794/?a=6383&br=396&bt=396&btag=80000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100z_100o_100w_100B_100x&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797171615&ft=CZdgCYlIDyjNxIVQ9wvHhnXhd.UsdbC73-ApQX&is_ssr=1&l=202612132220144FE5CEFF4B6FDCD8EFCC&lr=all&mime_type=video_mp4&qs=0&rc=ODpmZmhoaTZkPGdkODtkM0Bpajt2c2k6ZjNuZTMzNGkzM0A2MC42Ly9iNi0xLy8wYmE0YSMzcWEvcjQwbXFgLS1kLWFzcw%3D%3D&__vid=7132380717518163215",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7132380717518163215.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7132380717518163215.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7132380717518163215",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-13T22:18:02+08:00",
+    "last_seen_at": "2026-12-13T22:18:02+08:00",
+    "fetch_runs": [
+      "2026-12-13"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7132380717518163215.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-13/7132380717518163215.mp3",
+      "source": "download",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7132380717518163215",
+      "transcript_raw": "什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人补充信息：什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人关键词：佛教文化、我执、执念、执念太深、佛学知识、佛家文化、佛学正能量、学佛修行、学佛修心、信佛人、信佛的人",
+      "transcript_clean": "什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人补充信息：什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人关键词：佛教文化、我执、执念、执念太深、佛学知识、佛家文化、佛学正能量、学佛修行、学佛修心、信佛人、信佛的人",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-13/7132380717518163215.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "analysis": {
+      "video_id": "7132380717518163215",
+      "summary": "知雪围绕“佛教文化”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人。什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人补充信息：什么是我执？执念太深。#佛教文化 #我执 #执念 #执念太深 #佛学知识 #佛家文化 #佛学正能量 #学佛修行 #学佛修心 #信佛人 #信佛的人关键词：佛教文化、我执、执念、执念太深、佛学知识、佛家文化、佛学正能量、学佛修行、学佛修心、信佛人、信佛的人 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "佛教文化为什么总是做不出来结果？",
+        "先把我执想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕佛教文化组织标题与开头。",
+        "用我执和执念补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "佛教文化",
+        "我执",
+        "执念"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-13/7132380717518163215.json",
+      "processed_at": "2026-12-13T22:22:46+08:00"
+    },
+    "last_error": null
   }
 }
