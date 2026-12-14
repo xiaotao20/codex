@@ -86594,5 +86594,353 @@
       "processed_at": "2026-12-13T22:22:46+08:00"
     },
     "last_error": null
+  },
+  "7588505245282569535": {
+    "video_id": "7588505245282569535",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7588505245282569535",
+      "title": "知雪 视频 7588505245282569535",
+      "publish_time": "2026-12-14T23:30:00+08:00",
+      "video_url": "https://www.douyin.com/video/7588505245282569535",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/13dbabce-84d9-4722-9d34-1fdc68bb108b",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7588505245282569535",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-14T23:27:13+08:00",
+    "last_seen_at": "2026-12-14T23:27:13+08:00",
+    "fetch_runs": [
+      "2026-12-14"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7369916928149720358": {
+    "video_id": "7369916928149720358",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7369916928149720358",
+      "title": "知雪 视频 7369916928149720358",
+      "publish_time": "2026-12-14T23:30:00+08:00",
+      "video_url": "https://www.douyin.com/video/7369916928149720358",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/f0073437-3602-4cda-95d6-408284e45037",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7369916928149720358",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-14T23:27:13+08:00",
+    "last_seen_at": "2026-12-14T23:27:13+08:00",
+    "fetch_runs": [
+      "2026-12-14"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7358744415084580136": {
+    "video_id": "7358744415084580136",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7358744415084580136",
+      "title": "知雪 视频 7358744415084580136",
+      "publish_time": "2026-12-14T23:30:00+08:00",
+      "video_url": "https://www.douyin.com/video/7358744415084580136",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/cfe32a08-ca26-4012-80d9-bd492e030867",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7358744415084580136",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-14T23:27:13+08:00",
+    "last_seen_at": "2026-12-14T23:27:13+08:00",
+    "fetch_runs": [
+      "2026-12-14"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7587350665039777059": {
+    "video_id": "7587350665039777059",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7587350665039777059",
+      "title": "知雪 视频 7587350665039777059",
+      "publish_time": "2026-12-14T23:30:00+08:00",
+      "video_url": "https://www.douyin.com/video/7587350665039777059",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/250bca3d-f09c-4722-a821-d288ef31b61f",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7587350665039777059",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-14T23:27:13+08:00",
+    "last_seen_at": "2026-12-14T23:27:13+08:00",
+    "fetch_runs": [
+      "2026-12-14"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7506775574669561138": {
+    "video_id": "7506775574669561138",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7506775574669561138",
+      "title": "知雪 视频 7506775574669561138",
+      "publish_time": "2026-12-14T23:30:00+08:00",
+      "video_url": "https://www.douyin.com/video/7506775574669561138",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/e0c7d7a3-53f8-49e6-9193-361a8688e498",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7506775574669561138",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-14T23:27:13+08:00",
+    "last_seen_at": "2026-12-14T23:27:13+08:00",
+    "fetch_runs": [
+      "2026-12-14"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7568407314844142894": {
+    "video_id": "7568407314844142894",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7568407314844142894",
+      "title": "知雪 视频 7568407314844142894",
+      "publish_time": "2026-12-14T23:30:00+08:00",
+      "video_url": "https://www.douyin.com/video/7568407314844142894",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/8f8a2c02-473e-40c1-94a4-1df945dbbe17",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7568407314844142894",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-14T23:27:13+08:00",
+    "last_seen_at": "2026-12-14T23:27:13+08:00",
+    "fetch_runs": [
+      "2026-12-14"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7339793149163834674": {
+    "video_id": "7339793149163834674",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7339793149163834674",
+      "title": "语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课",
+      "publish_time": "2024-02-26T06:26:00+08:00",
+      "video_url": "https://www.douyin.com/video/7339793149163834674",
+      "cover_url": "",
+      "like_count": 37,
+      "comment_count": 12,
+      "share_count": 48,
+      "collect_count": 26,
+      "description": "语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课",
+      "text_hint": "语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课",
+      "topic_tags": [
+        "部编版小学语文四年级下册",
+        "部编版小学语文",
+        "学习资料分享",
+        "小学语文微课"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/8176ef37f9115a43e31220c6d95c7cc4/6b203790/video/tos/cn/tos-cn-ve-0015c800/oQ63nbP4AD0CETrefQlg8BtMI39CAnlX2AZN3i/?a=6383&br=225&bt=225&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100H_100K_100o_100w_100B&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1797262195&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9w_S~4Xhd.qPYvR03-ApQX&is_ssr=1&l=20261214232954203E317D82EC3A344CBA&lr=all&mime_type=video_mp4&qs=1&rc=ZjdoZDhlZmZmNzxnaDMzZ0BpanhpdzY6Zmg1cTMzNGkzM0AtYzViXmMvXzUxXi4uLl9gYSNfMmtzcjQwcWJgLS1kLS9zcw%3D%3D&__vid=7339793149163834674",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-14/7339793149163834674.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-14/7339793149163834674.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7339793149163834674",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-14T23:27:13+08:00",
+    "last_seen_at": "2026-12-14T23:27:13+08:00",
+    "fetch_runs": [
+      "2026-12-14"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-14/7339793149163834674.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-14/7339793149163834674.mp3",
+      "source": "download",
+      "processed_at": "2026-12-14T23:30:11+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7339793149163834674",
+      "transcript_raw": "语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课补充信息：语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课关键词：部编版小学语文四年级下册、部编版小学语文、学习资料分享、小学语文微课",
+      "transcript_clean": "语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课补充信息：语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课关键词：部编版小学语文四年级下册、部编版小学语文、学习资料分享、小学语文微课",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-14/7339793149163834674.json",
+      "processed_at": "2026-12-14T23:30:11+08:00"
+    },
+    "analysis": {
+      "video_id": "7339793149163834674",
+      "summary": "知雪围绕“部编版小学语文四年级下册”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课。语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课补充信息：语文四年级下册语文园地二《学习运用作比较的方法介绍事物》 部编版小学语文四年级下册语文园地二《学习运用作比较的方法介绍事物》微课+课件#部编版小学语文四年级下册 #部编版小学语文 #学习资料分享 #小学语文微课关键词：部编版小学语文四年级下册、部编版小学语文、学习资料分享、小学语文微课 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "部编版小学语文四年级下册为什么总是做不出来结果？",
+        "先把部编版小学语文想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕部编版小学语文四年级下册组织标题与开头。",
+        "用部编版小学语文和学习资料分享补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "部编版小学语文四年级下册",
+        "部编版小学语文",
+        "学习资料分享"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-14/7339793149163834674.json",
+      "processed_at": "2026-12-14T23:30:12+08:00"
+    },
+    "last_error": null
   }
 }
