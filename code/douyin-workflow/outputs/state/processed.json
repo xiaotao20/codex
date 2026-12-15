@@ -86942,5 +86942,581 @@
       "processed_at": "2026-12-14T23:30:12+08:00"
     },
     "last_error": null
+  },
+  "7614466800100609307": {
+    "video_id": "7614466800100609307",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7614466800100609307",
+      "title": "在抖音记录美好生活20261215",
+      "publish_time": "2026-12-16T04:09:43+08:00",
+      "video_url": "https://www.douyin.com/video/7614466800100609307",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261215",
+      "text_hint": "在抖音记录美好生活20261215",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/56027d33-b6af-4bf5-9b58-5f2e583ee7ff",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7614466800100609307",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-16T04:08:24+08:00",
+    "last_seen_at": "2026-12-16T04:08:24+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7156605902185942303": {
+    "video_id": "7156605902185942303",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "平度",
+      "video_id": "7156605902185942303",
+      "title": "二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长",
+      "publish_time": "2022-10-20T22:46:34+08:00",
+      "video_url": "https://www.douyin.com/video/7156605902185942303",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0026/1e8a7b4f730545298906e4a278f445b5~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112724800&x-signature=1%2BJSFkc277EQCKJdqhCq764d9U0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261216040853CBD6F49FFDE568B243D2",
+      "like_count": 0,
+      "comment_count": 1,
+      "share_count": 3,
+      "collect_count": 4,
+      "description": "二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长",
+      "text_hint": "二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长",
+      "topic_tags": [
+        "传统节日",
+        "绿色生活",
+        "绿水青山我的家",
+        "万物生长"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/1658f41eaf1daf2a1dc03b2a31b990e1/6b21c956/video/tos/cn/tos-cn-ve-0015c800/923a39291ccf4bfea28bf681feb10e77/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&br=579&bt=579&cs=0&ds=3&ft=CZdgCYlIDyjNMRVQ9wofH4Xhd.j6mRf03-ApQX&mime_type=video_mp4&qs=0&rc=NTQ2ZWU8N2k1ZDdnZzQ1OkBpM3hodTs6ZmxvZzMzNGkzM0BiYS9iYjNjNjExM2JfMTZjYSNxamoycjRncjVgLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100D_100J_100o&dy_q=1797365333&l=20261216040853CBD6F49FFDE568B243D2",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7156605902185942303.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7156605902185942303.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 209.723,
+      "raw_payload": {
+        "aweme_id": "7156605902185942303",
+        "author_uid": "106472496331",
+        "sec_uid": "MS4wLjABAAAAw_jeDzAzm4w4QRsh2grvJrLRe-B5JcxMBUVxkOtQZnQ",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAw_jeDzAzm4w4QRsh2grvJrLRe-B5JcxMBUVxkOtQZnQ"
+      }
+    },
+    "first_seen_at": "2026-12-16T04:08:24+08:00",
+    "last_seen_at": "2026-12-16T04:08:24+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7156605902185942303.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7156605902185942303.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T04:11:10+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7156605902185942303",
+      "transcript_raw": "二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长补充信息：二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长关键词：传统节日、绿色生活、绿水青山我的家、万物生长",
+      "transcript_clean": "二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长补充信息：二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长关键词：传统节日、绿色生活、绿水青山我的家、万物生长",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7156605902185942303.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "analysis": {
+      "video_id": "7156605902185942303",
+      "summary": "平度围绕“传统节日”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长。二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长补充信息：二十四节气歌之鬼谷子版#传统节日 #绿色生活 #绿水青山我的家 #万物生长关键词：传统节日、绿色生活、绿水青山我的家、万物生长 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "传统节日为什么总是做不出来结果？",
+        "先把绿色生活想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕传统节日组织标题与开头。",
+        "用绿色生活和绿水青山我的家补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "传统节日",
+        "绿色生活",
+        "绿水青山我的家"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7156605902185942303.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "last_error": null
+  },
+  "7145291017795767552": {
+    "video_id": "7145291017795767552",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "2沉默",
+      "video_id": "7145291017795767552",
+      "title": "21地球的表面",
+      "publish_time": "2022-09-20T10:58:36+08:00",
+      "video_url": "https://www.douyin.com/video/7145291017795767552",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/b80eca2c783aca0f82f947f2c56fd4c6~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112724800&x-signature=b1Tj2x76JKnN3sX0r7DHDV48Kjo%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612160408564009ADC58805C09F812C",
+      "like_count": 156,
+      "comment_count": 48,
+      "share_count": 205,
+      "collect_count": 64,
+      "description": "21地球的表面",
+      "text_hint": "21地球的表面",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/70004474951067318246ed1358009a9f/6b21cc0c/video/tos/cn/tos-cn-ve-0015c800/89f789d90959499f88d946200afc44c5/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=298&bt=298&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wufH4Xhd.j6mRf03-ApQX&mime_type=video_mp4&qs=0&rc=PDk6Z2VlZ2Q2ODk2aTk3aUBpM2RuZmY6ZnVsZjMzNGkzM0BgNDQ1MTQyNjQxMDMuNTU2YSMuLm1mcjRvaGhgLS1kLS9zcw%3D%3D&btag=c0000e00038000&cquery=100w_100B_100x_100z_100o&dy_q=1797365336&l=202612160408564009ADC58805C09F812C",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7145291017795767552.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7145291017795767552.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 900.052,
+      "raw_payload": {
+        "aweme_id": "7145291017795767552",
+        "author_uid": "3759932954391896",
+        "sec_uid": "MS4wLjABAAAAWZO85gTDMz0dIYVEFg6RD6z32HIiFFQYMJ49_HP3ZKS7UJHMu8r8Ok_XjtefOQrS",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAWZO85gTDMz0dIYVEFg6RD6z32HIiFFQYMJ49_HP3ZKS7UJHMu8r8Ok_XjtefOQrS"
+      }
+    },
+    "first_seen_at": "2026-12-16T04:08:24+08:00",
+    "last_seen_at": "2026-12-16T04:08:24+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7145291017795767552.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7145291017795767552.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T04:11:33+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7145291017795767552",
+      "transcript_raw": "21地球的表面21地球的表面补充信息：21地球的表面",
+      "transcript_clean": "21地球的表面21地球的表面补充信息：21地球的表面",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7145291017795767552.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "analysis": {
+      "video_id": "7145291017795767552",
+      "summary": "2沉默围绕“21地球的表面21地球的表面补充信息：21地球的表面”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "21地球的表面。21地球的表面21地球的表面补充信息：21地球的表面 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "21地球的表面21地球的表面补充信息：21地球的表面为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕21地球的表面21地球的表面补充信息：21地球的表面组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "21地球的表面21地球的表面补充信息：21地球的表面",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7145291017795767552.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "last_error": null
+  },
+  "7585039670649261355": {
+    "video_id": "7585039670649261355",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7585039670649261355",
+      "title": "#奇石 #传播奇石文化 #发掘特色旅游资源",
+      "publish_time": "2025-12-18T03:48:00+08:00",
+      "video_url": "https://www.douyin.com/video/7585039670649261355",
+      "cover_url": "",
+      "like_count": 50,
+      "comment_count": 17,
+      "share_count": 4,
+      "collect_count": 5,
+      "description": "#奇石 #传播奇石文化 #发掘特色旅游资源",
+      "text_hint": "#奇石 #传播奇石文化 #发掘特色旅游资源",
+      "topic_tags": [
+        "奇石",
+        "传播奇石文化",
+        "发掘特色旅游资源"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/8bff1b5d00506bb22f7a37878bc21c90/6b21c9be/video/cn/mps/realtime/v1/r/p/v0200fg10000d51ng8nog65vcs7i3060/1cd7f0ca77704882b77670d4cfda4aff/0480283cd2baa9ff505c3f927e972de5/mp4/main.mp4?a=6383&br=3391&bt=3391&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&codec=h264&cquery=100x_100z_100o_100w_100B&cr=3&cs=0&cv=1&definition=720p&dr=0&ds=3&dy_q=1797365352&eid=64256&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&ft=InFJ3Y-5DyjNMRVQ9wHfH4Xhd.j6mRf03-ApQX&is_ssr=1&item_id=7585039670649261355&l=202612160409122C9E2D8C7A26F3D09D1F&logo_type=&lr=all&mime_type=video_mp4&qs=0&rc=aWRkaTczOTo1OzM6ZDM6ZkBpMzNsdnk5cjtxODMzNGkzM0BjMWFgYTQ0XzUxNDRgY2EuYSMzMDRgMmRrZC5hLS1kLS9zcw%3D%3D&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type&__vid=7585039670649261355",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7585039670649261355.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7585039670649261355.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7585039670649261355",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-16T04:08:24+08:00",
+    "last_seen_at": "2026-12-16T04:08:24+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7585039670649261355.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7585039670649261355.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T04:10:29+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7585039670649261355",
+      "transcript_raw": "#奇石 #传播奇石文化 #发掘特色旅游资源#奇石 #传播奇石文化 #发掘特色旅游资源补充信息：#奇石 #传播奇石文化 #发掘特色旅游资源关键词：奇石、传播奇石文化、发掘特色旅游资源",
+      "transcript_clean": "#奇石 #传播奇石文化 #发掘特色旅游资源#奇石 #传播奇石文化 #发掘特色旅游资源补充信息：#奇石 #传播奇石文化 #发掘特色旅游资源关键词：奇石、传播奇石文化、发掘特色旅游资源",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7585039670649261355.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "analysis": {
+      "video_id": "7585039670649261355",
+      "summary": "知雪围绕“奇石”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#奇石 #传播奇石文化 #发掘特色旅游资源。#奇石 #传播奇石文化 #发掘特色旅游资源#奇石 #传播奇石文化 #发掘特色旅游资源补充信息：#奇石 #传播奇石文化 #发掘特色旅游资源关键词：奇石、传播奇石文化、发掘特色旅游资源 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "奇石为什么总是做不出来结果？",
+        "先把传播奇石文化想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕奇石组织标题与开头。",
+        "用传播奇石文化和发掘特色旅游资源补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "奇石",
+        "传播奇石文化",
+        "发掘特色旅游资源"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7585039670649261355.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "last_error": null
+  },
+  "7316880885935049996": {
+    "video_id": "7316880885935049996",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "司徒骏文",
+      "video_id": "7316880885935049996",
+      "title": "今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐",
+      "publish_time": "2023-12-26T20:35:15+08:00",
+      "video_url": "https://www.douyin.com/video/7316880885935049996",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/b278bf1b97862a0037adcbeba69df8ea~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112724800&x-signature=0%2BQW7qN1ChsHUiaGUNyViPuJxy8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261216040919141EE2BD6A0734122844",
+      "like_count": 95,
+      "comment_count": 37,
+      "share_count": 18,
+      "collect_count": 24,
+      "description": "今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐",
+      "text_hint": "今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐",
+      "topic_tags": [
+        "戴上耳机",
+        "音乐分享",
+        "来点音药",
+        "音乐即自由",
+        "每日推荐音乐"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/c3013cb4d233b922c6ff76f92343d6e6/6b21c988/video/cn/mps/realtime/v1/r/p/v0300fg10000cm5celjc77u86uhbqu60/769da9fe7239435f864f9b988c3ba1fc/aabb225713a2373c2c25f14b069f8656/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=686&bt=686&cs=0&ds=3&eid=64256&ft=InFJ3Y-5DyjNMRVQ9wZfH4Xhd.j6mRf03-ApQX&mime_type=video_mp4&qs=0&rc=ZjRlZjtlaTlpNjw1aDxnOUBpM3hleDs6Zm9mcDMzNGkzM0BjXjA1NjYxNTIxMDRjXjY0YSMzbmUzcjRnYjJgLS1kLTBzcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100x_100z_100o_100w_100B&definition=720p&dy_q=1797365359&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7316880885935049996&l=20261216040919141EE2BD6A0734122844&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7316880885935049996.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7316880885935049996.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 233.363,
+      "raw_payload": {
+        "aweme_id": "7316880885935049996",
+        "author_uid": "3803954042907175",
+        "sec_uid": "MS4wLjABAAAAJjAPUFpm7Zz_S5VnuCwJTaLr_OFlFS0ymUDwcpylALxV1UpK9J45cDMOb8M_Z1lO",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAJjAPUFpm7Zz_S5VnuCwJTaLr_OFlFS0ymUDwcpylALxV1UpK9J45cDMOb8M_Z1lO"
+      }
+    },
+    "first_seen_at": "2026-12-16T04:08:24+08:00",
+    "last_seen_at": "2026-12-16T04:08:24+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7316880885935049996.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7316880885935049996.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T04:10:45+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7316880885935049996",
+      "transcript_raw": "今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐补充信息：今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐关键词：戴上耳机、音乐分享、来点音药、音乐即自由、每日推荐音乐",
+      "transcript_clean": "今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐补充信息：今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐关键词：戴上耳机、音乐分享、来点音药、音乐即自由、每日推荐音乐",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7316880885935049996.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "analysis": {
+      "video_id": "7316880885935049996",
+      "summary": "司徒骏文围绕“戴上耳机”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐。今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐补充信息：今天老电脑里翻到了十一年前的视频，现在听依旧是回忆满满，舒舒服服。@梅易居 @蒲炫燃 @两西先生 #戴上耳机 #音乐分享 #来点音药 #音乐即自由 #每日推荐音乐关键词：戴上耳机、音乐分享、来点音药、音乐即自由、每日推荐音乐 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "戴上耳机为什么总是做不出来结果？",
+        "先把音乐分享想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕戴上耳机组织标题与开头。",
+        "用音乐分享和来点音药补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "戴上耳机",
+        "音乐分享",
+        "来点音药"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7316880885935049996.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "last_error": null
+  },
+  "7000265320837451046": {
+    "video_id": "7000265320837451046",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "悠然话史",
+      "video_id": "7000265320837451046",
+      "title": "越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战",
+      "publish_time": "2021-08-25T15:24:57+08:00",
+      "video_url": "https://www.douyin.com/video/7000265320837451046",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/381a7d6014e5e78fa815b11d48434866~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112724800&x-signature=TKQHnXqglveWm9gSnYYQqLF2nis%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026121604092230D9AA06289C5199245F",
+      "like_count": 735,
+      "comment_count": 13,
+      "share_count": 79,
+      "collect_count": 58,
+      "description": "越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战",
+      "text_hint": "越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战",
+      "topic_tags": [
+        "越南人口",
+        "女性",
+        "越战",
+        "美国",
+        "二战"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/4222d4a75749692e4956be600b93cf9f/6b21c97f/video/tos/cn/tos-cn-ve-15/789aa87635eb4ad5b27933c3102e609e/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=340&bt=340&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9w_fH4Xhd.j6mRf03-ApQX&mime_type=video_mp4&qs=4&rc=ZjY8NzRlZGU1M2k5ODg1OEBpajw3ZmY6Zmx5NzMzNGkzM0AxLmI1Xy8zNjMxNTFfM18wYSNycGZtcjQwLWZgLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100D_102u_100o&dy_q=1797365363&l=2026121604092230D9AA06289C5199245F",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7000265320837451046.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7000265320837451046.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 222.135,
+      "raw_payload": {
+        "aweme_id": "7000265320837451046",
+        "author_uid": "1214337162414120",
+        "sec_uid": "MS4wLjABAAAAQq6kc7bLo7JzUtapyBh4GXEqon5pJQkr5EnU_e0N9fzG6VCG_GtA7pMJUkwcZV0P",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAQq6kc7bLo7JzUtapyBh4GXEqon5pJQkr5EnU_e0N9fzG6VCG_GtA7pMJUkwcZV0P"
+      }
+    },
+    "first_seen_at": "2026-12-16T04:08:24+08:00",
+    "last_seen_at": "2026-12-16T04:08:24+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7000265320837451046.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7000265320837451046.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7000265320837451046",
+      "transcript_raw": "越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战补充信息：越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战关键词：越南人口、女性、越战、美国、二战",
+      "transcript_clean": "越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战补充信息：越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战关键词：越南人口、女性、越战、美国、二战",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7000265320837451046.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "analysis": {
+      "video_id": "7000265320837451046",
+      "summary": "悠然话史围绕“越南人口”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战。越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战补充信息：越战损失大量男丁，越南是怎样恢复人口的？为何女性至今抬不起头 #越南人口 #女性 #越战 #美国 #二战关键词：越南人口、女性、越战、美国、二战 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "越南人口为什么总是做不出来结果？",
+        "先把女性想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕越南人口组织标题与开头。",
+        "用女性和越战补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "越南人口",
+        "女性",
+        "越战"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7000265320837451046.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "last_error": null
+  },
+  "7238936948600048954": {
+    "video_id": "7238936948600048954",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7238936948600048954",
+      "title": "#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！",
+      "publish_time": "2023-05-30T11:32:00+08:00",
+      "video_url": "https://www.douyin.com/video/7238936948600048954",
+      "cover_url": "",
+      "like_count": 222,
+      "comment_count": 28,
+      "share_count": 202,
+      "collect_count": 52,
+      "description": "#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！",
+      "text_hint": "#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！",
+      "topic_tags": [
+        "零基础学钩针"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/da34f78044a31fe018aac7fc88272623/6b21c9ba/video/tos/cn/tos-cn-ve-0015c800/oILd8AgIDSnAdNzed9BdZkc0XAzA9AhfQ5FGb0/?a=6383&br=1004&bt=1004&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100o_100w_100B_100x_100z&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797365378&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9wwIH4Xhd.j6mRf03-ApQX&is_ssr=1&l=2026121604093813A47D9EE2CF90A710DF&lr=all&mime_type=video_mp4&qs=12&rc=OTVnOGg2O2Q0N2U8MzU3aEBpMzY0dWU6Zjd3azMzNGkzM0AxYTMxYC9jNS4xMTM0Ni40YSNjaGhwcjRnbm5gLS1kLWFzcw%3D%3D&__vid=7238936948600048954",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7238936948600048954.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7238936948600048954.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7238936948600048954",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-16T04:08:24+08:00",
+    "last_seen_at": "2026-12-16T04:08:24+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7238936948600048954.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7238936948600048954.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T04:11:01+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7238936948600048954",
+      "transcript_raw": "#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！补充信息：#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！关键词：零基础学钩针",
+      "transcript_clean": "#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！补充信息：#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！关键词：零基础学钩针",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7238936948600048954.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "analysis": {
+      "video_id": "7238936948600048954",
+      "summary": "知雪围绕“零基础学钩针”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！。#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！补充信息：#零基础学钩针 梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！关键词：零基础学钩针 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "零基础学钩针为什么总是做不出来结果？",
+        "先把#零基础学钩针想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕零基础学钩针组织标题与开头。",
+        "用#零基础学钩针和梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！#零基础学钩针补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "零基础学钩针",
+        "#零基础学钩针",
+        "梅花一线连第二朵连接教程，创作灵感，张姐爱钩针！#零基础学钩针"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7238936948600048954.json",
+      "processed_at": "2026-12-16T04:11:43+08:00"
+    },
+    "last_error": null
   }
 }
