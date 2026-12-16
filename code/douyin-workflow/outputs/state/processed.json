@@ -87518,5 +87518,629 @@
       "processed_at": "2026-12-16T04:11:43+08:00"
     },
     "last_error": null
+  },
+  "7719333404927413546": {
+    "video_id": "7719333404927413546",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "卷霸图书旗舰店",
+      "video_id": "7719333404927413546",
+      "title": "中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考",
+      "publish_time": "2026-12-15T09:16:14+08:00",
+      "video_url": "https://www.douyin.com/video/7719333404927413546",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-v-c9e10a/oMfohNIgQBAWljQeAHLGB9ZZEr4keRGFGCRzD8~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112782400&x-signature=RtJUFBr7HKdyA9gTo%2Fyilx44US4%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261216201207DA9723D663DF680307DD",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考",
+      "text_hint": "中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考",
+      "topic_tags": [
+        "开卷速查",
+        "中考"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/aa757b5032651a825595cb697f0f5ac1/6b22aa91/video/tos/cn/tos-cn-v-c9e10a/ok1QAJfDDIfV5GrIBl1RIIYIgBHDBE84FQMSEg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&br=1411&bt=1411&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wOCB4Xhd.GqBDj03-ApQX&mime_type=video_mp4&qs=0&rc=OWVnNzRlZmdmZTY3O2Q5aEBpanV5PGs5cnE8ZjMzNDYzM0A2M2BfLzFjNjAxLzBiYDE0YSNlZG9iMmRrNmRhLS1kMDBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_102v_102u_100o&dy_q=1797423127&feature_id=d6a18d7c5414b1f1e95a75faf9147845&l=20261216201207DA9723D663DF680307DD",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7719333404927413546.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7719333404927413546.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 74.746,
+      "raw_payload": {
+        "aweme_id": "7719333404927413546",
+        "author_uid": "111220478366",
+        "sec_uid": "MS4wLjABAAAAls9ALo8_z3AQaG3_QiKDZhKycQpBmrzNXbRxGcDslLo",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAls9ALo8_z3AQaG3_QiKDZhKycQpBmrzNXbRxGcDslLo"
+      }
+    },
+    "first_seen_at": "2026-12-16T20:11:45+08:00",
+    "last_seen_at": "2026-12-16T20:11:45+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7719333404927413546.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7719333404927413546.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T20:13:00+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7719333404927413546",
+      "transcript_raw": "中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考补充信息：中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考关键词：开卷速查、中考",
+      "transcript_clean": "中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考补充信息：中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考关键词：开卷速查、中考",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7719333404927413546.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "analysis": {
+      "video_id": "7719333404927413546",
+      "summary": "卷霸图书旗舰店围绕“开卷速查”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考。中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考补充信息：中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考关键词：开卷速查、中考 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "开卷速查为什么总是做不出来结果？",
+        "先把中考想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕开卷速查组织标题与开头。",
+        "用中考和中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考补充信息：中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考关键词：开卷速查、中考补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "开卷速查",
+        "中考",
+        "中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考补充信息：中考道法历史开卷考，不能带教辅资料的家长看过来，这本专为课本量身定做的速查贴，快给孩子带回去#开卷速查#中考关键词：开卷速查、中考"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7719333404927413546.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "last_error": null
+  },
+  "7658923222629910644": {
+    "video_id": "7658923222629910644",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "李要得",
+      "video_id": "7658923222629910644",
+      "title": "谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得",
+      "publish_time": "2026-07-05T14:13:44+08:00",
+      "video_url": "https://www.douyin.com/video/7658923222629910644",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d55add0c879262e26f0d2fb48c92be60~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112782400&x-signature=yNG1BAjZ1hotaBiF7yAUjTVdk5g%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261216201210EE5C7FBC0280E41D2C5B",
+      "like_count": 2268114,
+      "comment_count": 160084,
+      "share_count": 367932,
+      "collect_count": 61729,
+      "description": "谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得",
+      "text_hint": "谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得",
+      "topic_tags": [
+        "西藏文旅奖励李要得50万奖金",
+        "重庆博主李要得打车直达拉萨",
+        "我也来拍西藏宣传视频了",
+        "李要得"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/b55df446ee60938c413da2252e8d9065/6b22aad7/video/tos/cn/tos-cn-ve-15/oQEj2TDeJ6efguRqTS7tMifEg2yFQDpzCIAAVN/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1341&bt=1341&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wrCB4Xhd.GqBDj03-ApQX&mime_type=video_mp4&qs=0&rc=aTxpNTs7ZTppNGk6ZjhpNkBpajlvb3M5cjp5PDMzNGkzM0AyYzEvYi5eNl8xNGMvL14wYSNxZ2oxMmRzNTFhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1797423130&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261216201210EE5C7FBC0280E41D2C5B",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7658923222629910644.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7658923222629910644.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 141.434,
+      "raw_payload": {
+        "aweme_id": "7658923222629910644",
+        "author_uid": "69540483072",
+        "sec_uid": "MS4wLjABAAAAyUP23JV5mp8sUVaKbRwZVIh4JRub8ndTSC-LHaZqcv8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAyUP23JV5mp8sUVaKbRwZVIh4JRub8ndTSC-LHaZqcv8"
+      }
+    },
+    "first_seen_at": "2026-12-16T20:11:45+08:00",
+    "last_seen_at": "2026-12-16T20:11:45+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7658923222629910644.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7658923222629910644.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T20:13:14+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7658923222629910644",
+      "transcript_raw": "谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得补充信息：谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得关键词：西藏文旅奖励李要得50万奖金、重庆博主李要得打车直达拉萨、我也来拍西藏宣传视频了、李要得",
+      "transcript_clean": "谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得补充信息：谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得关键词：西藏文旅奖励李要得50万奖金、重庆博主李要得打车直达拉萨、我也来拍西藏宣传视频了、李要得",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7658923222629910644.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "analysis": {
+      "video_id": "7658923222629910644",
+      "summary": "李要得围绕“西藏文旅奖励李要得50万奖金”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得。谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得补充信息：谢谢所有喜欢我的人，谢谢西藏 @文化西藏  #西藏文旅奖励李要得50万奖金 #重庆博主李要得打车直达拉萨 #我也来拍西藏宣传视频了 #李要得关键词：西藏文旅奖励李要得50万奖金、重庆博主李要得打车直达拉萨、我也来拍西藏宣传视频了、李要得 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "西藏文旅奖励李要得50万奖金为什么总是做不出来结果？",
+        "先把重庆博主李要得打车直达拉萨想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕西藏文旅奖励李要得50万奖金组织标题与开头。",
+        "用重庆博主李要得打车直达拉萨和我也来拍西藏宣传视频了补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "西藏文旅奖励李要得50万奖金",
+        "重庆博主李要得打车直达拉萨",
+        "我也来拍西藏宣传视频了"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7658923222629910644.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "last_error": null
+  },
+  "7403261631188307241": {
+    "video_id": "7403261631188307241",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "爱车的诺诺",
+      "video_id": "7403261631188307241",
+      "title": "一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车",
+      "publish_time": "2024-08-15T15:16:25+08:00",
+      "video_url": "https://www.douyin.com/video/7403261631188307241",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8f84bb0df0977c4f0ad2d413313bd9df~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112782400&x-signature=rZhWc0dY63tubdJ5Js%2FxPC%2Bg6RI%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261216201212DEAC97E4DCD6B5C39B5E",
+      "like_count": 106,
+      "comment_count": 16,
+      "share_count": 20,
+      "collect_count": 12,
+      "description": "一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车",
+      "text_hint": "一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车",
+      "topic_tags": [
+        "蔚来二手车",
+        "新能源二手车",
+        "现在买蔚来最划算",
+        "蔚来EC7",
+        "抖音汽车"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/a8ea5dc17dc62e91f9a1404450e3221f/6b22ab7f/video/tos/cn/tos-cn-ve-0015c800/o09BcFALhIifavvHhmHMA4N9WEQAIfjdDa0FEg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1680&bt=1680&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wdCB4Xhd.GqBDj03-ApQX&mime_type=video_mp4&qs=1&rc=ODQ1ODs3ZDs8ODs6ZGkzZ0BpMzV1c3E5cjt0dDMzNGkzM0BjLmM2LzUzXy4xLWEyYy4tYSNyMC5lMmRrYnJgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1797423132&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261216201212DEAC97E4DCD6B5C39B5E",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7403261631188307241.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7403261631188307241.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 307.456,
+      "raw_payload": {
+        "aweme_id": "7403261631188307241",
+        "author_uid": "74875241541",
+        "sec_uid": "MS4wLjABAAAA2NwwtsN38fKekBezVWAIc7cPbOBlaEwjHWgRLCcGH_Y",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA2NwwtsN38fKekBezVWAIc7cPbOBlaEwjHWgRLCcGH_Y"
+      }
+    },
+    "first_seen_at": "2026-12-16T20:11:45+08:00",
+    "last_seen_at": "2026-12-16T20:11:45+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7403261631188307241.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7403261631188307241.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T20:14:42+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7403261631188307241",
+      "transcript_raw": "一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车补充信息：一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车关键词：蔚来二手车、新能源二手车、现在买蔚来最划算、蔚来EC7、抖音汽车",
+      "transcript_clean": "一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车补充信息：一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车关键词：蔚来二手车、新能源二手车、现在买蔚来最划算、蔚来EC7、抖音汽车",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7403261631188307241.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "analysis": {
+      "video_id": "7403261631188307241",
+      "summary": "爱车的诺诺围绕“蔚来二手车”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车。一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车补充信息：一年车龄亏12万，小众格调选择EC7配置顶中顶#蔚来二手车 #新能源二手车 #现在买蔚来最划算  #蔚来EC7 #抖音汽车关键词：蔚来二手车、新能源二手车、现在买蔚来最划算、蔚来EC7、抖音汽车 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "蔚来二手车为什么总是做不出来结果？",
+        "先把新能源二手车想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕蔚来二手车组织标题与开头。",
+        "用新能源二手车和现在买蔚来最划算补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "蔚来二手车",
+        "新能源二手车",
+        "现在买蔚来最划算"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7403261631188307241.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "last_error": null
+  },
+  "7407401257251409178": {
+    "video_id": "7407401257251409178",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "怼姐讲真话",
+      "video_id": "7407401257251409178",
+      "title": "全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验",
+      "publish_time": "2024-08-26T19:01:13+08:00",
+      "video_url": "https://www.douyin.com/video/7407401257251409178",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/6ea8df532f13c42a610e80e3caa4e214~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112782400&x-signature=wK8sBPLUpNBd0OAmKs%2BTsZsxHR0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261216201214E3F33EBFFABF710A5B19",
+      "like_count": 12,
+      "comment_count": 3,
+      "share_count": 1,
+      "collect_count": 1,
+      "description": "全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验",
+      "text_hint": "全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验",
+      "topic_tags": [
+        "哇哈哈",
+        "商业模式",
+        "干货",
+        "认知",
+        "经验"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/25c4312e06110c38027b4047d28b5531/6b22ac07/video/tos/cn/tos-cn-ve-0015c800/oEfqrQl1m3Am1c1NB8FEg8DwAzA9x0aEIhfxNF/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=695&bt=695&cs=0&ds=3&ft=CZdgCYlIDyjNMRVQ9wXCB4Xhd.GqBDj03-ApQX&mime_type=video_mp4&qs=1&rc=NDw0Ojo8NDo1aTU2NDxmaUBpanZxaXg5cmY4dTMzNGkzM0BjLjYvNWNjXjMxMC5gMzU2YSNuL3I1MmQ0cjNgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1797423134&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261216201214E3F33EBFFABF710A5B19",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7407401257251409178.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7407401257251409178.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 441.018,
+      "raw_payload": {
+        "aweme_id": "7407401257251409178",
+        "author_uid": "341308424091956",
+        "sec_uid": "MS4wLjABAAAAjU4jE-ktGeW8j422pKpg2pGT_Z_N72sU_9jiSaKANJo",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAjU4jE-ktGeW8j422pKpg2pGT_Z_N72sU_9jiSaKANJo"
+      }
+    },
+    "first_seen_at": "2026-12-16T20:11:45+08:00",
+    "last_seen_at": "2026-12-16T20:11:45+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7407401257251409178.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7407401257251409178.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T20:14:04+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7407401257251409178",
+      "transcript_raw": "全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验补充信息：全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验关键词：哇哈哈、商业模式、干货、认知、经验",
+      "transcript_clean": "全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验补充信息：全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验关键词：哇哈哈、商业模式、干货、认知、经验",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7407401257251409178.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "analysis": {
+      "video_id": "7407401257251409178",
+      "summary": "怼姐讲真话围绕“哇哈哈”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验。全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验补充信息：全国最大的骗局其实是哇哈哈 #哇哈哈 #商业模式 #干货 #认知 #经验关键词：哇哈哈、商业模式、干货、认知、经验 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "哇哈哈为什么总是做不出来结果？",
+        "先把商业模式想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕哇哈哈组织标题与开头。",
+        "用商业模式和干货补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "哇哈哈",
+        "商业模式",
+        "干货"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7407401257251409178.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "last_error": null
+  },
+  "7589577967853320586": {
+    "video_id": "7589577967853320586",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7589577967853320586",
+      "title": "在抖音记录美好生活20261216",
+      "publish_time": "2026-12-16T20:12:50+08:00",
+      "video_url": "https://www.douyin.com/video/7589577967853320586",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261216",
+      "text_hint": "在抖音记录美好生活20261216",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/b587d835-0d9d-4e77-8d72-7f3b6fdfa8a3",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7589577967853320586",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-16T20:11:45+08:00",
+    "last_seen_at": "2026-12-16T20:11:45+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7329530870388280616": {
+    "video_id": "7329530870388280616",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "小零哥",
+      "video_id": "7329530870388280616",
+      "title": "李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌",
+      "publish_time": "2024-01-29T22:44:03+08:00",
+      "video_url": "https://www.douyin.com/video/7329530870388280616",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/b33d66b9660f4bfac1de29e0bf66f740~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112782400&x-signature=Kw4uW4x1ZwD3FKhHAN8XCvrLQK4%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026121620122332EBD560462007F11C43",
+      "like_count": 1105,
+      "comment_count": 136,
+      "share_count": 122,
+      "collect_count": 114,
+      "description": "李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌",
+      "text_hint": "李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌",
+      "topic_tags": [
+        "天籁童声",
+        "被天使吻过嗓音",
+        "好听到耳朵怀孕",
+        "百听不厌"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/90572154bf668a7896c3985e08344d22/6b22ab52/video/tos/cn/tos-cn-ve-0015c800/oYVjQNDnNKbAtbagtl7wAcYIfmelA9AtLXBg8g/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=622&bt=622&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wFCB4Xhd.GqBDj03-ApQX&mime_type=video_mp4&qs=0&rc=Z2U2NTs2OGQ7OTU1Mzs7NkBpM2hxamc6Zm91cDMzNGkzM0A0MDUuYDMwNV4xXl4tMWMzYSMzYS1mcjRvZW9gLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_100z&dy_q=1797423143&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=2026121620122332EBD560462007F11C43",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7329530870388280616.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7329530870388280616.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 251.264,
+      "raw_payload": {
+        "aweme_id": "7329530870388280616",
+        "author_uid": "106781487867",
+        "sec_uid": "MS4wLjABAAAA72lxK9lZQhoqfzXRTpWxPqSnbtm8dLIekD0soWYvQ68",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA72lxK9lZQhoqfzXRTpWxPqSnbtm8dLIekD0soWYvQ68"
+      }
+    },
+    "first_seen_at": "2026-12-16T20:11:45+08:00",
+    "last_seen_at": "2026-12-16T20:11:45+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7329530870388280616.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7329530870388280616.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7329530870388280616",
+      "transcript_raw": "李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌补充信息：李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌关键词：天籁童声、被天使吻过嗓音、好听到耳朵怀孕、百听不厌",
+      "transcript_clean": "李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌补充信息：李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌关键词：天籁童声、被天使吻过嗓音、好听到耳朵怀孕、百听不厌",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7329530870388280616.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "analysis": {
+      "video_id": "7329530870388280616",
+      "summary": "小零哥围绕“天籁童声”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌。李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌补充信息：李玉顺新歌《远方的呼唤》完整版#天籁童声 #被天使吻过嗓音 #好听到耳朵怀孕 #百听不厌关键词：天籁童声、被天使吻过嗓音、好听到耳朵怀孕、百听不厌 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "天籁童声为什么总是做不出来结果？",
+        "先把被天使吻过嗓音想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕天籁童声组织标题与开头。",
+        "用被天使吻过嗓音和好听到耳朵怀孕补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "天籁童声",
+        "被天使吻过嗓音",
+        "好听到耳朵怀孕"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7329530870388280616.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "last_error": null
+  },
+  "7272043079660473656": {
+    "video_id": "7272043079660473656",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7272043079660473656",
+      "title": "在抖音记录美好生活20261216",
+      "publish_time": "2026-12-16T20:12:50+08:00",
+      "video_url": "https://www.douyin.com/video/7272043079660473656",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261216",
+      "text_hint": "在抖音记录美好生活20261216",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/74830483-0b83-4a0e-82c9-c21420ae47f9",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7272043079660473656",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-16T20:11:45+08:00",
+    "last_seen_at": "2026-12-16T20:11:45+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7506795925373816079": {
+    "video_id": "7506795925373816079",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7506795925373816079",
+      "title": "带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看",
+      "publish_time": "2025-05-21T10:02:00+08:00",
+      "video_url": "https://www.douyin.com/video/7506795925373816079",
+      "cover_url": "",
+      "like_count": 66000,
+      "comment_count": 1543,
+      "share_count": 3452,
+      "collect_count": 2477,
+      "description": "带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看",
+      "text_hint": "带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看",
+      "topic_tags": [
+        "自然奇境科普季",
+        "自然给你点颜色看看"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/ab514bbfd10f6e52ae200d40f34a65af/6b22ab7b/video/tos/cn/tos-cn-ve-15/oMGr0AE0eQB3gGA8IEsABEtuCDiReFGi81cYPV/?a=6383&br=1617&bt=1617&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100H_100K_100o_100w_100B&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797423165&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9wPCB4Xhd.GqBDj03-ApQX&is_ssr=1&l=2026121620124577223F84513D350C1FF0&lr=all&mime_type=video_mp4&qs=12&rc=Nzs0Nzg1aTw2Ojk7NmVpOkBpMzl1ZW45cnZxMzMzNGkzM0A1NWAvM2AtNTQxMC01XmI1YSMuYjVgMmQ0cWphLS1kLTBzcw%3D%3D&__vid=7506795925373816079",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7506795925373816079.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7506795925373816079.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7506795925373816079",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-16T20:11:45+08:00",
+    "last_seen_at": "2026-12-16T20:11:45+08:00",
+    "fetch_runs": [
+      "2026-12-16"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7506795925373816079.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-16/7506795925373816079.mp3",
+      "source": "download",
+      "processed_at": "2026-12-16T20:13:38+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7506795925373816079",
+      "transcript_raw": "带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看补充信息：带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看关键词：自然奇境科普季、自然给你点颜色看看",
+      "transcript_clean": "带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看补充信息：带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看关键词：自然奇境科普季、自然给你点颜色看看",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-16/7506795925373816079.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "analysis": {
+      "video_id": "7506795925373816079",
+      "summary": "知雪围绕“自然奇境科普季”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看。带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看补充信息：带你看看世界本来的样子 #自然奇境科普季 #自然给你点颜色看看关键词：自然奇境科普季、自然给你点颜色看看 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "自然奇境科普季为什么总是做不出来结果？",
+        "先把自然给你点颜色看看想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕自然奇境科普季组织标题与开头。",
+        "用自然给你点颜色看看和#自然奇境科普季补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "自然奇境科普季",
+        "自然给你点颜色看看",
+        "#自然奇境科普季"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-16/7506795925373816079.json",
+      "processed_at": "2026-12-16T20:14:56+08:00"
+    },
+    "last_error": null
   }
 }
