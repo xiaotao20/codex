@@ -88142,5 +88142,679 @@
       "processed_at": "2026-12-16T20:14:56+08:00"
     },
     "last_error": null
+  },
+  "7719823334153719055": {
+    "video_id": "7719823334153719055",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "巴图&博谷（斑马英语启蒙教育专场）",
+      "video_id": "7719823334153719055",
+      "title": "每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌",
+      "publish_time": "2026-12-17T06:15:00+08:00",
+      "video_url": "https://www.douyin.com/video/7719823334153719055",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/8dc4ae5e5a3b454e8ef56a4dee9adbbb~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112850800&x-signature=Ti5JOpfUs0Pwd6ex82o3G2ZxEdc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612171501249F62023D3A45C5548E26",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌",
+      "text_hint": "每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌",
+      "topic_tags": [
+        "斑马英语",
+        "益智动画",
+        "启蒙早教儿歌",
+        "2到5岁上斑马ai课",
+        "每天学习一点点"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/db844843df8b884c1a6d6bbdda258377/6b23b332/video/tos/cn/tos-cn-ve-15/ogBoipfIQYPlriLAL9wBAfCYiIEAUIgg9SINOo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1468&bt=1468&cs=0&ds=3&ft=CZdgCYlIDyjNxIVQ9wior4Xhd.tWtZf03-ApQX&mime_type=video_mp4&qs=0&rc=Nzs8aGg4ZGQ2NTUzMzk0aUBpM2k0O2o5cmk4ZjMzNGkzM0AuLzFgYGAzXmMxYjBiY2M0YSNgMTBoMmRzMWVhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797490884&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612171501249F62023D3A45C5548E26",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7719823334153719055.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7719823334153719055.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 62.509,
+      "raw_payload": {
+        "aweme_id": "7719823334153719055",
+        "author_uid": "101439531934",
+        "sec_uid": "MS4wLjABAAAAG5DXOHAfB5Bhx_yZrMLHHXN5pmUoF3zSJBMFkCETnf8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAG5DXOHAfB5Bhx_yZrMLHHXN5pmUoF3zSJBMFkCETnf8"
+      }
+    },
+    "first_seen_at": "2026-12-17T15:00:34+08:00",
+    "last_seen_at": "2026-12-17T15:00:34+08:00",
+    "fetch_runs": [
+      "2026-12-17"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7719823334153719055.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7719823334153719055.mp3",
+      "source": "download",
+      "processed_at": "2026-12-17T15:02:27+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7719823334153719055",
+      "transcript_raw": "每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌补充信息：每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌关键词：斑马英语、益智动画、启蒙早教儿歌、2到5岁上斑马ai课、每天学习一点点",
+      "transcript_clean": "每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌补充信息：每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌关键词：斑马英语、益智动画、启蒙早教儿歌、2到5岁上斑马ai课、每天学习一点点",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-17/7719823334153719055.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "analysis": {
+      "video_id": "7719823334153719055",
+      "summary": "巴图&博谷（斑马英语启蒙教育专场）围绕“斑马英语”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌。每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌补充信息：每天15分钟，孩子主动学的英语启蒙课程·原创教学动画·沉侵学习更专注12.15C5客供 #2到5岁上斑马ai课 #每天学习一点点#斑马英语#益智动画#启蒙早教儿歌关键词：斑马英语、益智动画、启蒙早教儿歌、2到5岁上斑马ai课、每天学习一点点 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "斑马英语为什么总是做不出来结果？",
+        "先把益智动画想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕斑马英语组织标题与开头。",
+        "用益智动画和启蒙早教儿歌补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "斑马英语",
+        "益智动画",
+        "启蒙早教儿歌"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-17/7719823334153719055.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "last_error": null
+  },
+  "7624472464868838666": {
+    "video_id": "7624472464868838666",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "青豆新闻",
+      "video_id": "7624472464868838666",
+      "title": "2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆",
+      "publish_time": "2026-04-03T18:07:17+08:00",
+      "video_url": "https://www.douyin.com/video/7624472464868838666",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/bb402f1d5baf13c512845bd6529cca0f~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112850800&x-signature=Qk2obMZMjqGE%2FtfYUKjJmNkUiw8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612171501275261B52A24AA05870FAF",
+      "like_count": 5439,
+      "comment_count": 408,
+      "share_count": 5822,
+      "collect_count": 286,
+      "description": "2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆",
+      "text_hint": "2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆",
+      "topic_tags": [
+        "坐轮椅的河北姑娘靠工笔画重拾阳光",
+        "00后女孩坐轮椅画工笔拿国际大奖",
+        "110余幅全国书画作品惊艳亮相河北美术馆"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/a707619605976809b431f2e61bad924b/6b23b310/video/tos/cn/tos-cn-ve-15/owO0uRhjIAX4QeTqgIiA5oCB3f9pCN8iAABnPE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2736&bt=2736&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9w3or4Xhd.tWtZf03-ApQX&mime_type=video_mp4&qs=0&rc=PDk8OjM5M2hlNzxnNjc5NEBpMzxmaXI5cnVzOjMzNGkzM0BeXy42LjY1XzUxLWMtMi8zYSMtMmA0MmRzLjRhLS1kLS9zcw%3D%3D&btag=c0000e00010000&cquery=100K_100o_100w_100B_100H&dy_q=1797490887&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612171501275261B52A24AA05870FAF",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7624472464868838666.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7624472464868838666.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 25.055,
+      "raw_payload": {
+        "aweme_id": "7624472464868838666",
+        "author_uid": "99224915625",
+        "sec_uid": "MS4wLjABAAAApn6eljS0Xpsle9wlpqS_ZJENB6PI8bB40VxECMCtVfg",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAApn6eljS0Xpsle9wlpqS_ZJENB6PI8bB40VxECMCtVfg"
+      }
+    },
+    "first_seen_at": "2026-12-17T15:00:34+08:00",
+    "last_seen_at": "2026-12-17T15:00:34+08:00",
+    "fetch_runs": [
+      "2026-12-17"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7624472464868838666.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7624472464868838666.mp3",
+      "source": "download",
+      "processed_at": "2026-12-17T15:02:33+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7624472464868838666",
+      "transcript_raw": "2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆补充信息：2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆关键词：坐轮椅的河北姑娘靠工笔画重拾阳光、00后女孩坐轮椅画工笔拿国际大奖、110余幅全国书画作品惊艳亮相河北美术馆",
+      "transcript_clean": "2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆补充信息：2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆关键词：坐轮椅的河北姑娘靠工笔画重拾阳光、00后女孩坐轮椅画工笔拿国际大奖、110余幅全国书画作品惊艳亮相河北美术馆",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-17/7624472464868838666.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "analysis": {
+      "video_id": "7624472464868838666",
+      "summary": "青豆新闻围绕“坐轮椅的河北姑娘靠工笔画重拾阳光”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆。2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆补充信息：2026年4月3日，河北石家庄。从写生到完成花费一年时间，河北宁晋这位“00后”女孩坐着轮椅拿国际大奖，“接触工笔画后重拾了自信”。#坐轮椅的河北姑娘靠工笔画重拾阳光 #00后女孩坐轮椅画工笔拿国际大奖 #110余幅全国书画作品惊艳亮相河北美术馆关键词：坐轮椅的河北姑娘靠工笔画重拾阳光、00后女孩坐轮椅画工笔拿国际大奖、110余幅全国书画作品惊艳亮相河北美术馆 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "坐轮椅的河北姑娘靠工笔画重拾阳光为什么总是做不出来结果？",
+        "先把00后女孩坐轮椅画工笔拿国际大奖想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕坐轮椅的河北姑娘靠工笔画重拾阳光组织标题与开头。",
+        "用00后女孩坐轮椅画工笔拿国际大奖和110余幅全国书画作品惊艳亮相河北美术馆补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "坐轮椅的河北姑娘靠工笔画重拾阳光",
+        "00后女孩坐轮椅画工笔拿国际大奖",
+        "110余幅全国书画作品惊艳亮相河北美术馆"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-17/7624472464868838666.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "last_error": null
+  },
+  "7199253492576423229": {
+    "video_id": "7199253492576423229",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "田老师的甜",
+      "video_id": "7199253492576423229",
+      "title": "#幼儿教育 #幼儿园 #敲门请轻轻",
+      "publish_time": "2023-02-12T21:00:31+08:00",
+      "video_url": "https://www.douyin.com/video/7199253492576423229",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oIbEctuLOjQpEgD34tfecA1nBghl6I9oLSCAAA~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112850800&x-signature=nRaG4n%2BqFMruZvk9K9a9fvCl1aU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612171501304BA4FA1FB139A75EEB82",
+      "like_count": 11,
+      "comment_count": 1,
+      "share_count": 9,
+      "collect_count": 0,
+      "description": "#幼儿教育 #幼儿园 #敲门请轻轻",
+      "text_hint": "#幼儿教育 #幼儿园 #敲门请轻轻",
+      "topic_tags": [
+        "幼儿教育",
+        "幼儿园",
+        "敲门请轻轻"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/1e92cfd8eb007660a27c2b59b65291d0/6b23b3af/video/cn/mps/realtime/v1/r/p/v0200fg10000cfke5h3c77u9722rvdig/11535b8e0efe4b3db2edeb60bbbf3d5f/8fdb6ed2c38c1026f155c221430b102d/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=425&bt=425&cs=0&ds=6&eid=64256&ft=InFJ3Y-5DyjNxIVQ9wAor4Xhd.tWtZf03-ApQX&mime_type=video_mp4&qs=0&rc=aWdpZTNlZzVnZWhoaGU2NEBpamd1NTw6ZmtoaTMzNGkzM0AyMF9fM2JiXzAxYy01MjIuYSNmcy80cjQwMmhgLS1kLS9zcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100w_100B_100x_100z_100o&definition=540p&dy_q=1797490890&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7199253492576423229&l=202612171501304BA4FA1FB139A75EEB82&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7199253492576423229.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7199253492576423229.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 181.627,
+      "raw_payload": {
+        "aweme_id": "7199253492576423229",
+        "author_uid": "89582196787",
+        "sec_uid": "MS4wLjABAAAAreeE_fyuQyMgltzKoT-vQ3IQ_VvRdByIhgLHySO3LSE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAreeE_fyuQyMgltzKoT-vQ3IQ_VvRdByIhgLHySO3LSE"
+      }
+    },
+    "first_seen_at": "2026-12-17T15:00:34+08:00",
+    "last_seen_at": "2026-12-17T15:00:34+08:00",
+    "fetch_runs": [
+      "2026-12-17"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7199253492576423229.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7199253492576423229.mp3",
+      "source": "download",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7199253492576423229",
+      "transcript_raw": "#幼儿教育 #幼儿园 #敲门请轻轻#幼儿教育 #幼儿园 #敲门请轻轻补充信息：#幼儿教育 #幼儿园 #敲门请轻轻关键词：幼儿教育、幼儿园、敲门请轻轻",
+      "transcript_clean": "#幼儿教育 #幼儿园 #敲门请轻轻#幼儿教育 #幼儿园 #敲门请轻轻补充信息：#幼儿教育 #幼儿园 #敲门请轻轻关键词：幼儿教育、幼儿园、敲门请轻轻",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-17/7199253492576423229.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "analysis": {
+      "video_id": "7199253492576423229",
+      "summary": "田老师的甜围绕“幼儿教育”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#幼儿教育 #幼儿园 #敲门请轻轻。#幼儿教育 #幼儿园 #敲门请轻轻#幼儿教育 #幼儿园 #敲门请轻轻补充信息：#幼儿教育 #幼儿园 #敲门请轻轻关键词：幼儿教育、幼儿园、敲门请轻轻 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "幼儿教育为什么总是做不出来结果？",
+        "先把幼儿园想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕幼儿教育组织标题与开头。",
+        "用幼儿园和敲门请轻轻补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "幼儿教育",
+        "幼儿园",
+        "敲门请轻轻"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-17/7199253492576423229.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "last_error": null
+  },
+  "7281127842899938601": {
+    "video_id": "7281127842899938601",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "浅然聊娱",
+      "video_id": "7281127842899938601",
+      "title": "盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代",
+      "publish_time": "2023-09-21T12:15:06+08:00",
+      "video_url": "https://www.douyin.com/video/7281127842899938601",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/f237d4c3b8ff09e6faa925db0ddebf0e~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112850800&x-signature=%2BflBn%2FuU%2FXGNzWmqksIDOMDKf%2Fc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612171501333DCDB8240C6731A77420",
+      "like_count": 249,
+      "comment_count": 8,
+      "share_count": 32,
+      "collect_count": 13,
+      "description": "盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代",
+      "text_hint": "盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代",
+      "topic_tags": [
+        "暗恋",
+        "校园",
+        "毕业季",
+        "学生时代"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/83967dd705f7009a7d7dc09e5a97245c/6b23b464/video/tos/cn/tos-cn-ve-0015c800/ooDBCRTAQeSB1o4gQp993kfGAjAiMOilgIGEBW/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=955&bt=955&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9w8or4Xhd.tWtZf03-ApQX&mime_type=video_mp4&qs=0&rc=M2Y4NTY8ODY0ZTY3Omg3ZEBpMzY7N3I5cmx2bjMzNGkzM0AzMTY2NjViNTExXjAtMy01YSMwMG5oMmRjMzJgLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100D_100J&dy_q=1797490893&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=202612171501333DCDB8240C6731A77420",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7281127842899938601.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7281127842899938601.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 359.834,
+      "raw_payload": {
+        "aweme_id": "7281127842899938601",
+        "author_uid": "899840161350767",
+        "sec_uid": "MS4wLjABAAAAuyEcdMY34e02RhRWFKgBZTT4rHTgYmkdjbE6mNrvDFQ",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAuyEcdMY34e02RhRWFKgBZTT4rHTgYmkdjbE6mNrvDFQ"
+      }
+    },
+    "first_seen_at": "2026-12-17T15:00:34+08:00",
+    "last_seen_at": "2026-12-17T15:00:34+08:00",
+    "fetch_runs": [
+      "2026-12-17"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7281127842899938601.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7281127842899938601.mp3",
+      "source": "download",
+      "processed_at": "2026-12-17T15:04:02+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7281127842899938601",
+      "transcript_raw": "盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代补充信息：盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代关键词：暗恋、校园、毕业季、学生时代",
+      "transcript_clean": "盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代补充信息：盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代关键词：暗恋、校园、毕业季、学生时代",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-17/7281127842899938601.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "analysis": {
+      "video_id": "7281127842899938601",
+      "summary": "浅然聊娱围绕“暗恋”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代。盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代补充信息：盛夏的暗恋在这一刻有了答案，别让双向的暗恋变成青春的遗憾#暗恋 #校园 #毕业季 #学生时代关键词：暗恋、校园、毕业季、学生时代 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "暗恋为什么总是做不出来结果？",
+        "先把校园想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕暗恋组织标题与开头。",
+        "用校园和毕业季补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "暗恋",
+        "校园",
+        "毕业季"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-17/7281127842899938601.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "last_error": null
+  },
+  "7571288209385887946": {
+    "video_id": "7571288209385887946",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7571288209385887946",
+      "title": "长安村人在抖音记录美好生活20251111",
+      "publish_time": "2025-11-11T02:25:00+08:00",
+      "video_url": "https://www.douyin.com/video/7571288209385887946",
+      "cover_url": "",
+      "like_count": 460,
+      "comment_count": 32,
+      "share_count": 117,
+      "collect_count": 38,
+      "description": "长安村人在抖音记录美好生活20251111",
+      "text_hint": "长安村人在抖音记录美好生活20251111",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/30a9bb14-cda5-4f28-9cc2-c210605f0cb3",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7571288209385887946",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-17T15:00:34+08:00",
+    "last_seen_at": "2026-12-17T15:00:34+08:00",
+    "fetch_runs": [
+      "2026-12-17"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7340566048703319308": {
+    "video_id": "7340566048703319308",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "超静姐弟健康管理",
+      "video_id": "7340566048703319308",
+      "title": "《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈",
+      "publish_time": "2024-02-29T10:30:00+08:00",
+      "video_url": "https://www.douyin.com/video/7340566048703319308",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/e3f0bf3153966695a55fc6273758f59c~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112850800&x-signature=1n6PWlqLQWA486c5jPOEohBBq50%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261217150156F68ADEB6FD9E666CAAAD",
+      "like_count": 1500,
+      "comment_count": 144,
+      "share_count": 886,
+      "collect_count": 1276,
+      "description": "《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈",
+      "text_hint": "《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈",
+      "topic_tags": [
+        "零基础学舞蹈",
+        "适合初学者",
+        "一步一步教会你跳舞",
+        "成品舞蹈完整版",
+        "0基础学舞蹈"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/415dceace5d68df91efd1b32cab27ae5/6b23b438/video/tos/cn/tos-cn-ve-15/oYfBZ2dktAf7PEhiEP9HAgCGwBv4A4eGL1pHGc/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1011&bt=1011&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9wLor4Xhd.tWtZf03-ApQX&mime_type=video_mp4&qs=0&rc=MzU0NTs4O2g3NTw0NDw7O0Bpamg6aDo6ZmZocTMzNGkzM0A1MmExMDQwXmExNGJhMmAwYSNpbzNocjQwbmNgLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100H_100K_100o&dy_q=1797490916&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261217150156F68ADEB6FD9E666CAAAD",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7340566048703319308.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7340566048703319308.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 292.735,
+      "raw_payload": {
+        "aweme_id": "7340566048703319308",
+        "author_uid": "3157413066190880",
+        "sec_uid": "MS4wLjABAAAAZIjhQ6GEfbs3ar48GTMzGEMklE3JGQgMYQ3_5fwmFedcgOxJNLmei5ztaPYife27",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAZIjhQ6GEfbs3ar48GTMzGEMklE3JGQgMYQ3_5fwmFedcgOxJNLmei5ztaPYife27"
+      }
+    },
+    "first_seen_at": "2026-12-17T15:00:34+08:00",
+    "last_seen_at": "2026-12-17T15:00:34+08:00",
+    "fetch_runs": [
+      "2026-12-17"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7340566048703319308.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7340566048703319308.mp3",
+      "source": "download",
+      "processed_at": "2026-12-17T15:03:18+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7340566048703319308",
+      "transcript_raw": "《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈补充信息：《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈关键词：零基础学舞蹈、适合初学者、一步一步教会你跳舞、成品舞蹈完整版、0基础学舞蹈",
+      "transcript_clean": "《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈补充信息：《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈关键词：零基础学舞蹈、适合初学者、一步一步教会你跳舞、成品舞蹈完整版、0基础学舞蹈",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-17/7340566048703319308.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "analysis": {
+      "video_id": "7340566048703319308",
+      "summary": "超静姐弟健康管理围绕“零基础学舞蹈”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈。《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈补充信息：《女儿情》完整版来啦 需要的姐妹抓紧点赞收藏啦~#零基础学舞蹈 #适合初学者 #一步一步教会你跳舞 #成品舞蹈完整版 #0基础学舞蹈关键词：零基础学舞蹈、适合初学者、一步一步教会你跳舞、成品舞蹈完整版、0基础学舞蹈 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "零基础学舞蹈为什么总是做不出来结果？",
+        "先把适合初学者想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕零基础学舞蹈组织标题与开头。",
+        "用适合初学者和一步一步教会你跳舞补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "零基础学舞蹈",
+        "适合初学者",
+        "一步一步教会你跳舞"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-17/7340566048703319308.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "last_error": null
+  },
+  "7300093069616074023": {
+    "video_id": "7300093069616074023",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "羽林狂客",
+      "video_id": "7300093069616074023",
+      "title": "韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦",
+      "publish_time": "2023-11-11T14:49:44+08:00",
+      "video_url": "https://www.douyin.com/video/7300093069616074023",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/258b172ce76f839bc37cf5a1274d9994~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112850800&x-signature=FjliJXYciJmbHQ0JzrR%2Fj5fqf70%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026121715020050A8DBB1B320FFA58143",
+      "like_count": 159,
+      "comment_count": 21,
+      "share_count": 32,
+      "collect_count": 6,
+      "description": "韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦",
+      "text_hint": "韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦",
+      "topic_tags": [
+        "羽毛球",
+        "比赛现场",
+        "运动",
+        "桃田贤斗",
+        "雷兰曦"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/262893cf1c2e24f874b182a6673efc1d/6b23b43d/video/tos/cn/tos-cn-ve-0015c800/oQfylAIhGgnfguA6QsaABgkwoC8T9TkDt5wZbd/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=801&bt=801&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9wHor4Xhd.tWtZf03-ApQX&mime_type=video_mp4&qs=0&rc=MzZpaGc0NTY8N2Y6Zzk2PEBpM2xoOTs6ZmhsbzMzNGkzM0BiMDU1NWFiXy4xMzA1YGJgYSNeczZfcjRnMDRgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1797490920&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=2026121715020050A8DBB1B320FFA58143",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7300093069616074023.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7300093069616074023.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 293.71,
+      "raw_payload": {
+        "aweme_id": "7300093069616074023",
+        "author_uid": "132377783578670",
+        "sec_uid": "MS4wLjABAAAAH1IC6mQrDa26RS4MvY0CcJuoAUtlfxI4arD90gAgh-I",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAH1IC6mQrDa26RS4MvY0CcJuoAUtlfxI4arD90gAgh-I"
+      }
+    },
+    "first_seen_at": "2026-12-17T15:00:34+08:00",
+    "last_seen_at": "2026-12-17T15:00:34+08:00",
+    "fetch_runs": [
+      "2026-12-17"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7300093069616074023.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7300093069616074023.mp3",
+      "source": "download",
+      "processed_at": "2026-12-17T15:03:36+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7300093069616074023",
+      "transcript_raw": "韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦补充信息：韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦关键词：羽毛球、比赛现场、运动、桃田贤斗、雷兰曦",
+      "transcript_clean": "韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦补充信息：韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦关键词：羽毛球、比赛现场、运动、桃田贤斗、雷兰曦",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-17/7300093069616074023.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "analysis": {
+      "video_id": "7300093069616074023",
+      "summary": "羽林狂客围绕“羽毛球”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦。韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦补充信息：韩国大师赛半决赛男单现场，那个男人回来了吗？还是国羽小将不抗揍。。\n#羽毛球 #比赛现场 #运动 #桃田贤斗#雷兰曦关键词：羽毛球、比赛现场、运动、桃田贤斗、雷兰曦 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "羽毛球为什么总是做不出来结果？",
+        "先把比赛现场想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕羽毛球组织标题与开头。",
+        "用比赛现场和运动补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "羽毛球",
+        "比赛现场",
+        "运动"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-17/7300093069616074023.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "last_error": null
+  },
+  "7500830650099961148": {
+    "video_id": "7500830650099961148",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7500830650099961148",
+      "title": "为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史",
+      "publish_time": "2025-05-05T05:33:00+08:00",
+      "video_url": "https://www.douyin.com/video/7500830650099961148",
+      "cover_url": "",
+      "like_count": 189,
+      "comment_count": 88,
+      "share_count": 32,
+      "collect_count": 15,
+      "description": "为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史",
+      "text_hint": "为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史",
+      "topic_tags": [
+        "沉浸式历史",
+        "历史",
+        "历史故事",
+        "虚白说史"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/4f33a96e7030178dbc1404746b6e6c58/6b23b464/video/tos/cn/tos-cn-ve-15c000-ce/o8zJyjQIw1SGfCe2gh89JeIuLBA7ghM1cSr8LQ/?a=6383&br=980&bt=980&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100z_100o_100w_100B_100x&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1797490936&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNxIVQ9wbor4Xhd.tWtZf03-ApQX&is_ssr=1&l=202612171502156D4AE63E084AE4E5C00F&lr=all&mime_type=video_mp4&qs=1&rc=PDdnM2g5Njg0aTU6N2U7ZEBpajx3bXc5cnY3MzMzbGkzNEAyNC5gLS5iNjUxMjBgYmBeYSMxX19jMmQ0bGBhLS1kLWJzcw%3D%3D&__vid=7500830650099961148",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7500830650099961148.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7500830650099961148.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7500830650099961148",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-17T15:00:34+08:00",
+    "last_seen_at": "2026-12-17T15:00:34+08:00",
+    "fetch_runs": [
+      "2026-12-17"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7500830650099961148.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-17/7500830650099961148.mp3",
+      "source": "download",
+      "processed_at": "2026-12-17T15:02:53+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7500830650099961148",
+      "transcript_raw": "为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史补充信息：为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史关键词：沉浸式历史、历史、历史故事、虚白说史",
+      "transcript_clean": "为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史补充信息：为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史关键词：沉浸式历史、历史、历史故事、虚白说史",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-17/7500830650099961148.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "analysis": {
+      "video_id": "7500830650099961148",
+      "summary": "知雪围绕“沉浸式历史”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史。为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史补充信息：为什么古代穷人宁可饿死，也不去开垦荒地？#沉浸式历史 #历史 #历史故事 #虚白说史关键词：沉浸式历史、历史、历史故事、虚白说史 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "沉浸式历史为什么总是做不出来结果？",
+        "先把历史想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕沉浸式历史组织标题与开头。",
+        "用历史和历史故事补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "沉浸式历史",
+        "历史",
+        "历史故事"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-17/7500830650099961148.json",
+      "processed_at": "2026-12-17T15:04:17+08:00"
+    },
+    "last_error": null
   }
 }
