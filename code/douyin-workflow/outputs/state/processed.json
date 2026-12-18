@@ -88816,5 +88816,622 @@
       "processed_at": "2026-12-17T15:04:17+08:00"
     },
     "last_error": null
+  },
+  "7720262258604920083": {
+    "video_id": "7720262258604920083",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "悦讯达月季",
+      "video_id": "7720262258604920083",
+      "title": "这份教辅把重点分层整理，基础和拔高考点分开学",
+      "publish_time": "2026-12-17T21:20:37+08:00",
+      "video_url": "https://www.douyin.com/video/7720262258604920083",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0051-ce/osQDJIVAIK5GbVbgFbfb0Le9GJJLkrIWgQQgze~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112933600&x-signature=F%2BSd9fgASlowzT4GgtK1xZat%2FIs%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026121814235315766B68F45DCDF1ACD2",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "这份教辅把重点分层整理，基础和拔高考点分开学",
+      "text_hint": "这份教辅把重点分层整理，基础和拔高考点分开学",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/5c0e8f0ed8d59fc24d493c695053eb14/6b24fbd1/video/tos/cn/tos-cn-ve-51-ce/oYbcdJleAtHEyQNWUKQFEecJIDqfVU9SigDWGq/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&br=4048&bt=4048&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wRGmtXhd.S1pDC73-ApQX&mime_type=video_mp4&qs=0&rc=ZGZnNTo7NzM4ODY0NmQ8OEBpajxsNWo5cjx4ZjMzbDYzNUA0YV5eMS0zNTAxMmAxX2I2YSNvY2xnMmQ0MGVhLS1kMDVzcw%3D%3D&btag=c0000e00018000&cquery=100w_100B_102v_102u_100o&dy_q=1797575033&feature_id=d6a18d7c5414b1f1e95a75faf9147845&l=2026121814235315766B68F45DCDF1ACD2",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7720262258604920083.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7720262258604920083.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 40.705,
+      "raw_payload": {
+        "aweme_id": "7720262258604920083",
+        "author_uid": "4456789279784652",
+        "sec_uid": "MS4wLjABAAAACckmYdIYc_lKlOip-lf5zi1IQXITPmVTHZHfKuLBifQoG5Yeux3ue-sGbrfq4iro",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAACckmYdIYc_lKlOip-lf5zi1IQXITPmVTHZHfKuLBifQoG5Yeux3ue-sGbrfq4iro"
+      }
+    },
+    "first_seen_at": "2026-12-18T14:23:30+08:00",
+    "last_seen_at": "2026-12-18T14:23:30+08:00",
+    "fetch_runs": [
+      "2026-12-18"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7720262258604920083.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7720262258604920083.mp3",
+      "source": "download",
+      "processed_at": "2026-12-18T14:24:54+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7720262258604920083",
+      "transcript_raw": "这份教辅把重点分层整理，基础和拔高考点分开学这份教辅把重点分层整理，基础和拔高考点分开学补充信息：这份教辅把重点分层整理，基础和拔高考点分开学",
+      "transcript_clean": "这份教辅把重点分层整理，基础和拔高考点分开学这份教辅把重点分层整理，基础和拔高考点分开学补充信息：这份教辅把重点分层整理，基础和拔高考点分开学",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-18/7720262258604920083.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "analysis": {
+      "video_id": "7720262258604920083",
+      "summary": "悦讯达月季围绕“这份教辅把重点分层整理，基础和拔高考点分开学这份教辅把重点分层整理，基础和拔高考点分开学补充信息：这份教辅把重点分层整理，基础和拔高考点分开学”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "这份教辅把重点分层整理，基础和拔高考点分开学。这份教辅把重点分层整理，基础和拔高考点分开学这份教辅把重点分层整理，基础和拔高考点分开学补充信息：这份教辅把重点分层整理，基础和拔高考点分开学 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "这份教辅把重点分层整理，基础和拔高考点分开学这份教辅把重点分层整理，基础和拔高考点分开学补充信息：这份教辅把重点分层整理，基础和拔高考点分开学为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕这份教辅把重点分层整理，基础和拔高考点分开学这份教辅把重点分层整理，基础和拔高考点分开学补充信息：这份教辅把重点分层整理，基础和拔高考点分开学组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "这份教辅把重点分层整理，基础和拔高考点分开学这份教辅把重点分层整理，基础和拔高考点分开学补充信息：这份教辅把重点分层整理，基础和拔高考点分开学",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-18/7720262258604920083.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "last_error": null
+  },
+  "7603963562268134665": {
+    "video_id": "7603963562268134665",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7603963562268134665",
+      "title": "在抖音记录美好生活20261218",
+      "publish_time": "2026-12-18T14:24:41+08:00",
+      "video_url": "https://www.douyin.com/video/7603963562268134665",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261218",
+      "text_hint": "在抖音记录美好生活20261218",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/2b43cff8-7193-4bd7-8535-04d3562b6290",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7603963562268134665",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-18T14:23:30+08:00",
+    "last_seen_at": "2026-12-18T14:23:30+08:00",
+    "fetch_runs": [
+      "2026-12-18"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7422071287381642506": {
+    "video_id": "7422071287381642506",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "儿童动画",
+      "video_id": "7422071287381642506",
+      "title": "我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教",
+      "publish_time": "2024-10-05T07:47:45+08:00",
+      "video_url": "https://www.douyin.com/video/7422071287381642506",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d44798ad87c4aaf438a4a5b9ead9565c~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112933600&x-signature=iIJzCcQF7rkzINNpthDC6WNm0BQ%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612181424032F5397576389D0ECD8AD",
+      "like_count": 111,
+      "comment_count": 4,
+      "share_count": 1,
+      "collect_count": 39,
+      "description": "我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教",
+      "text_hint": "我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教",
+      "topic_tags": [
+        "超级宝贝jojo",
+        "儿童动画",
+        "儿童启蒙早教益智动画片",
+        "亲子互动",
+        "启蒙早教"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/1ec76d8ce813865e97e9ced3c8c33eb9/6b24fc6a/video/cn/mps/realtime/v1/r/p/v0d00fg10000cs07sanog65l8oj5n4ag/718d8b94d0ee4c4e827827ad2595565f/f469f8c5718001e5f7701b520d2bd7f4/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=960&bt=960&cs=0&ds=3&ft=InFJ3Y-5DyjNMRVQ9wMYmtXhd.S1pDC73-ApQX&mime_type=video_mp4&qs=0&rc=aTk4OGc6OzVoZmgzN2VnNEBpajc4cm85cmQ6djMzNGkzM0AyMjYvXi80NTExYmE2NTU0YSNea2c1MmRrcC1gLS1kLWFzcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100w_100B_100x_100z_100o&definition=720p&dy_q=1797575043&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7422071287381642506&l=202612181424032F5397576389D0ECD8AD&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7422071287381642506.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7422071287381642506.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 183.872,
+      "raw_payload": {
+        "aweme_id": "7422071287381642506",
+        "author_uid": "98670133291",
+        "sec_uid": "MS4wLjABAAAA8PreEK7wPxIBK_Abdn1iDcvtnRThQU9vugdBeD4Qe2k",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA8PreEK7wPxIBK_Abdn1iDcvtnRThQU9vugdBeD4Qe2k"
+      }
+    },
+    "first_seen_at": "2026-12-18T14:23:30+08:00",
+    "last_seen_at": "2026-12-18T14:23:30+08:00",
+    "fetch_runs": [
+      "2026-12-18"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7422071287381642506.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7422071287381642506.mp3",
+      "source": "download",
+      "processed_at": "2026-12-18T14:25:28+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7422071287381642506",
+      "transcript_raw": "我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教补充信息：我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教关键词：超级宝贝jojo、儿童动画、儿童启蒙早教益智动画片、亲子互动、启蒙早教",
+      "transcript_clean": "我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教补充信息：我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教关键词：超级宝贝jojo、儿童动画、儿童启蒙早教益智动画片、亲子互动、启蒙早教",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-18/7422071287381642506.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "analysis": {
+      "video_id": "7422071287381642506",
+      "summary": "儿童动画围绕“超级宝贝jojo”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教。我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教补充信息：我们可以这样做#超级宝贝jojo #儿童动画 #儿童启蒙早教益智动画片 #亲子互动 ##启蒙早教关键词：超级宝贝jojo、儿童动画、儿童启蒙早教益智动画片、亲子互动、启蒙早教 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "超级宝贝jojo为什么总是做不出来结果？",
+        "先把儿童动画想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕超级宝贝jojo组织标题与开头。",
+        "用儿童动画和儿童启蒙早教益智动画片补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "超级宝贝jojo",
+        "儿童动画",
+        "儿童启蒙早教益智动画片"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-18/7422071287381642506.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "last_error": null
+  },
+  "7422601019688815912": {
+    "video_id": "7422601019688815912",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "上海森蓝设·设计培训&C4D建模",
+      "video_id": "7422601019688815912",
+      "title": "C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业",
+      "publish_time": "2024-10-06T18:03:10+08:00",
+      "video_url": "https://www.douyin.com/video/7422601019688815912",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/ca7f28e7b54612a3d3bdb5d0c2e57ee5~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112933600&x-signature=7k5wkVY37bvOQghi9XCIKtS%2BX7A%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026121814240690E41850E5E29D1E0B24",
+      "like_count": 12,
+      "comment_count": 2,
+      "share_count": 7,
+      "collect_count": 2,
+      "description": "C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业",
+      "text_hint": "C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业",
+      "topic_tags": [
+        "电商设计",
+        "c4d",
+        "c4d渲染",
+        "c4d培训",
+        "高薪职业"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/6462de0c8b15f998ebcac547e69c52fe/6b24fc9e/video/cn/mps/realtime/v1/r/p/v0300fg10000cs15nh7og65gdu2uhiog/bb6f2cc0aa74413caf27e993ab06f2f7/804c76695dee1a0004c00bcb5c53f253/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=521&bt=521&cs=0&ds=3&ft=InFJ3Y-5DyjNMRVQ9wSYmtXhd.S1pDC73-ApQX&mime_type=video_mp4&qs=0&rc=OjU5ZTY8OmlmNDdkM2ZpZUBpamx4eGo5cms4djMzNGkzM0BjYy1eNmIvXjAxNF5gLzNfYSNsZS9hMmQ0ay5gLS1kLTBzcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100K_100o_100w_100B_100H&definition=720p&dy_q=1797575046&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7422601019688815912&l=2026121814240690E41850E5E29D1E0B24&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7422601019688815912.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7422601019688815912.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 232.352,
+      "raw_payload": {
+        "aweme_id": "7422601019688815912",
+        "author_uid": "103637826006",
+        "sec_uid": "MS4wLjABAAAA241rVn-Ebq92hW6uIouAxzfh4CAQCePiZ0PlWukUiUQ",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA241rVn-Ebq92hW6uIouAxzfh4CAQCePiZ0PlWukUiUQ"
+      }
+    },
+    "first_seen_at": "2026-12-18T14:23:30+08:00",
+    "last_seen_at": "2026-12-18T14:23:30+08:00",
+    "fetch_runs": [
+      "2026-12-18"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7422601019688815912.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7422601019688815912.mp3",
+      "source": "download",
+      "processed_at": "2026-12-18T14:25:10+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7422601019688815912",
+      "transcript_raw": "C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业补充信息：C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业关键词：电商设计、c4d、c4d渲染、c4d培训、高薪职业",
+      "transcript_clean": "C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业补充信息：C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业关键词：电商设计、c4d、c4d渲染、c4d培训、高薪职业",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-18/7422601019688815912.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "analysis": {
+      "video_id": "7422601019688815912",
+      "summary": "上海森蓝设·设计培训&C4D建模围绕“电商设计”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业。C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业补充信息：C4D就业，学员说会C4D在电商行业非常好就业 #电商设计  #c4d  #c4d渲染  #c4d培训  #高薪职业关键词：电商设计、c4d、c4d渲染、c4d培训、高薪职业 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "电商设计为什么总是做不出来结果？",
+        "先把c4d想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕电商设计组织标题与开头。",
+        "用c4d和c4d渲染补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "电商设计",
+        "c4d",
+        "c4d渲染"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-18/7422601019688815912.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "last_error": null
+  },
+  "7554060610209189129": {
+    "video_id": "7554060610209189129",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7554060610209189129",
+      "title": "在抖音记录美好生活20261218",
+      "publish_time": "2026-12-18T14:24:41+08:00",
+      "video_url": "https://www.douyin.com/video/7554060610209189129",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261218",
+      "text_hint": "在抖音记录美好生活20261218",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/29b54758-11a1-4157-b72e-a1e990261c86",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7554060610209189129",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-18T14:23:30+08:00",
+    "last_seen_at": "2026-12-18T14:23:30+08:00",
+    "fetch_runs": [
+      "2026-12-18"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7279430204018167098": {
+    "video_id": "7279430204018167098",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "河北青青广场舞",
+      "video_id": "7279430204018167098",
+      "title": "《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身",
+      "publish_time": "2023-09-16T22:27:08+08:00",
+      "video_url": "https://www.douyin.com/video/7279430204018167098",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/856665fa54db6ebb9499cb54c8b56e29~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112933600&x-signature=iLlfbgRUz2btUKDkWg6lB93bCd4%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261218142417ED65A3B078D8BDB21D20",
+      "like_count": 329,
+      "comment_count": 30,
+      "share_count": 79,
+      "collect_count": 67,
+      "description": "《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身",
+      "text_hint": "《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身",
+      "topic_tags": [
+        "广场舞dou起来",
+        "演出现场视频",
+        "全民健身"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/ef7b2b43c9c96705edc2425c8e0ef3fa/6b24fca6/video/tos/cn/tos-cn-ve-0015c800/oAegXAymAA9EGSNyatDfh1mgIBrtomHGGgz6Av/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=5951&bt=5951&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wNYmtXhd.S1pDC73-ApQX&mime_type=video_mp4&qs=0&rc=NDg2Zmg7aTw1MzpnOGQ3aEBpMzl0dDM6ZnN1bjMzNGkzM0BgYmMtMGMuXzMxYzZgYGNfYSNhYHBrcjRfaS9gLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100B_100x_100z_100o_100w&dy_q=1797575057&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261218142417ED65A3B078D8BDB21D20",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7279430204018167098.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7279430204018167098.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 229.807,
+      "raw_payload": {
+        "aweme_id": "7279430204018167098",
+        "author_uid": "79104462551",
+        "sec_uid": "MS4wLjABAAAAon5f74xNVnmyAFxGH_7BkZ3H7QNXUG921Ui8W3WVUic",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAon5f74xNVnmyAFxGH_7BkZ3H7QNXUG921Ui8W3WVUic"
+      }
+    },
+    "first_seen_at": "2026-12-18T14:23:30+08:00",
+    "last_seen_at": "2026-12-18T14:23:30+08:00",
+    "fetch_runs": [
+      "2026-12-18"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7279430204018167098.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7279430204018167098.mp3",
+      "source": "download",
+      "processed_at": "2026-12-18T14:26:57+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7279430204018167098",
+      "transcript_raw": "《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身补充信息：《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身关键词：广场舞dou起来、演出现场视频、全民健身",
+      "transcript_clean": "《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身补充信息：《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身关键词：广场舞dou起来、演出现场视频、全民健身",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-18/7279430204018167098.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "analysis": {
+      "video_id": "7279430204018167098",
+      "summary": "河北青青广场舞围绕“广场舞dou起来”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身。《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身补充信息：《山河美》演出队形版#广场舞dou起来 #演出现场视频 #全民健身关键词：广场舞dou起来、演出现场视频、全民健身 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "广场舞dou起来为什么总是做不出来结果？",
+        "先把演出现场视频想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕广场舞dou起来组织标题与开头。",
+        "用演出现场视频和全民健身补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "广场舞dou起来",
+        "演出现场视频",
+        "全民健身"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-18/7279430204018167098.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "last_error": null
+  },
+  "7131576464742305055": {
+    "video_id": "7131576464742305055",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "音乐生人",
+      "video_id": "7131576464742305055",
+      "title": "#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴",
+      "publish_time": "2022-08-14T11:59:16+08:00",
+      "video_url": "https://www.douyin.com/video/7131576464742305055",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/e7fd1f44ff3d7687227e666ae23b302c~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2112933600&x-signature=KQBEAjsEvpeNHObgEcAKlGuTXp0%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026121814242094597545E59EEEC262FA",
+      "like_count": 171,
+      "comment_count": 26,
+      "share_count": 8,
+      "collect_count": 17,
+      "description": "#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴",
+      "text_hint": "#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴",
+      "topic_tags": [
+        "杨再礼",
+        "陶笛演奏",
+        "把悲伤留给自己",
+        "音乐人日常练琴"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/7e5889e4c0461cc6c6b920cb0a597434/6b24fcbf/video/cn/mps/realtime/v1/r/p/v0200fg10000cbs6osrc77u8c2m334c0/867e81bf69ec42f49eaaf220bdcc2075/c38b738869588a32cbb02557a6e13fc7/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1016&bt=1016&cs=0&ds=3&eid=64256&ft=InFJ3Y-5DyjNMRVQ9w1YmtXhd.S1pDC73-ApQX&mime_type=video_mp4&qs=0&rc=ODNmZzM1ZGg3NWY8aTRoOUBpMzc2NTs6ZnY5ZTMzNGkzM0A0L2BfL2NeNmMxYjNfNTQ1YSNgMGpgcjRvbHBgLS1kLS9zcw%3D%3D&btag=c0000e00030000&codec=h264&cquery=100B_100H_100K_100o_100w&definition=720p&dy_q=1797575060&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7131576464742305055&l=2026121814242094597545E59EEEC262FA&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7131576464742305055.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7131576464742305055.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 251.061,
+      "raw_payload": {
+        "aweme_id": "7131576464742305055",
+        "author_uid": "54406564631",
+        "sec_uid": "MS4wLjABAAAAYbWg6LhicIjAUi6AybTs04c4zGPflo93YE1Q4hyB0XY",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAYbWg6LhicIjAUi6AybTs04c4zGPflo93YE1Q4hyB0XY"
+      }
+    },
+    "first_seen_at": "2026-12-18T14:23:30+08:00",
+    "last_seen_at": "2026-12-18T14:23:30+08:00",
+    "fetch_runs": [
+      "2026-12-18"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7131576464742305055.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7131576464742305055.mp3",
+      "source": "download",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7131576464742305055",
+      "transcript_raw": "#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴补充信息：#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴关键词：杨再礼、陶笛演奏、把悲伤留给自己、音乐人日常练琴",
+      "transcript_clean": "#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴补充信息：#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴关键词：杨再礼、陶笛演奏、把悲伤留给自己、音乐人日常练琴",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-18/7131576464742305055.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "analysis": {
+      "video_id": "7131576464742305055",
+      "summary": "音乐生人围绕“杨再礼”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴。#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴补充信息：#杨再礼   #陶笛演奏#把悲伤留给自己  悲伤是内心的幽灵，每个人内心都潜藏者这样的幽灵，人一生中总会遇到一些悲伤之事，特别来自爱情、亲情间的悲伤是最让人刻骨铭心的，只要内心足够强大，我们是可以战胜这个幽灵的，愿天下人都少一些这样的悲伤，多一些欢乐……#音乐人日常练琴关键词：杨再礼、陶笛演奏、把悲伤留给自己、音乐人日常练琴 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "杨再礼为什么总是做不出来结果？",
+        "先把陶笛演奏想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕杨再礼组织标题与开头。",
+        "用陶笛演奏和把悲伤留给自己补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "杨再礼",
+        "陶笛演奏",
+        "把悲伤留给自己"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-18/7131576464742305055.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "last_error": null
+  },
+  "7166177552619293989": {
+    "video_id": "7166177552619293989",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7166177552619293989",
+      "title": "最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1",
+      "publish_time": "2022-11-15T09:49:00+08:00",
+      "video_url": "https://www.douyin.com/video/7166177552619293989",
+      "cover_url": "",
+      "like_count": 538,
+      "comment_count": 22,
+      "share_count": 24,
+      "collect_count": 13,
+      "description": "最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1",
+      "text_hint": "最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/70a91add4d395bc94fb51d2883e97453/6b24fd12/video/tos/cn/tos-cn-ve-0015c800/owzIT8B9CnjJcEA9ZgffAl4iQbma0cADrjoQ1g/?a=6383&br=802&bt=802&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100w_100B_100H_100K_100o&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797575076&ft=CZdgCYlIDyjNMRVQ9wLYmtXhd.S1pDC73-ApQX&is_ssr=1&l=20261218142436AC4DC1F8E373CAF774D5&lr=all&mime_type=video_mp4&qs=0&rc=NjdkZ2ZmM2c8NDc3NWU2N0BpM208bTc6ZnBvZzMzNGkzM0BjNS5gMzQxXi8xYF81Yi1iYSMvL3BycjRncm1gLS1kLS9zcw%3D%3D&__vid=7166177552619293989",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7166177552619293989.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7166177552619293989.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7166177552619293989",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-18T14:23:30+08:00",
+    "last_seen_at": "2026-12-18T14:23:30+08:00",
+    "fetch_runs": [
+      "2026-12-18"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7166177552619293989.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-18/7166177552619293989.mp3",
+      "source": "download",
+      "processed_at": "2026-12-18T14:27:12+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7166177552619293989",
+      "transcript_raw": "最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1补充信息：最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1",
+      "transcript_clean": "最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1补充信息：最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-18/7166177552619293989.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "analysis": {
+      "video_id": "7166177552619293989",
+      "summary": "知雪围绕“最后一舞，直至巅峰”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1。最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1补充信息：最后一舞，直至巅峰！ S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "最后一舞，直至巅峰为什么总是做不出来结果？",
+        "先把S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1最后一舞，直至巅峰想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕最后一舞，直至巅峰组织标题与开头。",
+        "用S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1最后一舞，直至巅峰和S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1补充信息：最后一舞，直至巅峰补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "最后一舞，直至巅峰",
+        "S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1最后一舞，直至巅峰",
+        "S12最强黑马是如何逆袭的？看下DRX背后的冷静决策吧！1补充信息：最后一舞，直至巅峰"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-18/7166177552619293989.json",
+      "processed_at": "2026-12-18T14:27:34+08:00"
+    },
+    "last_error": null
   }
 }
