@@ -89433,5 +89433,663 @@
       "processed_at": "2026-12-18T14:27:34+08:00"
     },
     "last_error": null
+  },
+  "7720360818000284978": {
+    "video_id": "7720360818000284978",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "刀下留猪",
+      "video_id": "7720360818000284978",
+      "title": "让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，",
+      "publish_time": "2026-12-18T03:43:07+08:00",
+      "video_url": "https://www.douyin.com/video/7720360818000284978",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0051-ce/o0ejraTRfYP7QAIMf1mL2ZzGNi3YfgtfpxAADm~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113020000&x-signature=ShaBsOjR2m0jtVJR2%2B2CqHpOJKw%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261219140115AEA2478B0BB56D7CB5BF",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，",
+      "text_hint": "让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/7ff7172f524a64a54b1331ded01671df/6b264804/video/tos/cn/tos-cn-ve-51-ce/oAAQgiZY6HdwBQAMNfjBfvD8woirE0EEmrx9Im/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&br=2373&bt=2373&cs=0&ds=3&ft=CZdgCYlIDyjNbRVQ9wc83tXhd.ao7RD03-ApQX&mime_type=video_mp4&qs=0&rc=OzVnZWk1ZDo8ZTo3ZWY0aEBpanNud2w5cmw2ZjMzbDYzNUAzYS5eYDBiX18xMzVeNTZfYSNpZzVrMmRzamZhLS1kMDVzcw%3D%3D&btag=c0000e00018000&cquery=102v_102u_100o_100w_100B&dy_q=1797660075&feature_id=d6a18d7c5414b1f1e95a75faf9147845&l=20261219140115AEA2478B0BB56D7CB5BF",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7720360818000284978.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7720360818000284978.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 41.68,
+      "raw_payload": {
+        "aweme_id": "7720360818000284978",
+        "author_uid": "3823455694754684",
+        "sec_uid": "MS4wLjABAAAAyW2Gfh9J8eosPzW69Aup-X_f_SOqHrQJnN_GpGXjl1xo1R1vyUK4QBOWlaSRUgGo",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAyW2Gfh9J8eosPzW69Aup-X_f_SOqHrQJnN_GpGXjl1xo1R1vyUK4QBOWlaSRUgGo"
+      }
+    },
+    "first_seen_at": "2026-12-19T14:00:54+08:00",
+    "last_seen_at": "2026-12-19T14:00:54+08:00",
+    "fetch_runs": [
+      "2026-12-19"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7720360818000284978.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7720360818000284978.mp3",
+      "source": "download",
+      "processed_at": "2026-12-19T14:02:22+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7720360818000284978",
+      "transcript_raw": "让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，补充信息：让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，",
+      "transcript_clean": "让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，补充信息：让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-19/7720360818000284978.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7720360818000284978",
+      "summary": "刀下留猪围绕“让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，补充信息：让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，。让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，补充信息：让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升， 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，补充信息：让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，补充信息：让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升，补充信息：让孩子每天坚持读一篇英语短句，锻炼口语和听力的同时，悄悄积累词汇。语感慢慢培养起来，英语成绩自然稳步提升",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-19/7720360818000284978.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "last_error": null
+  },
+  "7592865384047552433": {
+    "video_id": "7592865384047552433",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "开悟解惑",
+      "video_id": "7592865384047552433",
+      "title": "#老井突变温泉 @抖音创作小助手 @抖音小助手",
+      "publish_time": "2026-01-08T13:55:40+08:00",
+      "video_url": "https://www.douyin.com/video/7592865384047552433",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/2c6a890d9fcf185536627dddd7e28497~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113020000&x-signature=evwdmF8Vn%2F67YrWcXnx1RjENBzA%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612191401186C04674F9CCC8720319E",
+      "like_count": 13,
+      "comment_count": 0,
+      "share_count": 1,
+      "collect_count": 1,
+      "description": "#老井突变温泉 @抖音创作小助手 @抖音小助手",
+      "text_hint": "#老井突变温泉 @抖音创作小助手 @抖音小助手",
+      "topic_tags": [
+        "老井突变温泉"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/68126f8de1a1cf02751316d60906f3c3/6b264820/video/tos/cn/tos-cn-ve-15c000-ce/oseSvK7lBPGvZ9eIgGL2RgPeJUWPRgDUoYAQKA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=686&bt=686&cs=0&ds=3&ft=CZdgCYlIDyjNbRVQ9wj83tXhd.ao7RD03-ApQX&mime_type=video_mp4&qs=0&rc=aGU0ZWRpaTs0Njw5PDM2OUBpajlzO285cmxuODMzbGkzNUAvXzA1YWAyNV8xMi41XjBjYSMvMnIuMmQ0YWNhLS1kLTVzcw%3D%3D&btag=c0000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1797660078&feature_id=fea919893f650a8c49286568590446ef&l=202612191401186C04674F9CCC8720319E",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7592865384047552433.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7592865384047552433.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 66.317,
+      "raw_payload": {
+        "aweme_id": "7592865384047552433",
+        "author_uid": "99106644393",
+        "sec_uid": "MS4wLjABAAAAfOd2sn5eTrvlCWbT-ouo9NkuH2mc8xxYivqMkExhTN8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAfOd2sn5eTrvlCWbT-ouo9NkuH2mc8xxYivqMkExhTN8"
+      }
+    },
+    "first_seen_at": "2026-12-19T14:00:54+08:00",
+    "last_seen_at": "2026-12-19T14:00:54+08:00",
+    "fetch_runs": [
+      "2026-12-19"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7592865384047552433.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7592865384047552433.mp3",
+      "source": "download",
+      "processed_at": "2026-12-19T14:02:25+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7592865384047552433",
+      "transcript_raw": "#老井突变温泉 @抖音创作小助手 @抖音小助手#老井突变温泉 @抖音创作小助手 @抖音小助手补充信息：#老井突变温泉 @抖音创作小助手 @抖音小助手关键词：老井突变温泉",
+      "transcript_clean": "#老井突变温泉 @抖音创作小助手 @抖音小助手#老井突变温泉 @抖音创作小助手 @抖音小助手补充信息：#老井突变温泉 @抖音创作小助手 @抖音小助手关键词：老井突变温泉",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-19/7592865384047552433.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7592865384047552433",
+      "summary": "开悟解惑围绕“老井突变温泉”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#老井突变温泉 @抖音创作小助手 @抖音小助手。#老井突变温泉 @抖音创作小助手 @抖音小助手#老井突变温泉 @抖音创作小助手 @抖音小助手补充信息：#老井突变温泉 @抖音创作小助手 @抖音小助手关键词：老井突变温泉 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "老井突变温泉为什么总是做不出来结果？",
+        "先把@抖音创作小助手想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕老井突变温泉组织标题与开头。",
+        "用@抖音创作小助手和#老井突变温泉补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "老井突变温泉",
+        "@抖音创作小助手",
+        "#老井突变温泉"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-19/7592865384047552433.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "last_error": null
+  },
+  "7381341126571068706": {
+    "video_id": "7381341126571068706",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7381341126571068706",
+      "title": "在抖音记录美好生活20261219",
+      "publish_time": "2026-12-19T14:02:15+08:00",
+      "video_url": "https://www.douyin.com/video/7381341126571068706",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261219",
+      "text_hint": "在抖音记录美好生活20261219",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/a9d68253-2e6b-49f4-9f25-0493a0d9b5a7",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7381341126571068706",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-19T14:00:54+08:00",
+    "last_seen_at": "2026-12-19T14:00:54+08:00",
+    "fetch_runs": [
+      "2026-12-19"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7371765064694615315": {
+    "video_id": "7371765064694615315",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "赵老师美育发布",
+      "video_id": "7371765064694615315",
+      "title": "咸阳彩虹第三学校美育课程发布 名校，名师，名校长！",
+      "publish_time": "2024-05-22T18:13:39+08:00",
+      "video_url": "https://www.douyin.com/video/7371765064694615315",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c001/oEFVVApmTAFkAeQAE9jcB9xCNDNfIcjAA0TgED~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113020000&x-signature=vMUL6E2sZEZLKJMLuh%2F5xmQq7Uk%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261219140127E1C9D02D07E941E09E4B",
+      "like_count": 14,
+      "comment_count": 1,
+      "share_count": 2,
+      "collect_count": 3,
+      "description": "咸阳彩虹第三学校美育课程发布 名校，名师，名校长！",
+      "text_hint": "咸阳彩虹第三学校美育课程发布 名校，名师，名校长！",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/4586fa606054b2a29158041b4c1d53ea/6b2648b0/video/cn/mps/realtime/v1/r/p/v0d00fg10000cp6s927og65vu3mhvahg/3ec59e5cd2eb44bf8ccf90fbf4cee0c9/36ad9bf64c5eeb939b440b86dc54599b/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1580&bt=1580&cs=0&ds=3&eid=64256&ft=InFJ3Y-5DyjNbRVQ9wJ83tXhd.ao7RD03-ApQX&mime_type=video_mp4&qs=0&rc=PDNoN2UzaWZpN2U1Zmg4aEBpamRrNnk5cjV2czMzNGkzM0BgYmBjYzZgNV8xYmEyNmAwYSNlc2pyMmQ0NjNgLS1kLWFzcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100z_100o_100w_100B_100x&definition=720p&dy_q=1797660087&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7371765064694615315&l=20261219140127E1C9D02D07E941E09E4B&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7371765064694615315.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7371765064694615315.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 201.535,
+      "raw_payload": {
+        "aweme_id": "7371765064694615315",
+        "author_uid": "58368523562",
+        "sec_uid": "MS4wLjABAAAAe3gEyLktfaIIcmd-IVQUwpkeE3VRG3CMN-6v5JEq3h4",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAe3gEyLktfaIIcmd-IVQUwpkeE3VRG3CMN-6v5JEq3h4"
+      }
+    },
+    "first_seen_at": "2026-12-19T14:00:54+08:00",
+    "last_seen_at": "2026-12-19T14:00:54+08:00",
+    "fetch_runs": [
+      "2026-12-19"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7371765064694615315.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7371765064694615315.mp3",
+      "source": "download",
+      "processed_at": "2026-12-19T14:03:44+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7371765064694615315",
+      "transcript_raw": "咸阳彩虹第三学校美育课程发布 名校，名师，名校长！咸阳彩虹第三学校美育课程发布 名校，名师，名校长！补充信息：咸阳彩虹第三学校美育课程发布 名校，名师，名校长！",
+      "transcript_clean": "咸阳彩虹第三学校美育课程发布 名校，名师，名校长！咸阳彩虹第三学校美育课程发布 名校，名师，名校长！补充信息：咸阳彩虹第三学校美育课程发布 名校，名师，名校长！",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-19/7371765064694615315.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7371765064694615315",
+      "summary": "赵老师美育发布围绕“咸阳彩虹第三学校美育课程发布”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "咸阳彩虹第三学校美育课程发布 名校，名师，名校长！。咸阳彩虹第三学校美育课程发布 名校，名师，名校长！咸阳彩虹第三学校美育课程发布 名校，名师，名校长！补充信息：咸阳彩虹第三学校美育课程发布 名校，名师，名校长！ 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "咸阳彩虹第三学校美育课程发布为什么总是做不出来结果？",
+        "先把名校，名师，名校长！咸阳彩虹第三学校美育课程发布想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕咸阳彩虹第三学校美育课程发布组织标题与开头。",
+        "用名校，名师，名校长！咸阳彩虹第三学校美育课程发布和名校，名师，名校长！补充信息：咸阳彩虹第三学校美育课程发布补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "咸阳彩虹第三学校美育课程发布",
+        "名校，名师，名校长！咸阳彩虹第三学校美育课程发布",
+        "名校，名师，名校长！补充信息：咸阳彩虹第三学校美育课程发布"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-19/7371765064694615315.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "last_error": null
+  },
+  "7559597152180538682": {
+    "video_id": "7559597152180538682",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7559597152180538682",
+      "title": "给老铁们唱段坠子，回龙转的闹龙旨",
+      "publish_time": "2025-10-10T14:17:00+08:00",
+      "video_url": "https://www.douyin.com/video/7559597152180538682",
+      "cover_url": "",
+      "like_count": 108,
+      "comment_count": 17,
+      "share_count": 4,
+      "collect_count": 3,
+      "description": "给老铁们唱段坠子，回龙转的闹龙旨",
+      "text_hint": "给老铁们唱段坠子，回龙转的闹龙旨",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/6298317299df20ead753ba562b76dd1f/6b264a84/video/tos/cn/tos-cn-ve-15c000-ce/okJpFin3GEviWp3pAALR8a7JfCe6RXJIIHgeB0/?a=6383&br=1094&bt=1094&btag=c0000e00038000&cd=0%7C0%7C0%7C3&ch=26&cquery=100x_100z_100o_100w_100B&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1797660104&feature_id=fea919893f650a8c49286568590446ef&ft=CZdgCYlIDyjNbRVQ9weE3tXhd.ao7RD03-ApQX&is_ssr=1&l=20261219140143C415F11E47E57E356005&lr=all&mime_type=video_mp4&qs=0&rc=NWY5ODxmOmQ2NWk4ZzY3NEBpM3lseXc5cjxrNjMzbGkzNEA2Xy8xLWMvXzIxMjIxMV81YSNfLW5yMmQ0XmhhLS1kLWJzcw%3D%3D&__vid=7559597152180538682",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7559597152180538682.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7559597152180538682.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7559597152180538682",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-19T14:00:54+08:00",
+    "last_seen_at": "2026-12-19T14:00:54+08:00",
+    "fetch_runs": [
+      "2026-12-19"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7559597152180538682.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7559597152180538682.mp3",
+      "source": "download",
+      "processed_at": "2026-12-19T14:03:17+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7559597152180538682",
+      "transcript_raw": "给老铁们唱段坠子，回龙转的闹龙旨给老铁们唱段坠子，回龙转的闹龙旨补充信息：给老铁们唱段坠子，回龙转的闹龙旨",
+      "transcript_clean": "给老铁们唱段坠子，回龙转的闹龙旨给老铁们唱段坠子，回龙转的闹龙旨补充信息：给老铁们唱段坠子，回龙转的闹龙旨",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-19/7559597152180538682.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7559597152180538682",
+      "summary": "知雪围绕“给老铁们唱段坠子，回龙转的闹龙旨给老铁们唱段坠子，回龙转的闹龙旨补充信息：给老铁们唱段坠子，回龙转的闹龙旨”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "给老铁们唱段坠子，回龙转的闹龙旨。给老铁们唱段坠子，回龙转的闹龙旨给老铁们唱段坠子，回龙转的闹龙旨补充信息：给老铁们唱段坠子，回龙转的闹龙旨 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "给老铁们唱段坠子，回龙转的闹龙旨给老铁们唱段坠子，回龙转的闹龙旨补充信息：给老铁们唱段坠子，回龙转的闹龙旨为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕给老铁们唱段坠子，回龙转的闹龙旨给老铁们唱段坠子，回龙转的闹龙旨补充信息：给老铁们唱段坠子，回龙转的闹龙旨组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "给老铁们唱段坠子，回龙转的闹龙旨给老铁们唱段坠子，回龙转的闹龙旨补充信息：给老铁们唱段坠子，回龙转的闹龙旨",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-19/7559597152180538682.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "last_error": null
+  },
+  "7166566237256912136": {
+    "video_id": "7166566237256912136",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "张文斌书画交流、少儿美术培训",
+      "video_id": "7166566237256912136",
+      "title": "礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量",
+      "publish_time": "2022-11-16T18:57:15+08:00",
+      "video_url": "https://www.douyin.com/video/7166566237256912136",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/7b57dfaca5abda10f4bd97c3b9dd89bd~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113020000&x-signature=ELKXx3Wa%2F2HCFzVQDQlTJJv4SQw%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261219140151A8401E06C075389A4B42",
+      "like_count": 246,
+      "comment_count": 79,
+      "share_count": 83,
+      "collect_count": 18,
+      "description": "礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量",
+      "text_hint": "礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量",
+      "topic_tags": [
+        "拔河比赛",
+        "团队精神风采展示",
+        "每一个精彩瞬间都值得记录",
+        "我们是一支不可战胜的力量"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/443dacb3bbcc049ac66f0cd90e3efa6e/6b2648b3/video/tos/cn/tos-cn-ve-0015c800/oIb7r7DAAiBDR6gOE6nfCjoMdQGFit9eM84Arq/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=3039&bt=3039&cs=0&ds=4&ft=CZdgCYlIDyjNbRVQ9wBE3tXhd.ao7RD03-ApQX&mime_type=video_mp4&qs=0&rc=ZzRkOWc6aGY4OjhkMzc8NEBpM2l1dDQ6ZmpmZzMzNGkzM0BfXjFiNDFiXjUxNi5jLTZfYSNycWkucjRvL25gLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1797660111&l=20261219140151A8401E06C075389A4B42",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7166566237256912136.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7166566237256912136.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 180.934,
+      "raw_payload": {
+        "aweme_id": "7166566237256912136",
+        "author_uid": "61503051297",
+        "sec_uid": "MS4wLjABAAAArUm-vJyC0d5cxoUsM6_0enBcvlega3JHDHHWSW-ZQZE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAArUm-vJyC0d5cxoUsM6_0enBcvlega3JHDHHWSW-ZQZE"
+      }
+    },
+    "first_seen_at": "2026-12-19T14:00:54+08:00",
+    "last_seen_at": "2026-12-19T14:00:54+08:00",
+    "fetch_runs": [
+      "2026-12-19"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7166566237256912136.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7166566237256912136.mp3",
+      "source": "download",
+      "processed_at": "2026-12-19T14:04:16+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7166566237256912136",
+      "transcript_raw": "礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量补充信息：礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量关键词：拔河比赛、团队精神风采展示、每一个精彩瞬间都值得记录、我们是一支不可战胜的力量",
+      "transcript_clean": "礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量补充信息：礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量关键词：拔河比赛、团队精神风采展示、每一个精彩瞬间都值得记录、我们是一支不可战胜的力量",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-19/7166566237256912136.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7166566237256912136",
+      "summary": "张文斌书画交流、少儿美术培训围绕“拔河比赛”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量。礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量补充信息：礼县六中拔河比赛，展现群英风采👍👍 #拔河比赛 #团队精神风采展示 #每一个精彩瞬间都值得记录 #我们是一支不可战胜的力量关键词：拔河比赛、团队精神风采展示、每一个精彩瞬间都值得记录、我们是一支不可战胜的力量 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "拔河比赛为什么总是做不出来结果？",
+        "先把团队精神风采展示想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕拔河比赛组织标题与开头。",
+        "用团队精神风采展示和每一个精彩瞬间都值得记录补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "拔河比赛",
+        "团队精神风采展示",
+        "每一个精彩瞬间都值得记录"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-19/7166566237256912136.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "last_error": null
+  },
+  "7156895040197971213": {
+    "video_id": "7156895040197971213",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "摄影大师兄-悟空",
+      "video_id": "7156895040197971213",
+      "title": "阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感",
+      "publish_time": "2022-10-21T17:28:12+08:00",
+      "video_url": "https://www.douyin.com/video/7156895040197971213",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d1b851aba06fcdc4c887ad2af0759f3d~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113020000&x-signature=peZ8DMU0iK%2Bw5Xu1brkUptlBmPI%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261219140153C98DA20F26901EA38B50",
+      "like_count": 4053,
+      "comment_count": 291,
+      "share_count": 962,
+      "collect_count": 1681,
+      "description": "阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感",
+      "text_hint": "阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感",
+      "topic_tags": [
+        "摄影",
+        "拍照",
+        "拍照技巧",
+        "摄影技巧",
+        "摄影知识",
+        "摄影基础",
+        "创作灵感"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/880433f3f1dc88323da78a01360f0841/6b2648b5/video/tos/cn/tos-cn-ve-0015c800/b332fe2622594003a3c1433695029f7a/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=892&bt=892&cs=0&ds=4&ft=CZdgCYlIDyjNbRVQ9wNE3tXhd.ao7RD03-ApQX&mime_type=video_mp4&qs=0&rc=ZGQ6ODc8M2RnOjpmNDxlNEBpM3E6NmU6ZnI5ZzMzNGkzM0AvMF8tXy00NWExMC4uXzBiYSNkNC1fcjRvMTZgLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100B_100H_100K_100o_100w&dy_q=1797660113&l=20261219140153C98DA20F26901EA38B50",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7156895040197971213.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7156895040197971213.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 180.559,
+      "raw_payload": {
+        "aweme_id": "7156895040197971213",
+        "author_uid": "93339311717",
+        "sec_uid": "MS4wLjABAAAAGjXePS6GDhnRo1TRHWvHXK8-wQRqVUqdHgn-SwVivgw",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAGjXePS6GDhnRo1TRHWvHXK8-wQRqVUqdHgn-SwVivgw"
+      }
+    },
+    "first_seen_at": "2026-12-19T14:00:54+08:00",
+    "last_seen_at": "2026-12-19T14:00:54+08:00",
+    "fetch_runs": [
+      "2026-12-19"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7156895040197971213.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7156895040197971213.mp3",
+      "source": "download",
+      "processed_at": "2026-12-19T14:04:28+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7156895040197971213",
+      "transcript_raw": "阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感补充信息：阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感关键词：摄影、拍照、拍照技巧、摄影技巧、摄影知识、摄影基础、创作灵感",
+      "transcript_clean": "阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感补充信息：阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感关键词：摄影、拍照、拍照技巧、摄影技巧、摄影知识、摄影基础、创作灵感",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-19/7156895040197971213.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7156895040197971213",
+      "summary": "摄影大师兄-悟空围绕“摄影”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感。阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感补充信息：阴影，照片高级的真正秘密。学会控制阴影，才能玩好光的艺术，今天一次告诉你摄影的底层秘密与核心技巧，赶紧收藏吧。#摄影 #拍照#拍照技巧 #摄影技巧#摄影知识#摄影基础 #创作灵感关键词：摄影、拍照、拍照技巧、摄影技巧、摄影知识、摄影基础、创作灵感 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "摄影为什么总是做不出来结果？",
+        "先把拍照想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕摄影组织标题与开头。",
+        "用拍照和拍照技巧补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "摄影",
+        "拍照",
+        "拍照技巧"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-19/7156895040197971213.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "last_error": null
+  },
+  "7150487836020591904": {
+    "video_id": "7150487836020591904",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7150487836020591904",
+      "title": "你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手",
+      "publish_time": "2022-10-04T03:05:00+08:00",
+      "video_url": "https://www.douyin.com/video/7150487836020591904",
+      "cover_url": "",
+      "like_count": 57000,
+      "comment_count": 2324,
+      "share_count": 8609,
+      "collect_count": 3421,
+      "description": "你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手",
+      "text_hint": "你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手",
+      "topic_tags": [
+        "动画",
+        "轻漫计划",
+        "原创",
+        "科普"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/07f57fb4f602dbb7860a75674ba5248e/6b264947/video/tos/cn/tos-cn-ve-15c001-alinc2/f4831ab4526d48a1b5e888548b2cdb08/?a=6383&br=461&bt=461&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100o_100w_100B_100D_100J&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797660130&ft=CZdgCYlIDyjNbRVQ9w~E3tXhd.ao7RD03-ApQX&is_ssr=1&l=202612191402096A169FA5AC7C6899C003&lr=all&mime_type=video_mp4&qs=0&rc=ZGU5N2loZTs8ZTM7ZmhpO0BpM2x1MzQ6Znl0ZjMzNGkzM0AzNDMuM2MvXjQxNC40MGItYSMwZjZucjRfMnFgLS1kLTBzcw%3D%3D&__vid=7150487836020591904",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7150487836020591904.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7150487836020591904.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7150487836020591904",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-19T14:00:54+08:00",
+    "last_seen_at": "2026-12-19T14:00:54+08:00",
+    "fetch_runs": [
+      "2026-12-19"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7150487836020591904.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-19/7150487836020591904.mp3",
+      "source": "download",
+      "processed_at": "2026-12-19T14:04:38+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7150487836020591904",
+      "transcript_raw": "你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手补充信息：你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手关键词：动画、轻漫计划、原创、科普",
+      "transcript_clean": "你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手补充信息：你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手关键词：动画、轻漫计划、原创、科普",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-19/7150487836020591904.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7150487836020591904",
+      "summary": "知雪围绕“动画”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手。你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手补充信息：你的眼睛，设计得有多垃圾？你身边不近视的有几个？ #动画#轻漫计划#原创 #科普 @抖音小助手关键词：动画、轻漫计划、原创、科普 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "动画为什么总是做不出来结果？",
+        "先把轻漫计划想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕动画组织标题与开头。",
+        "用轻漫计划和原创补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "动画",
+        "轻漫计划",
+        "原创"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-19/7150487836020591904.json",
+      "processed_at": "2026-12-19T14:04:39+08:00"
+    },
+    "last_error": null
   }
 }
