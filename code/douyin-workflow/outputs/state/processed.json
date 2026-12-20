@@ -90091,5 +90091,717 @@
       "processed_at": "2026-12-19T14:04:39+08:00"
     },
     "last_error": null
+  },
+  "7720204788402539827": {
+    "video_id": "7720204788402539827",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "小花生App",
+      "video_id": "7720204788402539827",
+      "title": "复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸",
+      "publish_time": "2026-12-19T12:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7720204788402539827",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/bf76c8fcdaa34412b55757204d9dd585~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113106400&x-signature=JdYAFqwiyCwH8UHLXn6hYkyAl7k%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122014005335B0D80F4C8E89B6A0F3",
+      "like_count": 2,
+      "comment_count": 1,
+      "share_count": 0,
+      "collect_count": 1,
+      "description": "复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸",
+      "text_hint": "复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸",
+      "topic_tags": [
+        "中小学",
+        "小学",
+        "教育",
+        "数学",
+        "折纸"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-dy-o.zjcdn.com/ccd2ae0d3a7b4de23280133744e6210a/6b279a86/video/tos/cn/tos-cn-ve-15/oU9BiBhAdA0k8AWmIQVJif8FNxkA1EAhxAceg4/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=550&bt=550&cs=0&ds=6&ft=CZdgCYlIDyjNNRVQ9wohZtXhd.xx70103-ApQX&mime_type=video_mp4&qs=12&rc=PDM0NDk3OTc5MzMzaTZlZ0BpM3Y4O245cjV0ZjMzNGkzM0AtL2NeMGNiXy8xY2EvMy0xYSNybWAtMmRzamVhLS1kLWFzcw%3D%3D&btag=c0000e00030000&cc=1f&cquery=100w_100B_100H_100K_100o&dy_q=1797746453&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=2026122014005335B0D80F4C8E89B6A0F3&req_cdn_type=",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7720204788402539827.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7720204788402539827.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 321.017,
+      "raw_payload": {
+        "aweme_id": "7720204788402539827",
+        "author_uid": "3756381063883400",
+        "sec_uid": "MS4wLjABAAAAnHv-d2Cm7SvjYeDi03HjSI62zKo72d8_wyGO_TUTdJ7KQJMJyN7p1CJi-mWQc0MP",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAnHv-d2Cm7SvjYeDi03HjSI62zKo72d8_wyGO_TUTdJ7KQJMJyN7p1CJi-mWQc0MP"
+      }
+    },
+    "first_seen_at": "2026-12-20T14:00:30+08:00",
+    "last_seen_at": "2026-12-20T14:00:30+08:00",
+    "fetch_runs": [
+      "2026-12-20"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7720204788402539827.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7720204788402539827.mp3",
+      "source": "download",
+      "processed_at": "2026-12-20T14:02:09+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7720204788402539827",
+      "transcript_raw": "复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸补充信息：复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸关键词：中小学、小学、教育、数学、折纸",
+      "transcript_clean": "复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸补充信息：复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸关键词：中小学、小学、教育、数学、折纸",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-20/7720204788402539827.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7720204788402539827",
+      "summary": "小花生App围绕“中小学”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸。复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸补充信息：复旦数学博士：一张纸带娃学几何，像玩游戏一样简单 #中小学 #小学 #教育 #数学 #折纸关键词：中小学、小学、教育、数学、折纸 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "中小学为什么总是做不出来结果？",
+        "先把小学想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕中小学组织标题与开头。",
+        "用小学和教育补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "中小学",
+        "小学",
+        "教育"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-20/7720204788402539827.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "last_error": null
+  },
+  "7588890694078839781": {
+    "video_id": "7588890694078839781",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "哈尔滨日报",
+      "video_id": "7588890694078839781",
+      "title": "以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母",
+      "publish_time": "2025-12-28T20:51:46+08:00",
+      "video_url": "https://www.douyin.com/video/7588890694078839781",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/56a8d5f04449ec35f1efd44494473b38~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113106400&x-signature=Co1CvKp4tylSytWVfVuJN4FVHWc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612201400564749FE4E5A79B589506B",
+      "like_count": 64,
+      "comment_count": 4,
+      "share_count": 9,
+      "collect_count": 3,
+      "description": "以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母",
+      "text_hint": "以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母",
+      "topic_tags": [
+        "哈工程",
+        "航母"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/209611974b35247ccc254966dd9887e6/6b279951/video/tos/cn/tos-cn-ve-15c000-ce/oIkGOFDo7BJIOIsQeiEQcfDAbgMgctDNoSf6PK/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1611&bt=1611&cs=0&ds=6&ft=CZdgCYlIDyjNNRVQ9wuhZtXhd.xx70103-ApQX&mime_type=video_mp4&qs=1&rc=OTNmZzw6Zjk7Njw7NDY8NEBpajp0bXA5cm5sODMzbGkzNUAwMjQ1MGMwNi8xMzYuYl4vYSNyYGRlMmQ0YzVhLS1kLTRzcw%3D%3D&btag=c0000e00008000&cquery=100w_100B_100x_100z_100o&dy_q=1797746456&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=202612201400564749FE4E5A79B589506B",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7588890694078839781.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7588890694078839781.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 9.38,
+      "raw_payload": {
+        "aweme_id": "7588890694078839781",
+        "author_uid": "2207410101960032",
+        "sec_uid": "MS4wLjABAAAAiFNtDvTM5PhbZDBWtKjfKhLpMqOBdoLNKAb0x2IAu6crdurySbMplU6Wr7uMMEG8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAiFNtDvTM5PhbZDBWtKjfKhLpMqOBdoLNKAb0x2IAu6crdurySbMplU6Wr7uMMEG8"
+      }
+    },
+    "first_seen_at": "2026-12-20T14:00:30+08:00",
+    "last_seen_at": "2026-12-20T14:00:30+08:00",
+    "fetch_runs": [
+      "2026-12-20"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7588890694078839781.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7588890694078839781.mp3",
+      "source": "download",
+      "processed_at": "2026-12-20T14:02:11+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7588890694078839781",
+      "transcript_raw": "以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母补充信息：以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母关键词：哈工程、航母",
+      "transcript_clean": "以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母补充信息：以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母关键词：哈工程、航母",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-20/7588890694078839781.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7588890694078839781",
+      "summary": "哈尔滨日报围绕“哈工程”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母。以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母补充信息：以雪为卷 以锹为笔！哈工程千余师生操场雪绘航母，网友：这就是传说中的“陆地航母”#哈工程#航母关键词：哈工程、航母 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "哈工程为什么总是做不出来结果？",
+        "先把航母想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕哈工程组织标题与开头。",
+        "用航母和以雪为卷补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "哈工程",
+        "航母",
+        "以雪为卷"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-20/7588890694078839781.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "last_error": null
+  },
+  "7409131948532075826": {
+    "video_id": "7409131948532075826",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "刻石铭心",
+      "video_id": "7409131948532075826",
+      "title": "线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字",
+      "publish_time": "2024-08-31T10:56:15+08:00",
+      "video_url": "https://www.douyin.com/video/7409131948532075826",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/4f9a0420be99962cf3b4bdf6716e76b7~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113106400&x-signature=NFDonetFt81R%2FieGnMN0LIewDAg%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261220140059A14EE708F6856F0DF28C",
+      "like_count": 153,
+      "comment_count": 12,
+      "share_count": 24,
+      "collect_count": 171,
+      "description": "线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字",
+      "text_hint": "线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字",
+      "topic_tags": [
+        "电脑雕刻",
+        "雕刻工艺",
+        "数控加工",
+        "石材加工",
+        "刻字"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/5f4d56da30cdc3411a3bfae7305a180b/6b279a4e/video/tos/cn/tos-cn-ve-0015c800/oEYalAfuC0EQKm93AjgfIaFEluHtNmSCDSAoBy/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=227&bt=227&cs=0&ds=6&ft=CZdgCYlIDyjNNRVQ9wYhZtXhd.xx70103-ApQX&mime_type=video_mp4&qs=1&rc=PDM1ZGRmOWQzOWk7OWc5NkBpM2d3b2w5cjs7dTMzNGkzM0BiLS4yLTBjNmExNjYuXmMxYSMyaW9qMmRzYDZgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_100z_100o_100w&dy_q=1797746459&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261220140059A14EE708F6856F0DF28C",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7409131948532075826.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7409131948532075826.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 259.437,
+      "raw_payload": {
+        "aweme_id": "7409131948532075826",
+        "author_uid": "71690970916",
+        "sec_uid": "MS4wLjABAAAABxvAIKMoXxE7_IC-LsqYEACcI45XIR1dm5GVw-to2E8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAABxvAIKMoXxE7_IC-LsqYEACcI45XIR1dm5GVw-to2E8"
+      }
+    },
+    "first_seen_at": "2026-12-20T14:00:30+08:00",
+    "last_seen_at": "2026-12-20T14:00:30+08:00",
+    "fetch_runs": [
+      "2026-12-20"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7409131948532075826.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7409131948532075826.mp3",
+      "source": "download",
+      "processed_at": "2026-12-20T14:02:49+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7409131948532075826",
+      "transcript_raw": "线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字补充信息：线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字关键词：电脑雕刻、雕刻工艺、数控加工、石材加工、刻字",
+      "transcript_clean": "线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字补充信息：线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字关键词：电脑雕刻、雕刻工艺、数控加工、石材加工、刻字",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-20/7409131948532075826.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7409131948532075826",
+      "summary": "刻石铭心围绕“电脑雕刻”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字。线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字补充信息：线雕路径教程#电脑雕刻 #雕刻工艺 #数控加工 #石材加工 #刻字关键词：电脑雕刻、雕刻工艺、数控加工、石材加工、刻字 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "电脑雕刻为什么总是做不出来结果？",
+        "先把雕刻工艺想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕电脑雕刻组织标题与开头。",
+        "用雕刻工艺和数控加工补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "电脑雕刻",
+        "雕刻工艺",
+        "数控加工"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-20/7409131948532075826.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "last_error": null
+  },
+  "7408488763619298595": {
+    "video_id": "7408488763619298595",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "HY贸易-塞德斯阿明",
+      "video_id": "7408488763619298595",
+      "title": "豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版",
+      "publish_time": "2024-08-29T17:20:32+08:00",
+      "video_url": "https://www.douyin.com/video/7408488763619298595",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/0db8e3e6276c7f42a7dd8af2fa61ca3b~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113106400&x-signature=FITSLlVRQrmE2kl0ksW1zxcdx4Y%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261220140103F2496B969E5D23BB41EA",
+      "like_count": 1044,
+      "comment_count": 208,
+      "share_count": 498,
+      "collect_count": 468,
+      "description": "豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版",
+      "text_hint": "豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版",
+      "topic_tags": [
+        "豪豪平叉",
+        "九号mz",
+        "九号m95",
+        "九号平叉",
+        "小牛nxt大师版"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v96-cmi-ov.zjcdn.com/77219850c60ae98f3d1d0545a6674df0/6b279ae4/video/tos/cn/tos-cn-ve-15/oM4QNfmQLe7YhIwQTCXNAzfMACaAvB3E8HoBHo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1122&bt=1122&cs=0&ds=6&ft=CZdgCYlIDyjNNRVQ9wvhZtXhd.xx70103-ApQX&mime_type=video_mp4&qs=1&rc=NGdnOWZmODQ3OGhoOzU0O0BpanZqeXc5cms2dTMzNGkzM0A2YWIyLzVfX18xMy1iNTIxYSMtNG0wMmRrbTVgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1797746463&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261220140103F2496B969E5D23BB41EA",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7408488763619298595.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7408488763619298595.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 405.837,
+      "raw_payload": {
+        "aweme_id": "7408488763619298595",
+        "author_uid": "4174221067424236",
+        "sec_uid": "MS4wLjABAAAAUj00UlhNLVn-Nq-tyqSsYNCyv-Cv-KwNYaiSA6bW3dJUoKu0bir26YBygXoJcO-F",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAUj00UlhNLVn-Nq-tyqSsYNCyv-Cv-KwNYaiSA6bW3dJUoKu0bir26YBygXoJcO-F"
+      }
+    },
+    "first_seen_at": "2026-12-20T14:00:30+08:00",
+    "last_seen_at": "2026-12-20T14:00:30+08:00",
+    "fetch_runs": [
+      "2026-12-20"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7408488763619298595.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7408488763619298595.mp3",
+      "source": "download",
+      "processed_at": "2026-12-20T14:04:13+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7408488763619298595",
+      "transcript_raw": "豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版补充信息：豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版关键词：豪豪平叉、九号mz、九号m95、九号平叉、小牛nxt大师版",
+      "transcript_clean": "豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版补充信息：豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版关键词：豪豪平叉、九号mz、九号m95、九号平叉、小牛nxt大师版",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-20/7408488763619298595.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7408488763619298595",
+      "summary": "HY贸易-塞德斯阿明围绕“豪豪平叉”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版。豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版补充信息：豪豪联名塞德斯魔爪后平叉#豪豪平叉#九号mz #九号m95 #九号平叉 #小牛nxt大师版关键词：豪豪平叉、九号mz、九号m95、九号平叉、小牛nxt大师版 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "豪豪平叉为什么总是做不出来结果？",
+        "先把九号mz想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕豪豪平叉组织标题与开头。",
+        "用九号mz和九号m95补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "豪豪平叉",
+        "九号mz",
+        "九号m95"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-20/7408488763619298595.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "last_error": null
+  },
+  "7588131799893609782": {
+    "video_id": "7588131799893609782",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7588131799893609782",
+      "title": "读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子",
+      "publish_time": "2025-12-26T11:46:00+08:00",
+      "video_url": "https://www.douyin.com/video/7588131799893609782",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子",
+      "text_hint": "读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子",
+      "topic_tags": [
+        "心眼子"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/6b923607e9f44989a5abbf01cf5fa915/6b279a49/video/tos/cn/tos-cn-v-c9e10a/oIIvPpQgCEDFIERFV55JtTfSMJD7ABfIEgmp8N/?a=6383&br=1091&bt=1091&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100o_100w_100B_102v_102u&cr=3&cs=0&dr=0&ds=6&dy_q=1797746479&feature_id=b1cb202f98cf51d95e455ae01e100ce9&ft=CZdgCYlIDyjNNRVQ9wZhZtXhd.xx70103-ApQX&is_ssr=1&l=20261220140119A9F5487FCB236B1F33EA&lr=all&mime_type=video_mp4&qs=0&rc=NGRoaDc2aDxmOmg5ZDNoOUBpM3FvbG05cmU6ODMzNDYzM0AwLWMuYTQxNjYxLS4tM2FiYSNlam02MmRjXzRhLS1kMDBzcw%3D%3D&__vid=7588131799893609782",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7588131799893609782.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7588131799893609782.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7588131799893609782",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-20T14:00:30+08:00",
+    "last_seen_at": "2026-12-20T14:00:30+08:00",
+    "fetch_runs": [
+      "2026-12-20"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7588131799893609782.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7588131799893609782.mp3",
+      "source": "download",
+      "processed_at": "2026-12-20T14:02:27+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7588131799893609782",
+      "transcript_raw": "读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子补充信息：读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子关键词：心眼子",
+      "transcript_clean": "读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子补充信息：读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子关键词：心眼子",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-20/7588131799893609782.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7588131799893609782",
+      "summary": "知雪围绕“心眼子”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子。读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子补充信息：读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地! #心眼子关键词：心眼子 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "心眼子为什么总是做不出来结果？",
+        "先把读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地!想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕心眼子组织标题与开头。",
+        "用读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地!和#心眼子读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地!补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "心眼子",
+        "读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地!",
+        "#心眼子读懂《八百个心眼子》学古人智慧，拆解人情密码，洞悉人性的本质观察，让你在为人处世中立于不败之地!"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-20/7588131799893609782.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "last_error": null
+  },
+  "7462750345601633576": {
+    "video_id": "7462750345601633576",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "夏彬",
+      "video_id": "7462750345601633576",
+      "title": "《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲",
+      "publish_time": "2025-01-22T22:43:37+08:00",
+      "video_url": "https://www.douyin.com/video/7462750345601633576",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/e227faa6ddfd79697d7f94f952a4cc0a~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113106400&x-signature=2%2BSLnqTE9h0qevLp2aY54qk5hZw%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122014012747A2027A1CECC92DD5A4",
+      "like_count": 85,
+      "comment_count": 25,
+      "share_count": 19,
+      "collect_count": 4,
+      "description": "《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲",
+      "text_hint": "《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲",
+      "topic_tags": [
+        "原创歌曲"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/d4f211da90330661ca09ea2f903f2d84/6b279a28/video/tos/cn/tos-cn-ve-0015c800/oYezsAeJgEQHcIEPCILeBCAHgXKoSRI57TGhBd/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=828&bt=828&cs=0&ds=6&ft=CZdgCYlIDyjNNRVQ9wJhZtXhd.xx70103-ApQX&mime_type=video_mp4&qs=1&rc=OTs8aGVmO2doZDhoaDllNUBpajNzOnI5cm1qeDMzNGkzM0AvNi8tYy4uXjMxLzQyL2MuYSM1cW1jMmRrMTVgLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1797746487&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=2026122014012747A2027A1CECC92DD5A4",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7462750345601633576.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7462750345601633576.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 193.934,
+      "raw_payload": {
+        "aweme_id": "7462750345601633576",
+        "author_uid": "72798949193",
+        "sec_uid": "MS4wLjABAAAAKKD7-v9ZR0PjlOvFnXIattqY41W8wTvdjc-oE9ZuMx4",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAKKD7-v9ZR0PjlOvFnXIattqY41W8wTvdjc-oE9ZuMx4"
+      }
+    },
+    "first_seen_at": "2026-12-20T14:00:30+08:00",
+    "last_seen_at": "2026-12-20T14:00:30+08:00",
+    "fetch_runs": [
+      "2026-12-20"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7462750345601633576.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7462750345601633576.mp3",
+      "source": "download",
+      "processed_at": "2026-12-20T14:02:41+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7462750345601633576",
+      "transcript_raw": "《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲补充信息：《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲关键词：原创歌曲",
+      "transcript_clean": "《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲补充信息：《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲关键词：原创歌曲",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-20/7462750345601633576.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7462750345601633576",
+      "summary": "夏彬围绕“原创歌曲”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲。《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲补充信息：《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲关键词：原创歌曲 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "原创歌曲为什么总是做不出来结果？",
+        "先把《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲补充信息：《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲关键词：原创歌曲想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕原创歌曲组织标题与开头。",
+        "用《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲补充信息：《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲关键词：原创歌曲和效率工具补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "原创歌曲",
+        "《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲补充信息：《爱上你的味道》这首歌以瓜州的蜜瓜为主题，以围绕对这片土地和特产蜜瓜的深情来展开。瓜州的蜜瓜不仅仅是一种甜美的水果，更代表了家乡的独特风情与自然的馈赠。歌曲通过“爱上蜜瓜的味道”表达出对家乡的依恋、对土地的热爱，以及对故乡生活的深深眷恋。#原创歌曲关键词：原创歌曲",
+        "效率工具"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-20/7462750345601633576.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "last_error": null
+  },
+  "7172893769526725940": {
+    "video_id": "7172893769526725940",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "冬雪儿的快乐时光",
+      "video_id": "7172893769526725940",
+      "title": "鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音",
+      "publish_time": "2022-12-03T20:11:19+08:00",
+      "video_url": "https://www.douyin.com/video/7172893769526725940",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/76d2940b995b4bfe19a07dfc3ca9677d~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113106400&x-signature=bqA1zgFHCkMAWvNcrRy8HedUCfk%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612201401303FED2CD630785E8BAA7E",
+      "like_count": 996,
+      "comment_count": 33,
+      "share_count": 304,
+      "collect_count": 845,
+      "description": "鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音",
+      "text_hint": "鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音",
+      "topic_tags": [
+        "帽子控小姐姐",
+        "手工编织",
+        "手艺人在抖音"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/5c28088670354fbabf7bf5cf4b0d1d6f/6b279a33/video/tos/cn/tos-cn-ve-0015c800/o82ZUFNecAyZRiziAWgf2x95ItjyxphBrQ4KMA/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=911&bt=911&cs=0&ds=6&ft=CZdgCYlIDyjNNRVQ9w-hZtXhd.xx70103-ApQX&mime_type=video_mp4&qs=4&rc=NDU7Omg7NTo1PDVnZjY4aEBpanBkdGQ6Zm5taDMzNGkzM0A1Xl9jMWIyXzMxNDRgMC42YSMvMnI1cjRvbDJgLS1kLWFzcw%3D%3D&btag=80000e00028000&cquery=100o_100w_100B_100x_100z&dy_q=1797746490&l=202612201401303FED2CD630785E8BAA7E",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7172893769526725940.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7172893769526725940.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 201.759,
+      "raw_payload": {
+        "aweme_id": "7172893769526725940",
+        "author_uid": "4468832944803631",
+        "sec_uid": "MS4wLjABAAAA6l074JGsQvGYreyTRr0p2F0wzi2vVauqrJaJ_6hxzlvNpAPtt224lxhYjWFcyjcO",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA6l074JGsQvGYreyTRr0p2F0wzi2vVauqrJaJ_6hxzlvNpAPtt224lxhYjWFcyjcO"
+      }
+    },
+    "first_seen_at": "2026-12-20T14:00:30+08:00",
+    "last_seen_at": "2026-12-20T14:00:30+08:00",
+    "fetch_runs": [
+      "2026-12-20"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7172893769526725940.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7172893769526725940.mp3",
+      "source": "download",
+      "processed_at": "2026-12-20T14:04:28+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7172893769526725940",
+      "transcript_raw": "鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音补充信息：鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音关键词：帽子控小姐姐、手工编织、手艺人在抖音",
+      "transcript_clean": "鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音补充信息：鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音关键词：帽子控小姐姐、手工编织、手艺人在抖音",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-20/7172893769526725940.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7172893769526725940",
+      "summary": "冬雪儿的快乐时光围绕“帽子控小姐姐”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音。鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音补充信息：鱼骨花风雪帽教程2#帽子控小姐姐 #手工编织 #手艺人在抖音关键词：帽子控小姐姐、手工编织、手艺人在抖音 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "帽子控小姐姐为什么总是做不出来结果？",
+        "先把手工编织想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕帽子控小姐姐组织标题与开头。",
+        "用手工编织和手艺人在抖音补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "帽子控小姐姐",
+        "手工编织",
+        "手艺人在抖音"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-20/7172893769526725940.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "last_error": null
+  },
+  "7131305368898063655": {
+    "video_id": "7131305368898063655",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7131305368898063655",
+      "title": "#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？",
+      "publish_time": "2022-08-13T10:27:00+08:00",
+      "video_url": "https://www.douyin.com/video/7131305368898063655",
+      "cover_url": "",
+      "like_count": 174,
+      "comment_count": 46,
+      "share_count": 19,
+      "collect_count": 27,
+      "description": "#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？",
+      "text_hint": "#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？",
+      "topic_tags": [
+        "手语",
+        "寻找广东最美手语人"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/cd57f6f6347d77ed2843a30e4975e1d5/6b279a4e/video/cn/mps/realtime/v1/r/p/v0300fg10000cbrnmubc77ud0g3b34i0/80194154d9dc4d938c67c7fbd729dbd9/bcf19055b6162d06c2a981bf592ea14b/mp4/main.mp4?a=6383&br=483&bt=483&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&codec=h264&cquery=100w_100B_100x_100z_100o&cr=3&cs=0&cv=1&definition=720p&dr=0&ds=3&dy_q=1797746506&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&ft=InFJ3Y-5DyjNNRVQ9wADZtXhd.xx70103-ApQX&is_ssr=1&item_id=7131305368898063655&l=202612201401464BF2293D73C48FD31370&logo_type=&lr=all&mime_type=video_mp4&qs=0&rc=PGU8OmU6OmY2Z2Y8NzQ8M0BpMzdlamc6ZnhxZTMzNGkzM0BhYS9hY2AzNTYxYWEyMS41YSNmMDAtcjRfam9gLS1kLTBzcw%3D%3D&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type&__vid=7131305368898063655",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7131305368898063655.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7131305368898063655.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7131305368898063655",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-20T14:00:30+08:00",
+    "last_seen_at": "2026-12-20T14:00:30+08:00",
+    "fetch_runs": [
+      "2026-12-20"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7131305368898063655.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-20/7131305368898063655.mp3",
+      "source": "download",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7131305368898063655",
+      "transcript_raw": "#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？补充信息：#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？关键词：手语、寻找广东最美手语人",
+      "transcript_clean": "#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？补充信息：#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？关键词：手语、寻找广东最美手语人",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-20/7131305368898063655.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7131305368898063655",
+      "summary": "知雪围绕“手语”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？。#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？补充信息：#手语 #寻找广东最美手语人 聋人朋友都有哪些困难？为此我们每一个人可以做什么促进聋健共融？关键词：手语、寻找广东最美手语人 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "手语为什么总是做不出来结果？",
+        "先把寻找广东最美手语人想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕手语组织标题与开头。",
+        "用寻找广东最美手语人和#寻找广东最美手语人补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "手语",
+        "寻找广东最美手语人",
+        "#寻找广东最美手语人"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-20/7131305368898063655.json",
+      "processed_at": "2026-12-20T14:04:32+08:00"
+    },
+    "last_error": null
   }
 }
