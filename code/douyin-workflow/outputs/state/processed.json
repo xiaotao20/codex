@@ -90803,5 +90803,537 @@
       "processed_at": "2026-12-20T14:04:32+08:00"
     },
     "last_error": null
+  },
+  "7645188782799137381": {
+    "video_id": "7645188782799137381",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "李小胖要快乐",
+      "video_id": "7645188782799137381",
+      "title": "彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼",
+      "publish_time": "2026-05-29T13:57:07+08:00",
+      "video_url": "https://www.douyin.com/video/7645188782799137381",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/fc37017eef215a07491596998ccca9c8~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113196400&x-signature=CWdKGpOunsouCHYbuitnZPZHBac%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261221150208E85C83040E0DD9788673",
+      "like_count": 57,
+      "comment_count": 21,
+      "share_count": 2,
+      "collect_count": 2,
+      "description": "彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼",
+      "text_hint": "彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼",
+      "topic_tags": [
+        "比亚迪",
+        "比亚迪芯片",
+        "高阶智驾",
+        "天神之眼"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/bbc174635dd5147c9de37e93f79ca6b2/6b28fa32/video/tos/cn/tos-cn-ve-15c000-ce/oUOIMsZ7aQemBaQJQUlgfQMeXZ8gADuiAIqy0U/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=518&bt=518&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wDk7XXhd.nb6MM73-ApQX&mime_type=video_mp4&qs=1&rc=OjpmZDQ2Nzk6ODU1M2RmZEBpM2dmbHk5cjZsOzMzbGkzNUAvNGIxLS4xXjAxXzJfMmJhYSNfNS9rMmQ0aGBhLS1kLTRzcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1797836528&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261221150208E85C83040E0DD9788673",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7645188782799137381.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7645188782799137381.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 274.948,
+      "raw_payload": {
+        "aweme_id": "7645188782799137381",
+        "author_uid": "2175280932718889",
+        "sec_uid": "MS4wLjABAAAAbv5B0K5pBzsC7U6Cmv37aByNvbN8PxhglpaztgVkaR2kPqdYypz9GmXHjW7mEOep",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAbv5B0K5pBzsC7U6Cmv37aByNvbN8PxhglpaztgVkaR2kPqdYypz9GmXHjW7mEOep"
+      }
+    },
+    "first_seen_at": "2026-12-21T15:01:46+08:00",
+    "last_seen_at": "2026-12-21T15:01:46+08:00",
+    "fetch_runs": [
+      "2026-12-21"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7645188782799137381.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7645188782799137381.mp3",
+      "source": "download",
+      "processed_at": "2026-12-21T15:03:22+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7645188782799137381",
+      "transcript_raw": "彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼补充信息：彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼关键词：比亚迪、比亚迪芯片、高阶智驾、天神之眼",
+      "transcript_clean": "彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼补充信息：彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼关键词：比亚迪、比亚迪芯片、高阶智驾、天神之眼",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-21/7645188782799137381.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "analysis": {
+      "video_id": "7645188782799137381",
+      "summary": "李小胖要快乐围绕“比亚迪”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼。彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼补充信息：彻底打破垄断！ 比亚迪4nm车规芯片量产，再也不被国外卡脖子！\n#比亚迪 #比亚迪芯片 #高阶智驾 #天神之眼关键词：比亚迪、比亚迪芯片、高阶智驾、天神之眼 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "比亚迪为什么总是做不出来结果？",
+        "先把比亚迪芯片想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕比亚迪组织标题与开头。",
+        "用比亚迪芯片和高阶智驾补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "比亚迪",
+        "比亚迪芯片",
+        "高阶智驾"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-21/7645188782799137381.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "last_error": null
+  },
+  "7292692546445249828": {
+    "video_id": "7292692546445249828",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7292692546445249828",
+      "title": "在抖音记录美好生活20261221",
+      "publish_time": "2026-12-21T15:03:10+08:00",
+      "video_url": "https://www.douyin.com/video/7292692546445249828",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261221",
+      "text_hint": "在抖音记录美好生活20261221",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/8164796e-4afc-4617-8252-80154e5d8b8e",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7292692546445249828",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-21T15:01:46+08:00",
+    "last_seen_at": "2026-12-21T15:01:46+08:00",
+    "fetch_runs": [
+      "2026-12-21"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7252686562478001443": {
+    "video_id": "7252686562478001443",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "稚",
+      "video_id": "7252686562478001443",
+      "title": "巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆",
+      "publish_time": "2023-07-06T20:48:06+08:00",
+      "video_url": "https://www.douyin.com/video/7252686562478001443",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d6f2d10d39831d188843a3587951ee84~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113196400&x-signature=WU6QNZhMmCsTt1WjJu2ntdaS2Nw%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122115021854144F04981C51D3E85B",
+      "like_count": 4843,
+      "comment_count": 180,
+      "share_count": 561,
+      "collect_count": 2256,
+      "description": "巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆",
+      "text_hint": "巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆",
+      "topic_tags": [
+        "美妆好物种草",
+        "彩妆分享",
+        "眼影盘",
+        "爱用物分享",
+        "大牌美妆"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/876b787566d19048afd6b5e21a13aeaa/6b28fa14/video/tos/cn/tos-cn-ve-0015c800/og0ImGxeBn4TpaemJ58yA7ED7ARcRrfbBICJLW/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2520&bt=2520&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9w-k7XXhd.nb6MM73-ApQX&mime_type=video_mp4&qs=0&rc=OmZmNmg7OGU1ZTU3NDNlM0BpamttbTc6ZnllbDMzNGkzM0AxYmM0LzUzNV8xMmJgYjZeYSNwcW5icjRvYmdgLS1kLWFzcw%3D%3D&btag=c0000e00028000&cquery=100z_100o_100w_100B_100x&dy_q=1797836538&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=2026122115021854144F04981C51D3E85B",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7252686562478001443.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7252686562478001443.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 234.637,
+      "raw_payload": {
+        "aweme_id": "7252686562478001443",
+        "author_uid": "4287719088326574",
+        "sec_uid": "MS4wLjABAAAAhyVn3wlRQk25K4w0T3hVi7u3PubRBVnztjXGgYlfDp6TnJxYg8SPNTngm6PlxQf_",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAhyVn3wlRQk25K4w0T3hVi7u3PubRBVnztjXGgYlfDp6TnJxYg8SPNTngm6PlxQf_"
+      }
+    },
+    "first_seen_at": "2026-12-21T15:01:46+08:00",
+    "last_seen_at": "2026-12-21T15:01:46+08:00",
+    "fetch_runs": [
+      "2026-12-21"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7252686562478001443.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7252686562478001443.mp3",
+      "source": "download",
+      "processed_at": "2026-12-21T15:04:40+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7252686562478001443",
+      "transcript_raw": "巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆补充信息：巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆关键词：美妆好物种草、彩妆分享、眼影盘、爱用物分享、大牌美妆",
+      "transcript_clean": "巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆补充信息：巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆关键词：美妆好物种草、彩妆分享、眼影盘、爱用物分享、大牌美妆",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-21/7252686562478001443.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "analysis": {
+      "video_id": "7252686562478001443",
+      "summary": "稚围绕“美妆好物种草”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆。巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆补充信息：巨好用！不踩雷的一整套彩妆购买思路～#美妆好物种草 #彩妆分享 #眼影盘 #爱用物分享 #大牌美妆关键词：美妆好物种草、彩妆分享、眼影盘、爱用物分享、大牌美妆 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "美妆好物种草为什么总是做不出来结果？",
+        "先把彩妆分享想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕美妆好物种草组织标题与开头。",
+        "用彩妆分享和眼影盘补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "美妆好物种草",
+        "彩妆分享",
+        "眼影盘"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-21/7252686562478001443.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "last_error": null
+  },
+  "7589287868036942058": {
+    "video_id": "7589287868036942058",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7589287868036942058",
+      "title": "#数学思维",
+      "publish_time": "2025-12-29T14:33:00+08:00",
+      "video_url": "https://www.douyin.com/video/7589287868036942058",
+      "cover_url": "",
+      "like_count": 1,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 3,
+      "description": "#数学思维",
+      "text_hint": "#数学思维",
+      "topic_tags": [
+        "数学思维"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/0ab54c9961eed42b584fa493a355f76d/6b28fab3/video/tos/cn/tos-cn-ve-0015c800/oQtTAZfDCIwx9JpANk8DpUepSBVA5ECTFQa5Eg/?a=6383&br=570&bt=570&btag=80000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100x_100z_100o_100w_100B&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797836554&feature_id=fea919893f650a8c49286568590446ef&ft=CZdgCYlIDyjNMRVQ9wAh7XXhd.nb6MM73-ApQX&is_ssr=1&l=2026122115023433978523E87AAFCC8BAB&lr=all&mime_type=video_mp4&qs=0&rc=aGZkOjs6ZTc8ZDVmZDkzaEBpanhsZHI5cmg8ODMzNGkzM0A0MzUtXy5iNi0xNDE2MTU1YSMuNmEwMmRjLjZhLS1kLS9zcw%3D%3D&__vid=7589287868036942058",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7589287868036942058.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7589287868036942058.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7589287868036942058",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-21T15:01:46+08:00",
+    "last_seen_at": "2026-12-21T15:01:46+08:00",
+    "fetch_runs": [
+      "2026-12-21"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7589287868036942058.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7589287868036942058.mp3",
+      "source": "download",
+      "processed_at": "2026-12-21T15:03:38+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7589287868036942058",
+      "transcript_raw": "#数学思维#数学思维补充信息：#数学思维关键词：数学思维",
+      "transcript_clean": "#数学思维#数学思维补充信息：#数学思维关键词：数学思维",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-21/7589287868036942058.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "analysis": {
+      "video_id": "7589287868036942058",
+      "summary": "知雪围绕“数学思维”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#数学思维。#数学思维#数学思维补充信息：#数学思维关键词：数学思维 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "数学思维为什么总是做不出来结果？",
+        "先把#数学思维#数学思维补充信息：#数学思维关键词：数学思维想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕数学思维组织标题与开头。",
+        "用#数学思维#数学思维补充信息：#数学思维关键词：数学思维和效率工具补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "数学思维",
+        "#数学思维#数学思维补充信息：#数学思维关键词：数学思维",
+        "效率工具"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-21/7589287868036942058.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "last_error": null
+  },
+  "7133710185087978783": {
+    "video_id": "7133710185087978783",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "北方任姐",
+      "video_id": "7133710185087978783",
+      "title": "了解知道，直播间的八大流量入口!#知识分享 #直播技巧",
+      "publish_time": "2022-08-20T05:59:39+08:00",
+      "video_url": "https://www.douyin.com/video/7133710185087978783",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8774333e9147e115c641e86a85254da9~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113196400&x-signature=1mK9FLIc2XU3n1JjuEZQW2inBvU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261221150242CE5D3551917668191DD0",
+      "like_count": 317,
+      "comment_count": 60,
+      "share_count": 81,
+      "collect_count": 162,
+      "description": "了解知道，直播间的八大流量入口!#知识分享 #直播技巧",
+      "text_hint": "了解知道，直播间的八大流量入口!#知识分享 #直播技巧",
+      "topic_tags": [
+        "知识分享",
+        "直播技巧"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/bf8c4c4ed1481c8f709f0e3180d6f02e/6b28f9ff/video/tos/cn/tos-cn-ve-0015c800/o4AxGlIgCNAfxhAs3xeBGgt7EPz7ABZUUQSxdt/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1082&bt=1082&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wfh7XXhd.nb6MM73-ApQX&mime_type=video_mp4&qs=11&rc=Ojw3aWdoODZoNjczaDw0PEBpajQ4eDk6ZmwzZjMzNGkzM0AyMy42Xi4vNjQxL14uXjAyYSNsNXJicjRvYy1gLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100J_100o_100w_100B_100D&dy_q=1797836562&l=20261221150242CE5D3551917668191DD0",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7133710185087978783.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7133710185087978783.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 189.684,
+      "raw_payload": {
+        "aweme_id": "7133710185087978783",
+        "author_uid": "98747766227",
+        "sec_uid": "MS4wLjABAAAAaCA9GjUFGPYsRmZ9QXOG2kUYL7GJWcnAQyJdwSt3GsY",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAaCA9GjUFGPYsRmZ9QXOG2kUYL7GJWcnAQyJdwSt3GsY"
+      }
+    },
+    "first_seen_at": "2026-12-21T15:01:46+08:00",
+    "last_seen_at": "2026-12-21T15:01:46+08:00",
+    "fetch_runs": [
+      "2026-12-21"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7133710185087978783.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7133710185087978783.mp3",
+      "source": "download",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7133710185087978783",
+      "transcript_raw": "了解知道，直播间的八大流量入口!#知识分享 #直播技巧了解知道，直播间的八大流量入口!#知识分享 #直播技巧补充信息：了解知道，直播间的八大流量入口!#知识分享 #直播技巧关键词：知识分享、直播技巧",
+      "transcript_clean": "了解知道，直播间的八大流量入口!#知识分享 #直播技巧了解知道，直播间的八大流量入口!#知识分享 #直播技巧补充信息：了解知道，直播间的八大流量入口!#知识分享 #直播技巧关键词：知识分享、直播技巧",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-21/7133710185087978783.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "analysis": {
+      "video_id": "7133710185087978783",
+      "summary": "北方任姐围绕“知识分享”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "了解知道，直播间的八大流量入口!#知识分享 #直播技巧。了解知道，直播间的八大流量入口!#知识分享 #直播技巧了解知道，直播间的八大流量入口!#知识分享 #直播技巧补充信息：了解知道，直播间的八大流量入口!#知识分享 #直播技巧关键词：知识分享、直播技巧 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "知识分享为什么总是做不出来结果？",
+        "先把直播技巧想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕知识分享组织标题与开头。",
+        "用直播技巧和了解知道，直播间的八大流量入口!#知识分享补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "知识分享",
+        "直播技巧",
+        "了解知道，直播间的八大流量入口!#知识分享"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-21/7133710185087978783.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "last_error": null
+  },
+  "7533964487217843513": {
+    "video_id": "7533964487217843513",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7533964487217843513",
+      "title": "在抖音记录美好生活20261221",
+      "publish_time": "2026-12-21T15:03:10+08:00",
+      "video_url": "https://www.douyin.com/video/7533964487217843513",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261221",
+      "text_hint": "在抖音记录美好生活20261221",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/5e8b4f7d-7e7c-47d6-9a69-725ecad4078f",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7533964487217843513",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-21T15:01:46+08:00",
+    "last_seen_at": "2026-12-21T15:01:46+08:00",
+    "fetch_runs": [
+      "2026-12-21"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7401189142358478132": {
+    "video_id": "7401189142358478132",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7401189142358478132",
+      "title": "我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢",
+      "publish_time": "2024-08-10T03:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7401189142358478132",
+      "cover_url": "",
+      "like_count": 3198,
+      "comment_count": 496,
+      "share_count": 910,
+      "collect_count": 758,
+      "description": "我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢",
+      "text_hint": "我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢",
+      "topic_tags": [
+        "游戏内容风向标",
+        "我的世界整活",
+        "我的世界minecraft",
+        "我的世界暑期狂欢"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/d8d42a710a6ef2d2dc1aabe47512888f/6b28fa8f/video/tos/cn/tos-cn-ve-0015c800/o82iaTMJQWApIoCbegQG26BfBZJZ87e2NcrWAo/?a=6383&br=841&bt=841&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100w_100B_100H_100K_100o&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1797836585&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9wCh7XXhd.nb6MM73-ApQX&is_ssr=1&l=202612211503054845476E61F713C1C042&lr=all&mime_type=video_mp4&qs=1&rc=aDU8aGZoPDo1aWVoaGU6NUBpamR4Zm05cjw3dDMzNGkzM0BeYC9eYWAzNV4xMzUzYS4xYSM0ZXA0MmQ0bm9gLS1kLTBzcw%3D%3D&__vid=7401189142358478132",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7401189142358478132.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7401189142358478132.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7401189142358478132",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-21T15:01:46+08:00",
+    "last_seen_at": "2026-12-21T15:01:46+08:00",
+    "fetch_runs": [
+      "2026-12-21"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7401189142358478132.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-21/7401189142358478132.mp3",
+      "source": "download",
+      "processed_at": "2026-12-21T15:03:55+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7401189142358478132",
+      "transcript_raw": "我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢补充信息：我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢关键词：游戏内容风向标、我的世界整活、我的世界minecraft、我的世界暑期狂欢",
+      "transcript_clean": "我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢补充信息：我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢关键词：游戏内容风向标、我的世界整活、我的世界minecraft、我的世界暑期狂欢",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-21/7401189142358478132.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "analysis": {
+      "video_id": "7401189142358478132",
+      "summary": "知雪围绕“游戏内容风向标”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢。我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢补充信息：我的世界网易的横屏测试服上线了！到底和之前竖屏有什么区别！ #游戏内容风向标 #我的世界整活#我的世界minecraft #我的世界暑期狂欢关键词：游戏内容风向标、我的世界整活、我的世界minecraft、我的世界暑期狂欢 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "游戏内容风向标为什么总是做不出来结果？",
+        "先把我的世界整活想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕游戏内容风向标组织标题与开头。",
+        "用我的世界整活和我的世界minecraft补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "游戏内容风向标",
+        "我的世界整活",
+        "我的世界minecraft"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-21/7401189142358478132.json",
+      "processed_at": "2026-12-21T15:04:55+08:00"
+    },
+    "last_error": null
   }
 }
