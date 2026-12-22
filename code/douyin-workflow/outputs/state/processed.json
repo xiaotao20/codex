@@ -91335,5 +91335,617 @@
       "processed_at": "2026-12-21T15:04:55+08:00"
     },
     "last_error": null
+  },
+  "7721538307125038399": {
+    "video_id": "7721538307125038399",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "小书虫漫屋",
+      "video_id": "7721538307125038399",
+      "title": "睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激",
+      "publish_time": "2026-12-21T07:52:28+08:00",
+      "video_url": "https://www.douyin.com/video/7721538307125038399",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-958309/oQsCs6PbI6NQUMnqVxoIAqEscrXu2Gaw7Ot3F~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113282800&x-signature=7Czemtj6z%2BS58cEZrNiABqbAdVs%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261222152740A6234BDCC8632E6ED4AD",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激",
+      "text_hint": "睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/187d4a9f5a1ae6be76c3a1509209124c/6b2a50e1/video/tos/cn/tos-cn-v-958309/oEEQbWP0KB6g11E1BQRfTw5qyqUAeYgXBxGCoe/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&br=2354&bt=2354&cs=0&ds=3&ft=CZdgCYlIDyjNj0VQ9wVW5XXhd.f1iEN03-ApQX&mime_type=video_mp4&qs=0&rc=ZTdnaDM4NjdoPDNoOTM0aEBpanM7am45cmk5ZjMzNDYzM0A0YGMxMjVeXjUxLTMxMy9gYSMwcjYtMmQ0aGhhLS1kMDBzcw%3D%3D&btag=80000e00028000&cquery=102u_100o_100w_100B_102v&dy_q=1797924460&feature_id=d6a18d7c5414b1f1e95a75faf9147845&l=20261222152740A6234BDCC8632E6ED4AD",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7721538307125038399.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7721538307125038399.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 69.567,
+      "raw_payload": {
+        "aweme_id": "7721538307125038399",
+        "author_uid": "322600042772313",
+        "sec_uid": "MS4wLjABAAAAediUQ5nPhAfruu3cCVC6jfftpJoiLl5_cIs_lO_FQzY",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAediUQ5nPhAfruu3cCVC6jfftpJoiLl5_cIs_lO_FQzY"
+      }
+    },
+    "first_seen_at": "2026-12-22T15:27:21+08:00",
+    "last_seen_at": "2026-12-22T15:27:21+08:00",
+    "fetch_runs": [
+      "2026-12-22"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7721538307125038399.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7721538307125038399.mp3",
+      "source": "download",
+      "processed_at": "2026-12-22T15:28:35+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7721538307125038399",
+      "transcript_raw": "睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激补充信息：睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激",
+      "transcript_clean": "睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激补充信息：睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-22/7721538307125038399.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "analysis": {
+      "video_id": "7721538307125038399",
+      "summary": "小书虫漫屋围绕“睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激补充信息：睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激。睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激补充信息：睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激补充信息：睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激补充信息：睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激补充信息：睡前故事升级！和孩子一起探索地心世界的7大危机，致幻蘑菇林、机械蜘蛛群、青铜巨门，比动画片还刺激",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-22/7721538307125038399.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "last_error": null
+  },
+  "7568884009007090984": {
+    "video_id": "7568884009007090984",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "一条小何Pro",
+      "video_id": "7568884009007090984",
+      "title": "冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实",
+      "publish_time": "2025-11-05T11:45:00+08:00",
+      "video_url": "https://www.douyin.com/video/7568884009007090984",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/22d18dc0abe5a56c51e4a4e412adb6db~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113282800&x-signature=rOVVnAVk0jzBhAYh5asZe2tM8Hw%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612221527425FBC43C6BB4F6546B284",
+      "like_count": 8089,
+      "comment_count": 55,
+      "share_count": 336,
+      "collect_count": 258,
+      "description": "冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实",
+      "text_hint": "冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实",
+      "topic_tags": [
+        "超能演剧情大赛",
+        "冰箱",
+        "双开门",
+        "内容过于真实"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/831ad6089dd0e7691bb6422e2996ca7f/6b2a50ea/video/tos/cn/tos-cn-ve-15/oYQBVFSuBCUWBrDLIf7QkEgAEIpocFvfiI8A7e/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1098&bt=1098&cs=0&ds=4&ft=CZdgCYlIDyjNj0VQ9wjW5XXhd.f1iEN03-ApQX&mime_type=video_mp4&qs=0&rc=aTs5ZDg2O2U3ZjM0Nmc2PEBpM2Vxb3E5cjozNzMzNGkzM0BgYDAwNDUvNl4xYzQ0LTFiYSM0Ly9vMmRzczJhLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1797924462&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=202612221527425FBC43C6BB4F6546B284",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7568884009007090984.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7568884009007090984.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 76.667,
+      "raw_payload": {
+        "aweme_id": "7568884009007090984",
+        "author_uid": "63366124244",
+        "sec_uid": "MS4wLjABAAAA-iHBG8dQhkueqYoYDDMyEAzwqhqOLWJvSOPief-YZJg",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA-iHBG8dQhkueqYoYDDMyEAzwqhqOLWJvSOPief-YZJg"
+      }
+    },
+    "first_seen_at": "2026-12-22T15:27:21+08:00",
+    "last_seen_at": "2026-12-22T15:27:21+08:00",
+    "fetch_runs": [
+      "2026-12-22"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7568884009007090984.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7568884009007090984.mp3",
+      "source": "download",
+      "processed_at": "2026-12-22T15:28:43+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7568884009007090984",
+      "transcript_raw": "冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实补充信息：冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实关键词：超能演剧情大赛、冰箱、双开门、内容过于真实",
+      "transcript_clean": "冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实补充信息：冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实关键词：超能演剧情大赛、冰箱、双开门、内容过于真实",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-22/7568884009007090984.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "analysis": {
+      "video_id": "7568884009007090984",
+      "summary": "一条小何Pro围绕“超能演剧情大赛”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实。冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实补充信息：冰箱的命也是命啊 #超能演剧情大赛  #冰箱 #双开门 #内容过于真实关键词：超能演剧情大赛、冰箱、双开门、内容过于真实 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "超能演剧情大赛为什么总是做不出来结果？",
+        "先把冰箱想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕超能演剧情大赛组织标题与开头。",
+        "用冰箱和双开门补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "超能演剧情大赛",
+        "冰箱",
+        "双开门"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-22/7568884009007090984.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "last_error": null
+  },
+  "7308051372941905179": {
+    "video_id": "7308051372941905179",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "合途未来代账企业咨询-朱明健",
+      "video_id": "7308051372941905179",
+      "title": "不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道",
+      "publish_time": "2023-12-03T01:39:42+08:00",
+      "video_url": "https://www.douyin.com/video/7308051372941905179",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/924d5236df1106ec57c0dd7cc2b94ea5~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113282800&x-signature=twmm6BxtF7BOYcRcd8hxiWA%2BrgU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261222152745E35EA3D0735F2469AA74",
+      "like_count": 61,
+      "comment_count": 7,
+      "share_count": 21,
+      "collect_count": 38,
+      "description": "不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道",
+      "text_hint": "不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道",
+      "topic_tags": [
+        "代账公司",
+        "代账公司电销",
+        "代账公司营销获客",
+        "代账公司营销",
+        "财税公司获客渠道"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/678dab2d515359a9c2660ff4f3e57727/6b2a51a3/video/cn/mps/realtime/v1/r/p/v0d00fg10000cllmltbc77u6cbe5fg9g/eafc99540d9d40ef96b160df2df8084f/ea243490597dbd9ada53eab281c9638c/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=254&bt=254&cs=0&ds=3&eid=64256&ft=InFJ3Y-5DyjNj0VQ9w2W5XXhd.f1iEN03-ApQX&mime_type=video_mp4&qs=0&rc=aTs7Z2kzNDlpM2dnNzxmZEBpamo4ZTk6ZndwbzMzNGkzM0AxLWMvYTNfNmIxNi0yNmNiYSM2Y2JgcjRfaWlgLS1kLWFzcw%3D%3D&btag=c0000e00030000&codec=h264&cquery=100o_100w_100B_100H_100K&definition=720p&dy_q=1797924465&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7308051372941905179&l=20261222152745E35EA3D0735F2469AA74&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7308051372941905179.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7308051372941905179.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 258.999,
+      "raw_payload": {
+        "aweme_id": "7308051372941905179",
+        "author_uid": "118354112941879",
+        "sec_uid": "MS4wLjABAAAAlFOU1YtCd68lP8Vz2NEKDwsgw_9nEPk3ne-wNXpA3ZE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAlFOU1YtCd68lP8Vz2NEKDwsgw_9nEPk3ne-wNXpA3ZE"
+      }
+    },
+    "first_seen_at": "2026-12-22T15:27:21+08:00",
+    "last_seen_at": "2026-12-22T15:27:21+08:00",
+    "fetch_runs": [
+      "2026-12-22"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7308051372941905179.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7308051372941905179.mp3",
+      "source": "download",
+      "processed_at": "2026-12-22T15:29:44+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7308051372941905179",
+      "transcript_raw": "不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道补充信息：不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道关键词：代账公司、代账公司电销、代账公司营销获客、代账公司营销、财税公司获客渠道",
+      "transcript_clean": "不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道补充信息：不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道关键词：代账公司、代账公司电销、代账公司营销获客、代账公司营销、财税公司获客渠道",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-22/7308051372941905179.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "analysis": {
+      "video_id": "7308051372941905179",
+      "summary": "合途未来代账企业咨询-朱明健围绕“代账公司”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道。不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道补充信息：不要抱怨客户不跟你签单，不会电销等于不会营销。 代账公司线上签约电销是基础，开场白挖需求做好了就是一名合格销售。#代账公司 #代账公司电销 #代账公司营销获客 #代账公司营销 #财税公司获客渠道关键词：代账公司、代账公司电销、代账公司营销获客、代账公司营销、财税公司获客渠道 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "代账公司为什么总是做不出来结果？",
+        "先把代账公司电销想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕代账公司组织标题与开头。",
+        "用代账公司电销和代账公司营销获客补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "代账公司",
+        "代账公司电销",
+        "代账公司营销获客"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-22/7308051372941905179.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "last_error": null
+  },
+  "7312666126134119690": {
+    "video_id": "7312666126134119690",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7312666126134119690",
+      "title": "在抖音记录美好生活20261222",
+      "publish_time": "2026-12-22T15:28:24+08:00",
+      "video_url": "https://www.douyin.com/video/7312666126134119690",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261222",
+      "text_hint": "在抖音记录美好生活20261222",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/6a2745d8-9c05-4381-beac-0c8b16656d42",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7312666126134119690",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-22T15:27:21+08:00",
+    "last_seen_at": "2026-12-22T15:27:21+08:00",
+    "fetch_runs": [
+      "2026-12-22"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7541330799644265771": {
+    "video_id": "7541330799644265771",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7541330799644265771",
+      "title": "在抖音记录美好生活20261222",
+      "publish_time": "2026-12-22T15:28:24+08:00",
+      "video_url": "https://www.douyin.com/video/7541330799644265771",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261222",
+      "text_hint": "在抖音记录美好生活20261222",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/80c1f2b5-f129-4f82-b6f9-aa671c10a7d7",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7541330799644265771",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-22T15:27:21+08:00",
+    "last_seen_at": "2026-12-22T15:27:21+08:00",
+    "fetch_runs": [
+      "2026-12-22"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7450045196944854283": {
+    "video_id": "7450045196944854283",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "席颖行（重生版）",
+      "video_id": "7450045196944854283",
+      "title": "实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗",
+      "publish_time": "2024-12-19T17:00:30+08:00",
+      "video_url": "https://www.douyin.com/video/7450045196944854283",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a4dce43a13e4156337aa42939a152183~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113282800&x-signature=Mka5LnEtPso2AZIDUZs%2BsflObO8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261222152801D0F64185E3004D70F13C",
+      "like_count": 1123,
+      "comment_count": 61,
+      "share_count": 102,
+      "collect_count": 182,
+      "description": "实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗",
+      "text_hint": "实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗",
+      "topic_tags": [
+        "服装测评",
+        "新年战袍准备好了吗",
+        "新年战袍",
+        "新年穿搭都准备好了吗"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/2a5a49d5af77c1a79131094894d773fc/6b2a5168/video/tos/cn/tos-cn-ve-0015c800/oEZ1AhAPP1XCI2nIrdPwj9HYrigABiQBJ0QEm/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1756&bt=1756&cs=0&ds=4&ft=CZdgCYlIDyjNj0VQ9wIK5XXhd.f1iEN03-ApQX&mime_type=video_mp4&qs=0&rc=NjU4NmdmM2Y3NjVpZWVoO0BpajM6PG45cnF4dzMzNGkzM0A2Ni0yYzViXy8xMjEzMTYvYSNpXmguMmQ0LWVgLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100B_100x_100z_100o_100w&dy_q=1797924481&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261222152801D0F64185E3004D70F13C",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7450045196944854283.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7450045196944854283.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 183.971,
+      "raw_payload": {
+        "aweme_id": "7450045196944854283",
+        "author_uid": "518589168497102",
+        "sec_uid": "MS4wLjABAAAAI3UWBTyKzKxRb9-I-HRODUX7MDzOkK7Bgbw1n6qz-cE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAI3UWBTyKzKxRb9-I-HRODUX7MDzOkK7Bgbw1n6qz-cE"
+      }
+    },
+    "first_seen_at": "2026-12-22T15:27:21+08:00",
+    "last_seen_at": "2026-12-22T15:27:21+08:00",
+    "fetch_runs": [
+      "2026-12-22"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7450045196944854283.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7450045196944854283.mp3",
+      "source": "download",
+      "processed_at": "2026-12-22T15:29:30+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7450045196944854283",
+      "transcript_raw": "实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗补充信息：实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗关键词：服装测评、新年战袍准备好了吗、新年战袍、新年穿搭都准备好了吗",
+      "transcript_clean": "实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗补充信息：实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗关键词：服装测评、新年战袍准备好了吗、新年战袍、新年穿搭都准备好了吗",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-22/7450045196944854283.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "analysis": {
+      "video_id": "7450045196944854283",
+      "summary": "席颖行（重生版）围绕“服装测评”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗。实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗补充信息：实穿还好看 各种风格的新年战袍 谁还没看到！ #服装测评 #新年战袍准备好了吗 #新年战袍 #新年穿搭都准备好了吗关键词：服装测评、新年战袍准备好了吗、新年战袍、新年穿搭都准备好了吗 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "服装测评为什么总是做不出来结果？",
+        "先把新年战袍准备好了吗想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕服装测评组织标题与开头。",
+        "用新年战袍准备好了吗和新年战袍补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "服装测评",
+        "新年战袍准备好了吗",
+        "新年战袍"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-22/7450045196944854283.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "last_error": null
+  },
+  "7134734712777608459": {
+    "video_id": "7134734712777608459",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "农氏野钓",
+      "video_id": "7134734712777608459",
+      "title": "水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的",
+      "publish_time": "2022-08-23T00:14:53+08:00",
+      "video_url": "https://www.douyin.com/video/7134734712777608459",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/88161f23bc729f2fcd9f412ae25c51c5~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113282800&x-signature=370a4mea%2BRLAq8mhfVtosoM7XpM%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612221528033D3E3C225B9CDE22C5C8",
+      "like_count": 358,
+      "comment_count": 149,
+      "share_count": 71,
+      "collect_count": 22,
+      "description": "水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的",
+      "text_hint": "水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/cbeb0494ae7da270f4106cef70454a2b/6b2a5241/video/tos/cn/tos-cn-ve-0015c800/7601499ffd8e4160b0145b3b470d4443/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=4031&bt=4031&cs=0&ds=4&ft=CZdgCYlIDyjNj0VQ9wMK5XXhd.f1iEN03-ApQX&mime_type=video_mp4&qs=0&rc=OWhkNTplaDM4NTtnZzk7ZEBpampoaDw6Znl0ZjMzNGkzM0BhXjAuM2E1Ni4xYTFgNDYzYSM1ZXAycjRnai5gLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100D_100J&dy_q=1797924483&l=202612221528033D3E3C225B9CDE22C5C8",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7134734712777608459.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7134734712777608459.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 398.687,
+      "raw_payload": {
+        "aweme_id": "7134734712777608459",
+        "author_uid": "56531080658",
+        "sec_uid": "MS4wLjABAAAAMACg0uBV4z4aDY5rXnEUcGj9j1_nMM-Yu63pqNHL6K4",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAMACg0uBV4z4aDY5rXnEUcGj9j1_nMM-Yu63pqNHL6K4"
+      }
+    },
+    "first_seen_at": "2026-12-22T15:27:21+08:00",
+    "last_seen_at": "2026-12-22T15:27:21+08:00",
+    "fetch_runs": [
+      "2026-12-22"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7134734712777608459.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7134734712777608459.mp3",
+      "source": "download",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7134734712777608459",
+      "transcript_raw": "水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的补充信息：水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的",
+      "transcript_clean": "水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的补充信息：水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-22/7134734712777608459.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "analysis": {
+      "video_id": "7134734712777608459",
+      "summary": "农氏野钓围绕“水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的补充信息：水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的。水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的补充信息：水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的补充信息：水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的补充信息：水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的补充信息：水库浅水边狂拉大土鲮，绝对是土鲮发烧友的梦想，爽得不要不要的",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-22/7134734712777608459.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "last_error": null
+  },
+  "7481961347157183783": {
+    "video_id": "7481961347157183783",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7481961347157183783",
+      "title": "南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普",
+      "publish_time": "2025-03-23T09:30:00+08:00",
+      "video_url": "https://www.douyin.com/video/7481961347157183783",
+      "cover_url": "",
+      "like_count": 6071,
+      "comment_count": 95,
+      "share_count": 931,
+      "collect_count": 198,
+      "description": "南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普",
+      "text_hint": "南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/9918f444eed744d7701a7ee874c05939/6b2a52ad/video/tos/cn/tos-cn-ve-15/os7CULBVDGDePqqnePCDAwGAAfgBRTmTGonSIA/?a=6383&br=885&bt=885&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100B_100H_100K_100o_100w&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1797924499&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNj0VQ9wkK5XXhd.f1iEN03-ApQX&is_ssr=1&l=202612221528197927C9BC3016221A90C8&lr=all&mime_type=video_mp4&qs=1&rc=ZzQ2ZzdmPDdlNzU5O2Q1NkBpMzdtdnQ5cjNueTMzNGkzM0BiYzY2XjIyNWAxLjM2MGMzYSNqZ2BoMmRjMl5gLS1kLTBzcw%3D%3D&__vid=7481961347157183783",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7481961347157183783.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7481961347157183783.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7481961347157183783",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-22T15:27:21+08:00",
+    "last_seen_at": "2026-12-22T15:27:21+08:00",
+    "fetch_runs": [
+      "2026-12-22"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7481961347157183783.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-22/7481961347157183783.mp3",
+      "source": "download",
+      "processed_at": "2026-12-22T15:29:09+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7481961347157183783",
+      "transcript_raw": "南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普补充信息：南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普",
+      "transcript_clean": "南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普补充信息：南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-22/7481961347157183783.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "analysis": {
+      "video_id": "7481961347157183783",
+      "summary": "目标博主 1围绕“南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普补充信息：南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普。南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普补充信息：南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普补充信息：南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普补充信息：南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普补充信息：南非种族冲突造就偏执狂，“美利坚国师”马斯克为何选择特朗普",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-22/7481961347157183783.json",
+      "processed_at": "2026-12-22T15:31:13+08:00"
+    },
+    "last_error": null
   }
 }
