@@ -91947,5 +91947,638 @@
       "processed_at": "2026-12-22T15:31:13+08:00"
     },
     "last_error": null
+  },
+  "7722338432281775386": {
+    "video_id": "7722338432281775386",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "阿拉丁试剂",
+      "video_id": "7722338432281775386",
+      "title": "阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研",
+      "publish_time": "2026-12-23T11:37:11+08:00",
+      "video_url": "https://www.douyin.com/video/7722338432281775386",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/7084fd4f687e44ab9d717a8948ee86ea~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113369200&x-signature=gWji0178IA8OU0VywgpGossYl7w%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122315000539988D85242163633DE2",
+      "like_count": 6,
+      "comment_count": 3,
+      "share_count": 3,
+      "collect_count": 0,
+      "description": "阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研",
+      "text_hint": "阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研",
+      "topic_tags": [
+        "阿拉丁试剂",
+        "阿拉丁校园行",
+        "同济大学",
+        "大学生",
+        "科研"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/049fbfd349e3817b9a52d3103f103c33/6b2b9bbd/video/tos/cn/tos-cn-ve-15/ocnJEAAFUQP2x9ggjlAKKAI0dkgFDfQBCf3rwW/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1640&bt=1640&cs=0&ds=3&ft=CZdgCYlIDyjNbRVQ9wqGeXXhd.UYMf_73-ApQX&mime_type=video_mp4&qs=0&rc=MzozN2k0N2Q0NjU4MzU3NEBpMzhoeHU5cjRuZjMzNGkzM0AtLzFhYzZiNTUxYjU1MzYtYSM2aC81MmRjLWlhLS1kLS9zcw%3D%3D&btag=80000e00010000&cquery=100K_100o_100w_100B_100H&dy_q=1798009206&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=2026122315000539988D85242163633DE2",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7722338432281775386.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7722338432281775386.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 23.081,
+      "raw_payload": {
+        "aweme_id": "7722338432281775386",
+        "author_uid": "110556622951",
+        "sec_uid": "MS4wLjABAAAATaV83Na2kq0Kfmyn1EsLkVwaYCpA4hugtmxkqfDYQzo",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAATaV83Na2kq0Kfmyn1EsLkVwaYCpA4hugtmxkqfDYQzo"
+      }
+    },
+    "first_seen_at": "2026-12-23T14:59:16+08:00",
+    "last_seen_at": "2026-12-23T14:59:16+08:00",
+    "fetch_runs": [
+      "2026-12-23"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7722338432281775386.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7722338432281775386.mp3",
+      "source": "download",
+      "processed_at": "2026-12-23T15:01:36+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7722338432281775386",
+      "transcript_raw": "阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研补充信息：阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研关键词：阿拉丁试剂、阿拉丁校园行、同济大学、大学生、科研",
+      "transcript_clean": "阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研补充信息：阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研关键词：阿拉丁试剂、阿拉丁校园行、同济大学、大学生、科研",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-23/7722338432281775386.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "analysis": {
+      "video_id": "7722338432281775386",
+      "summary": "阿拉丁试剂围绕“阿拉丁试剂”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研。阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研补充信息：阿拉丁校园行-同济大学 阿拉丁这次走进同济大学，与同学们分享科研试剂！\n#阿拉丁试剂 #阿拉丁校园行 #同济大学 #大学生 #科研关键词：阿拉丁试剂、阿拉丁校园行、同济大学、大学生、科研 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "阿拉丁试剂为什么总是做不出来结果？",
+        "先把阿拉丁校园行想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕阿拉丁试剂组织标题与开头。",
+        "用阿拉丁校园行和同济大学补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "阿拉丁试剂",
+        "阿拉丁校园行",
+        "同济大学"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-23/7722338432281775386.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "last_error": null
+  },
+  "7655113830242012416": {
+    "video_id": "7655113830242012416",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7655113830242012416",
+      "title": "在抖音记录美好生活20261223",
+      "publish_time": "2026-12-23T15:01:33+08:00",
+      "video_url": "https://www.douyin.com/video/7655113830242012416",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261223",
+      "text_hint": "在抖音记录美好生活20261223",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/3fc3b4ec-8bce-46ed-9a5e-9afd20d21bd4",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7655113830242012416",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-23T14:59:16+08:00",
+    "last_seen_at": "2026-12-23T14:59:16+08:00",
+    "fetch_runs": [
+      "2026-12-23"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7218828635036339468": {
+    "video_id": "7218828635036339468",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "四六级图书优选",
+      "video_id": "7218828635036339468",
+      "title": "英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题",
+      "publish_time": "2023-04-09T07:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7218828635036339468",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/af6acf448009c0d577f6fc4dc260d794~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113369200&x-signature=vpK1Y%2BMnhWdUhEt5HQF8bUpld2c%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612231500438DE506D59247BEAE7693",
+      "like_count": 69,
+      "comment_count": 2,
+      "share_count": 4,
+      "collect_count": 31,
+      "description": "英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题",
+      "text_hint": "英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题",
+      "topic_tags": [
+        "英语六级",
+        "四六级",
+        "六级",
+        "六级六级",
+        "六级听力",
+        "英语6级",
+        "华研外语",
+        "六级真题"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/8411816a3f3a600f83b41946a3270ed8/6b2b9cc8/video/tos/cn/tos-cn-ve-0015c800/oYzPuqtcQJazyfFAUUNBALCMhFUAbInge4Qig7/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=178&bt=178&cs=0&ds=3&ft=CZdgCYlIDyjNbRVQ9wYYeXXhd.UYMf_73-ApQX&mime_type=video_mp4&qs=0&rc=NjZpM2c1ZGVlOzQzNzQ6OkBpM3Q6c2c6Zjg5ajMzNGkzM0BfYGIxNGExNS4xLTYxXmJjYSMzZG00cjRvcGtgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1798009243&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=202612231500438DE506D59247BEAE7693",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7218828635036339468.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7218828635036339468.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 253.609,
+      "raw_payload": {
+        "aweme_id": "7218828635036339468",
+        "author_uid": "1939974742618200",
+        "sec_uid": "MS4wLjABAAAApgLQ2nr6M7SckKEgMBFzhUt1eRMmMe38dRRMcIMiJ3Is3POF9tlSV0Ql2joYvEfN",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAApgLQ2nr6M7SckKEgMBFzhUt1eRMmMe38dRRMcIMiJ3Is3POF9tlSV0Ql2joYvEfN"
+      }
+    },
+    "first_seen_at": "2026-12-23T14:59:16+08:00",
+    "last_seen_at": "2026-12-23T14:59:16+08:00",
+    "fetch_runs": [
+      "2026-12-23"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7218828635036339468.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7218828635036339468.mp3",
+      "source": "download",
+      "processed_at": "2026-12-23T15:02:53+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7218828635036339468",
+      "transcript_raw": "英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题补充信息：英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题关键词：英语六级、四六级、六级、六级六级、六级听力、英语6级、华研外语、六级真题",
+      "transcript_clean": "英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题补充信息：英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题关键词：英语六级、四六级、六级、六级六级、六级听力、英语6级、华研外语、六级真题",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-23/7218828635036339468.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "analysis": {
+      "video_id": "7218828635036339468",
+      "summary": "四六级图书优选围绕“英语六级”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题。英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题补充信息：英语六级真题听力\n2022年12月第1套讲座1\n#英语六级#四六级#六级#六级六级#六级听力#英语6级#华研外语#六级真题关键词：英语六级、四六级、六级、六级六级、六级听力、英语6级、华研外语、六级真题 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "英语六级为什么总是做不出来结果？",
+        "先把四六级想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕英语六级组织标题与开头。",
+        "用四六级和六级补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "英语六级",
+        "四六级",
+        "六级"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-23/7218828635036339468.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "last_error": null
+  },
+  "7208343363114880267": {
+    "video_id": "7208343363114880267",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "杜一无二",
+      "video_id": "7208343363114880267",
+      "title": "《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手",
+      "publish_time": "2023-03-09T08:53:56+08:00",
+      "video_url": "https://www.douyin.com/video/7208343363114880267",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/5f2275caa55ee68f85e0398ac72171e0~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113369200&x-signature=0LqrsWN3mVVn5ZCnSpsNFIOLmTg%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261223150046105B0A9F21A991B7B3C5",
+      "like_count": 221,
+      "comment_count": 42,
+      "share_count": 12,
+      "collect_count": 38,
+      "description": "《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手",
+      "text_hint": "《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手",
+      "topic_tags": [
+        "幼儿园早操",
+        "一群小可爱",
+        "幼儿园",
+        "愿晨起的阳光伴随你愉悦的每一天",
+        "抖音小助手"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/417fbcf809cc63dc008f8868acf3a0e6/6b2b9c82/video/cn/mps/realtime/v1/r/p/v0300fg10000cg4io33c77u1emv4o3tg/4a608ee611444b459bd9aa5023e7b97d/7ab69a8728ce840918c5a433d5d40432/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2354&bt=2354&cs=0&ds=3&eid=64256&ft=InFJ3Y-5DyjNbRVQ9wXYeXXhd.UYMf_73-ApQX&mime_type=video_mp4&qs=0&rc=Zzw6NjNkPGU4ZTc0OWgzZEBpajY3cDQ6ZjZsajMzNGkzM0A0X2IvMl5hNjExMS5iNTMxYSNxbHNicjQwbDFgLS1kLTBzcw%3D%3D&btag=c0000e00028000&codec=h264&cquery=100o_100w_100B_100x_100z&definition=720p&dy_q=1798009246&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7208343363114880267&l=20261223150046105B0A9F21A991B7B3C5&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7208343363114880267.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7208343363114880267.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 180.23,
+      "raw_payload": {
+        "aweme_id": "7208343363114880267",
+        "author_uid": "105399753748",
+        "sec_uid": "MS4wLjABAAAA0axyUCCD6bDIv73mAUvgwiD59ij6DYcbyd2wX4nJxGs",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA0axyUCCD6bDIv73mAUvgwiD59ij6DYcbyd2wX4nJxGs"
+      }
+    },
+    "first_seen_at": "2026-12-23T14:59:16+08:00",
+    "last_seen_at": "2026-12-23T14:59:16+08:00",
+    "fetch_runs": [
+      "2026-12-23"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7208343363114880267.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7208343363114880267.mp3",
+      "source": "download",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7208343363114880267",
+      "transcript_raw": "《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手补充信息：《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手关键词：幼儿园早操、一群小可爱、幼儿园、愿晨起的阳光伴随你愉悦的每一天、抖音小助手",
+      "transcript_clean": "《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手补充信息：《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手关键词：幼儿园早操、一群小可爱、幼儿园、愿晨起的阳光伴随你愉悦的每一天、抖音小助手",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-23/7208343363114880267.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "analysis": {
+      "video_id": "7208343363114880267",
+      "summary": "杜一无二围绕“幼儿园早操”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手。《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手补充信息：《十二生肖体操》幼儿舞蹈#幼儿园早操 #一群小可爱 #幼儿园 #愿晨起的阳光伴随你愉悦的每一天 #抖音小助手 @DOU+小助手关键词：幼儿园早操、一群小可爱、幼儿园、愿晨起的阳光伴随你愉悦的每一天、抖音小助手 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "幼儿园早操为什么总是做不出来结果？",
+        "先把一群小可爱想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕幼儿园早操组织标题与开头。",
+        "用一群小可爱和幼儿园补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "幼儿园早操",
+        "一群小可爱",
+        "幼儿园"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-23/7208343363114880267.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "last_error": null
+  },
+  "7488171270098455835": {
+    "video_id": "7488171270098455835",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7488171270098455835",
+      "title": "小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .",
+      "publish_time": "2025-04-01T02:49:00+08:00",
+      "video_url": "https://www.douyin.com/video/7488171270098455835",
+      "cover_url": "",
+      "like_count": 359,
+      "comment_count": 47,
+      "share_count": 50,
+      "collect_count": 47,
+      "description": "小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .",
+      "text_hint": "小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/60b4d82286920258bf037aa4b4eed24c/6b2b9c94/video/tos/cn/tos-cn-ve-15/oIf9QANa29Lkd3NGylBfIJXRggFDAnA161DCBE/?a=6383&br=1235&bt=1235&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100B_100x_100z_100o_100w&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798009262&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNbRVQ9wjYeXXhd.UYMf_73-ApQX&is_ssr=1&l=202612231501028A79153BAEBAF47F13AB&lr=all&mime_type=video_mp4&qs=12&rc=NTNnPDM3NTw4O2U1ZzU1M0BpanNpa3g5cmxveTMzNGkzM0BgX15eNF82NWAxMV41L2ItYSNhaWlqMmRzM2lgLS1kLS9zcw%3D%3D&__vid=7488171270098455835",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7488171270098455835.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7488171270098455835.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7488171270098455835",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-23T14:59:16+08:00",
+    "last_seen_at": "2026-12-23T14:59:16+08:00",
+    "fetch_runs": [
+      "2026-12-23"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7488171270098455835.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7488171270098455835.mp3",
+      "source": "download",
+      "processed_at": "2026-12-23T15:01:43+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7488171270098455835",
+      "transcript_raw": "小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .补充信息：小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .",
+      "transcript_clean": "小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .补充信息：小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-23/7488171270098455835.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "analysis": {
+      "video_id": "7488171270098455835",
+      "summary": "知雪围绕“SU7”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .。小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 .补充信息：小米 SU7 原声 🚗 沉寂式开车听歌 🎵 陈奕迅称其为“最难唱的歌之一” 迟两秒搭上地下铁 ,能否与你碰上？ 如提前十步入电梯 ,谁又被错过？ 十面埋伏过孤单感更赤裸 , 永远只差一点点可以再会面 。 全曲含9个“面”字 ,与歌名“十面”形成缺憾感 , 被解读为“永远差一面成全”的宿命 。 每一次不经意的邂逅 ,其实都是我的十面埋伏 . 为什么只有九个面字 ,因为最后一面是体面 . 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "SU7为什么总是做不出来结果？",
+        "先把原声想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕SU7组织标题与开头。",
+        "用原声和沉寂式开车听歌补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "SU7",
+        "原声",
+        "沉寂式开车听歌"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-23/7488171270098455835.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "last_error": null
+  },
+  "7420416367809039654": {
+    "video_id": "7420416367809039654",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "无心～～～～",
+      "video_id": "7420416367809039654",
+      "title": "共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式",
+      "publish_time": "2024-09-30T20:45:32+08:00",
+      "video_url": "https://www.douyin.com/video/7420416367809039654",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/97953bf028a44e0215ee0c306d49a018~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113369200&x-signature=EMAho66F4YDNqs53VRDKj4KBITA%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122315011055BE92CBA417B7C06538",
+      "like_count": 86,
+      "comment_count": 10,
+      "share_count": 20,
+      "collect_count": 7,
+      "description": "共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式",
+      "text_hint": "共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式",
+      "topic_tags": [
+        "发展体育运动增强人民体质",
+        "校园运动会",
+        "传递奔跑的力量",
+        "运动会开幕式"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/087d7c6328e47e460fdff294781340bf/6b2b9d1a/video/tos/cn/tos-cn-ve-0015c800/oMA9xfi7FT5VO6DjAF3LnqgIBfA4iARuTB6mUE/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2226&bt=2226&cs=0&ds=3&ft=CZdgCYlIDyjNbRVQ9wqYeXXhd.UYMf_73-ApQX&mime_type=video_mp4&qs=0&rc=aWg4NDo7OGY1NjY5aDc1OkBpM2hva2s5cjg8dTMzNGkzM0BgLTIuMS81XzYxXzVgLzUxYSMtNDVwMmRza3FgLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_100z_100o_100w&dy_q=1798009270&feature_id=aa7df520beeae8e397df15f38df0454c&l=2026122315011055BE92CBA417B7C06538",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7420416367809039654.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7420416367809039654.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 308.71,
+      "raw_payload": {
+        "aweme_id": "7420416367809039654",
+        "author_uid": "74614371273",
+        "sec_uid": "MS4wLjABAAAAesAS4JrEbXEbJ6DeRQXQV98XoqRhTnrDYFS5qYiRyhA",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAesAS4JrEbXEbJ6DeRQXQV98XoqRhTnrDYFS5qYiRyhA"
+      }
+    },
+    "first_seen_at": "2026-12-23T14:59:16+08:00",
+    "last_seen_at": "2026-12-23T14:59:16+08:00",
+    "fetch_runs": [
+      "2026-12-23"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7420416367809039654.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7420416367809039654.mp3",
+      "source": "download",
+      "processed_at": "2026-12-23T15:02:21+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7420416367809039654",
+      "transcript_raw": "共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式补充信息：共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式关键词：发展体育运动增强人民体质、校园运动会、传递奔跑的力量、运动会开幕式",
+      "transcript_clean": "共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式补充信息：共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式关键词：发展体育运动增强人民体质、校园运动会、传递奔跑的力量、运动会开幕式",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-23/7420416367809039654.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "analysis": {
+      "video_id": "7420416367809039654",
+      "summary": "无心～～～～围绕“发展体育运动增强人民体质”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式。共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式补充信息：共筑强国梦，运动向未来！全员参与的运动会，是清乐给孩子们最好的校园记忆之一。在每个优秀的清乐人的赛道上，你都是冠军。清乐成就最优秀的你！加油吧，少年！#发展体育运动增强人民体质 #校园运动会 #传递奔跑的力量 #运动会开幕式关键词：发展体育运动增强人民体质、校园运动会、传递奔跑的力量、运动会开幕式 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "发展体育运动增强人民体质为什么总是做不出来结果？",
+        "先把校园运动会想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕发展体育运动增强人民体质组织标题与开头。",
+        "用校园运动会和传递奔跑的力量补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "发展体育运动增强人民体质",
+        "校园运动会",
+        "传递奔跑的力量"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-23/7420416367809039654.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "last_error": null
+  },
+  "7281088204680252735": {
+    "video_id": "7281088204680252735",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "王三水儿聊教育",
+      "video_id": "7281088204680252735",
+      "title": "山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）",
+      "publish_time": "2023-09-21T09:41:06+08:00",
+      "video_url": "https://www.douyin.com/video/7281088204680252735",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/957449bb313f2567756e39c5940acb97~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113369200&x-signature=4N9i2BbMOE%2BxCuX35dOJrMd5NDc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122315011261D6195FFEC5EC61098E",
+      "like_count": 468,
+      "comment_count": 192,
+      "share_count": 283,
+      "collect_count": 175,
+      "description": "山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）",
+      "text_hint": "山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）",
+      "topic_tags": [
+        "家长必读",
+        "每天学习一点点",
+        "高一选科",
+        "教育规划",
+        "经验分享"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/965ebd49fd39fea8b1a5b032a936a048/6b2b9cfd/video/tos/cn/tos-cn-ve-15c001-alinc2/ocJNAOtzCIA9eGyAUnxAUhzciBNAQh9DfQnTEg/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1151&bt=1151&cs=0&ds=4&ft=CZdgCYlIDyjNbRVQ9wbYeXXhd.UYMf_73-ApQX&mime_type=video_mp4&qs=0&rc=NDU2aTdlNzxlZ2Q6OzY0Z0BpM21yNjM6ZjxzbjMzNGkzM0AvXjEuMDExX2AxLjZfMmNhYSMtYTZecjRvcTJgLS1kLS9zcw%3D%3D&btag=80000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1798009272&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=2026122315011261D6195FFEC5EC61098E",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7281088204680252735.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7281088204680252735.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 277.8,
+      "raw_payload": {
+        "aweme_id": "7281088204680252735",
+        "author_uid": "95564056369",
+        "sec_uid": "MS4wLjABAAAANeUJfH2Dhvcdfu1Uclgen2pp7xbBWDB5mSqhWylMn7g",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAANeUJfH2Dhvcdfu1Uclgen2pp7xbBWDB5mSqhWylMn7g"
+      }
+    },
+    "first_seen_at": "2026-12-23T14:59:16+08:00",
+    "last_seen_at": "2026-12-23T14:59:16+08:00",
+    "fetch_runs": [
+      "2026-12-23"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7281088204680252735.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-23/7281088204680252735.mp3",
+      "source": "download",
+      "processed_at": "2026-12-23T15:02:48+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7281088204680252735",
+      "transcript_raw": "山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）补充信息：山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）关键词：家长必读、每天学习一点点、高一选科、教育规划、经验分享",
+      "transcript_clean": "山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）补充信息：山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）关键词：家长必读、每天学习一点点、高一选科、教育规划、经验分享",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-23/7281088204680252735.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "analysis": {
+      "video_id": "7281088204680252735",
+      "summary": "王三水儿聊教育围绕“家长必读”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）。山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）补充信息：山东这所县域高中\n化学奥赛为何全国出名？\n这种模式你认可吗？#家长必读 #每天学习一点点 #高一选科 #教育规划 #经验分享 @三水儿哈哈哈（小号）关键词：家长必读、每天学习一点点、高一选科、教育规划、经验分享 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "家长必读为什么总是做不出来结果？",
+        "先把每天学习一点点想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕家长必读组织标题与开头。",
+        "用每天学习一点点和高一选科补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "家长必读",
+        "每天学习一点点",
+        "高一选科"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-23/7281088204680252735.json",
+      "processed_at": "2026-12-23T15:03:24+08:00"
+    },
+    "last_error": null
+  },
+  "7548327826726964480": {
+    "video_id": "7548327826726964480",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7548327826726964480",
+      "title": "追女人一定要硬起来！ #脱单 #追女生 #男性必看 #男性情感",
+      "publish_time": "2025-09-10T10:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7548327826726964480",
+      "cover_url": "",
+      "like_count": 1735,
+      "comment_count": 305,
+      "share_count": 896,
+      "collect_count": 145,
+      "description": "追女人一定要硬起来！ #脱单 #追女生 #男性必看 #男性情感",
+      "text_hint": "追女人一定要硬起来！ #脱单 #追女生 #男性必看 #男性情感",
+      "topic_tags": [
+        "脱单",
+        "追女生",
+        "男性必看",
+        "男性情感"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/2d8bf1bc-e5f3-4464-bce0-982b3cf9bdf8",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7548327826726964480",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-23T14:59:16+08:00",
+    "last_seen_at": "2026-12-23T14:59:16+08:00",
+    "fetch_runs": [
+      "2026-12-23"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
   }
 }
