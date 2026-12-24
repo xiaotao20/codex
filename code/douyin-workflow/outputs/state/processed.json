@@ -92580,5 +92580,670 @@
     "transcript": null,
     "analysis": null,
     "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7722001978577964328": {
+    "video_id": "7722001978577964328",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "闽教版-轻松学科技",
+      "video_id": "7722001978577964328",
+      "title": "26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画",
+      "publish_time": "2026-12-23T18:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7722001978577964328",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/c83b671da322445a9c2f6e51c6088ef8~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113455600&x-signature=zdakJcm7lMQcjgUWBiiPxRcQe6c%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261224151409D75ACC3351B9BE6FCA5D",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画",
+      "text_hint": "26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画",
+      "topic_tags": [
+        "英语启蒙动画",
+        "同步教材",
+        "学英语",
+        "英语课文",
+        "英语动画"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/3d05e49fc07ecdec25056c54d833c224/6b2cf153/video/tos/cn/tos-cn-ve-15/oYyYIBh1DIpDAUheAnFgGe7GsCfDWOBQEdATBV/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=267&bt=267&cs=0&ds=3&ft=CZdgCYlIDyjNeyVQ9wIW7pXhd.1f30l03-ApQX&mime_type=video_mp4&qs=0&rc=PGQ0Omk0OTo0aDw0aTg2NUBpM3BrZGo5cjQzZjMzNGkzM0A2LTA1NDZhXzUxMi4yXzYwYSMtNGFxMmRrc2lhLS1kLTBzcw%3D%3D&btag=c0000e00028000&cquery=100K_100o_100w_100B_100H&dy_q=1798096449&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261224151409D75ACC3351B9BE6FCA5D",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7722001978577964328.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7722001978577964328.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 226.5,
+      "raw_payload": {
+        "aweme_id": "7722001978577964328",
+        "author_uid": "3683787287308059",
+        "sec_uid": "MS4wLjABAAAA3C8pcuQJJZ237ytta4WvWwHt-5-zsJccYbBlLTpqO3sMPy4YDn1hqp0-f_zfgMql",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA3C8pcuQJJZ237ytta4WvWwHt-5-zsJccYbBlLTpqO3sMPy4YDn1hqp0-f_zfgMql"
+      }
+    },
+    "first_seen_at": "2026-12-24T15:13:48+08:00",
+    "last_seen_at": "2026-12-24T15:13:48+08:00",
+    "fetch_runs": [
+      "2026-12-24"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7722001978577964328.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7722001978577964328.mp3",
+      "source": "download",
+      "processed_at": "2026-12-24T15:14:56+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7722001978577964328",
+      "transcript_raw": "26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画补充信息：26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画关键词：英语启蒙动画、同步教材、学英语、英语课文、英语动画",
+      "transcript_clean": "26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画补充信息：26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画关键词：英语启蒙动画、同步教材、学英语、英语课文、英语动画",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-24/7722001978577964328.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "analysis": {
+      "video_id": "7722001978577964328",
+      "summary": "闽教版-轻松学科技围绕“英语启蒙动画”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画。26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画补充信息：26最新闽教版三下英语｜Unit 1 同步动画，家长收藏！ #英语启蒙动画 #同步教材 #学英语 #英语课文 #英语动画关键词：英语启蒙动画、同步教材、学英语、英语课文、英语动画 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "英语启蒙动画为什么总是做不出来结果？",
+        "先把同步教材想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕英语启蒙动画组织标题与开头。",
+        "用同步教材和学英语补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "英语启蒙动画",
+        "同步教材",
+        "学英语"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-24/7722001978577964328.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "last_error": null
+  },
+  "7634139918268975974": {
+    "video_id": "7634139918268975974",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "魏笑smile",
+      "video_id": "7634139918268975974",
+      "title": "一场被我看破的秘密求婚💍 #魏魏一笑",
+      "publish_time": "2026-04-29T19:21:52+08:00",
+      "video_url": "https://www.douyin.com/video/7634139918268975974",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/bbaaa673514225cb74b7d9c173f78ccd~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113455600&x-signature=v7ixQ6hr9TPQwg87IFxXiRpZric%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612241514113AE51294DE55147DE4A7",
+      "like_count": 1005281,
+      "comment_count": 7849,
+      "share_count": 81201,
+      "collect_count": 26516,
+      "description": "一场被我看破的秘密求婚💍 #魏魏一笑",
+      "text_hint": "一场被我看破的秘密求婚💍 #魏魏一笑",
+      "topic_tags": [
+        "魏魏一笑"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/8c8875a06e8f56f288868fe99f4776ab/6b2cf19d/video/tos/cn/tos-cn-ve-15/okQjIiBz7ev4AWDTNFPMfGBn6a5B0EaAG2ekCl/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2122&bt=2122&cs=0&ds=4&ft=CZdgCYlIDyjNeyVQ9wMW7pXhd.1f30l03-ApQX&mime_type=video_mp4&qs=0&rc=OTQ2OjpmNGdpPDk6Ojo0ZkBpajZ5ZnY5cmd4OjMzNGkzM0BeLzRiNi5hXy8xNjFhMTBgYSNianJnMmQ0YWxhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100z_100o_100w_100B_100x&dy_q=1798096451&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=202612241514113AE51294DE55147DE4A7",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7634139918268975974.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7634139918268975974.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 298.793,
+      "raw_payload": {
+        "aweme_id": "7634139918268975974",
+        "author_uid": "58974703456",
+        "sec_uid": "MS4wLjABAAAAh5xVGcD6srkp2G6wCutVgNJKg5OS1BAEWoEV_9PZ1-Y",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAh5xVGcD6srkp2G6wCutVgNJKg5OS1BAEWoEV_9PZ1-Y"
+      }
+    },
+    "first_seen_at": "2026-12-24T15:13:48+08:00",
+    "last_seen_at": "2026-12-24T15:13:48+08:00",
+    "fetch_runs": [
+      "2026-12-24"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7634139918268975974.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7634139918268975974.mp3",
+      "source": "download",
+      "processed_at": "2026-12-24T15:15:40+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7634139918268975974",
+      "transcript_raw": "一场被我看破的秘密求婚💍 #魏魏一笑一场被我看破的秘密求婚💍 #魏魏一笑补充信息：一场被我看破的秘密求婚💍 #魏魏一笑关键词：魏魏一笑",
+      "transcript_clean": "一场被我看破的秘密求婚💍 #魏魏一笑一场被我看破的秘密求婚💍 #魏魏一笑补充信息：一场被我看破的秘密求婚💍 #魏魏一笑关键词：魏魏一笑",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-24/7634139918268975974.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "analysis": {
+      "video_id": "7634139918268975974",
+      "summary": "魏笑smile围绕“魏魏一笑”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "一场被我看破的秘密求婚💍 #魏魏一笑。一场被我看破的秘密求婚💍 #魏魏一笑一场被我看破的秘密求婚💍 #魏魏一笑补充信息：一场被我看破的秘密求婚💍 #魏魏一笑关键词：魏魏一笑 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "魏魏一笑为什么总是做不出来结果？",
+        "先把一场被我看破的秘密求婚💍想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕魏魏一笑组织标题与开头。",
+        "用一场被我看破的秘密求婚💍和#魏魏一笑一场被我看破的秘密求婚💍补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "魏魏一笑",
+        "一场被我看破的秘密求婚💍",
+        "#魏魏一笑一场被我看破的秘密求婚💍"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-24/7634139918268975974.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "last_error": null
+  },
+  "7325387357673327899": {
+    "video_id": "7325387357673327899",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "挖机视频",
+      "video_id": "7325387357673327899",
+      "title": "填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场",
+      "publish_time": "2024-01-18T18:44:25+08:00",
+      "video_url": "https://www.douyin.com/video/7325387357673327899",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d2e1362938641ee0de5f3b0ec029c408~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113455600&x-signature=Y7CB4X9L5yn%2Bt61%2FfMOXjm8aqkU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261224151413D78ED3F2A11EB27735BF",
+      "like_count": 143,
+      "comment_count": 3,
+      "share_count": 15,
+      "collect_count": 21,
+      "description": "填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场",
+      "text_hint": "填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场",
+      "topic_tags": [
+        "记录在工地上的日子",
+        "填海造陆",
+        "施工现场实拍",
+        "土方运输",
+        "救援现场"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/3b845aa3cff2618ce48188461b3b216f/6b2cf202/video/tos/cn/tos-cn-ve-0015c800/oYpd9fgD2IgAJ08baWQmOmnWZnYeDC2fEAjePo/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=4598&bt=4598&cs=0&ds=4&ft=CZdgCYlIDyjNeyVQ9wtW7pXhd.1f30l03-ApQX&mime_type=video_mp4&qs=0&rc=ZTU5ZGk3OzgzNTM8Nzw4M0BpM3hmNGc6ZmdpcDMzNGkzM0BgNmMwXmMzXzAxXl41MWMyYSNqcW41cjRnc2hgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1798096453&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261224151413D78ED3F2A11EB27735BF",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7325387357673327899.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7325387357673327899.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 397.934,
+      "raw_payload": {
+        "aweme_id": "7325387357673327899",
+        "author_uid": "75036146559",
+        "sec_uid": "MS4wLjABAAAAWcOiVU2ehv0b61GCz5yD8G4ACIIyiYry_BbI3XDGWEM",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAWcOiVU2ehv0b61GCz5yD8G4ACIIyiYry_BbI3XDGWEM"
+      }
+    },
+    "first_seen_at": "2026-12-24T15:13:48+08:00",
+    "last_seen_at": "2026-12-24T15:13:48+08:00",
+    "fetch_runs": [
+      "2026-12-24"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7325387357673327899.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7325387357673327899.mp3",
+      "source": "download",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7325387357673327899",
+      "transcript_raw": "填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场补充信息：填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场关键词：记录在工地上的日子、填海造陆、施工现场实拍、土方运输、救援现场",
+      "transcript_clean": "填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场补充信息：填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场关键词：记录在工地上的日子、填海造陆、施工现场实拍、土方运输、救援现场",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-24/7325387357673327899.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "analysis": {
+      "video_id": "7325387357673327899",
+      "summary": "挖机视频围绕“记录在工地上的日子”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场。填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场补充信息：填湖工地即将完工，陷车不断是什么原因#记录在工地上的日子 #填海造陆 #施工现场实拍 #土方运输 #救援现场关键词：记录在工地上的日子、填海造陆、施工现场实拍、土方运输、救援现场 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "记录在工地上的日子为什么总是做不出来结果？",
+        "先把填海造陆想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕记录在工地上的日子组织标题与开头。",
+        "用填海造陆和施工现场实拍补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "记录在工地上的日子",
+        "填海造陆",
+        "施工现场实拍"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-24/7325387357673327899.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "last_error": null
+  },
+  "7361497149110045989": {
+    "video_id": "7361497149110045989",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "长城大志",
+      "video_id": "7361497149110045989",
+      "title": "一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天",
+      "publish_time": "2024-04-25T12:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7361497149110045989",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a2da49fc669b08b5ae7a909469af7d76~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113455600&x-signature=1eAtv%2B5rhlE1l66dX7lFqnpaX50%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122415141658D3943D1B4B506D1BAA",
+      "like_count": 215,
+      "comment_count": 21,
+      "share_count": 154,
+      "collect_count": 99,
+      "description": "一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天",
+      "text_hint": "一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天",
+      "topic_tags": [
+        "出门逛春天"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/748402df000c47bfac8981b33ae2aeef/6b2cf288/video/tos/cn/tos-cn-ve-15c001-alinc2/oQppIfBeCzzUFtAOTg3iAXp7INClEAAhlLEoKT/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=3837&bt=3837&cs=0&ds=3&ft=CZdgCYlIDyjNeyVQ9weW7pXhd.1f30l03-ApQX&mime_type=video_mp4&qs=0&rc=NztnOGUzZjZlOzc7NDs2PEBpajVxOzs6ZmxucjMzNGkzM0BeNS02NGIzXy0xLWIzXmExYSNoamkvcjRnYmhgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100H_100K&dy_q=1798096456&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=2026122415141658D3943D1B4B506D1BAA",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7361497149110045989.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7361497149110045989.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 528.604,
+      "raw_payload": {
+        "aweme_id": "7361497149110045989",
+        "author_uid": "2585652837755949",
+        "sec_uid": "MS4wLjABAAAAEGwBm-f2H98IqifA1fpPRtyh6qRCEc8VIvz2cL2Vkcb_Ps4oGONKlo2GcGBmCg9x",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAEGwBm-f2H98IqifA1fpPRtyh6qRCEc8VIvz2cL2Vkcb_Ps4oGONKlo2GcGBmCg9x"
+      }
+    },
+    "first_seen_at": "2026-12-24T15:13:48+08:00",
+    "last_seen_at": "2026-12-24T15:13:48+08:00",
+    "fetch_runs": [
+      "2026-12-24"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7361497149110045989.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7361497149110045989.mp3",
+      "source": "download",
+      "processed_at": "2026-12-24T15:19:18+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7361497149110045989",
+      "transcript_raw": "一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天补充信息：一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天关键词：出门逛春天",
+      "transcript_clean": "一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天补充信息：一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天关键词：出门逛春天",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-24/7361497149110045989.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "analysis": {
+      "video_id": "7361497149110045989",
+      "summary": "长城大志围绕“出门逛春天”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天。一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天补充信息：一周一山，天坑 万桑古道徒步 潭柘寺天坑是北京独一无二的奇观，不可错过哦，轨迹路线：7839708#出门逛春天关键词：出门逛春天 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "出门逛春天为什么总是做不出来结果？",
+        "先把万桑古道徒步想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕出门逛春天组织标题与开头。",
+        "用万桑古道徒步和一周一山，天坑补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "出门逛春天",
+        "万桑古道徒步",
+        "一周一山，天坑"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-24/7361497149110045989.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "last_error": null
+  },
+  "7539499141496311091": {
+    "video_id": "7539499141496311091",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7539499141496311091",
+      "title": "#一口气看完系列#文荒推荐#宝藏小说",
+      "publish_time": "2025-08-17T13:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7539499141496311091",
+      "cover_url": "",
+      "like_count": 23000,
+      "comment_count": 169,
+      "share_count": 4364,
+      "collect_count": 2268,
+      "description": "#一口气看完系列#文荒推荐#宝藏小说",
+      "text_hint": "#一口气看完系列#文荒推荐#宝藏小说",
+      "topic_tags": [
+        "一口气看完系列",
+        "文荒推荐",
+        "宝藏小说"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/c6e828db1b2ae68ec53668b53625d1ff/6b2cf740/video/tos/cn/tos-cn-ve-15/oIBHA4IoWFi6fAaRIoED4NfiEzlWg2HzANhiA9/?a=6383&br=584&bt=584&btag=c0000e00038000&cd=0%7C0%7C0%7C3&ch=26&cquery=100B_100H_100K_100o_100w&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798096472&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNeyVQ9wuW7pXhd.1f30l03-ApQX&is_ssr=1&l=2026122415143187A35A3B1654831FA6AB&lr=all&mime_type=video_mp4&qs=12&rc=NDZlZzU8NmVnOzk0ZWVkN0BpMzt2dnY5cjt0NTMzNGkzM0BfYjUtYS0zNTYxL2NhX2MuYSNlLWxjMmRrb2RhLS1kLWFzcw%3D%3D&__vid=7539499141496311091",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7539499141496311091.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7539499141496311091.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7539499141496311091",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-24T15:13:48+08:00",
+    "last_seen_at": "2026-12-24T15:13:48+08:00",
+    "fetch_runs": [
+      "2026-12-24"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7539499141496311091.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7539499141496311091.mp3",
+      "source": "download",
+      "processed_at": "2026-12-24T15:16:53+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7539499141496311091",
+      "transcript_raw": "#一口气看完系列#文荒推荐#宝藏小说#一口气看完系列#文荒推荐#宝藏小说补充信息：#一口气看完系列#文荒推荐#宝藏小说关键词：一口气看完系列、文荒推荐、宝藏小说",
+      "transcript_clean": "#一口气看完系列#文荒推荐#宝藏小说#一口气看完系列#文荒推荐#宝藏小说补充信息：#一口气看完系列#文荒推荐#宝藏小说关键词：一口气看完系列、文荒推荐、宝藏小说",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-24/7539499141496311091.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "analysis": {
+      "video_id": "7539499141496311091",
+      "summary": "知雪围绕“一口气看完系列”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#一口气看完系列#文荒推荐#宝藏小说。#一口气看完系列#文荒推荐#宝藏小说#一口气看完系列#文荒推荐#宝藏小说补充信息：#一口气看完系列#文荒推荐#宝藏小说关键词：一口气看完系列、文荒推荐、宝藏小说 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "一口气看完系列为什么总是做不出来结果？",
+        "先把文荒推荐想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕一口气看完系列组织标题与开头。",
+        "用文荒推荐和宝藏小说补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "一口气看完系列",
+        "文荒推荐",
+        "宝藏小说"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-24/7539499141496311091.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "last_error": null
+  },
+  "7337686745556782376": {
+    "video_id": "7337686745556782376",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "简言⁹²⁷¹",
+      "video_id": "7337686745556782376",
+      "title": "特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享",
+      "publish_time": "2024-02-20T22:12:20+08:00",
+      "video_url": "https://www.douyin.com/video/7337686745556782376",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/cfde76a48ac1805b7b00231803fb44a2~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113455600&x-signature=J6F%2FJ9PvA6%2BAa187OK1TLQCHq2o%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122415143940DAFA55C69716639A90",
+      "like_count": 1240,
+      "comment_count": 127,
+      "share_count": 212,
+      "collect_count": 338,
+      "description": "特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享",
+      "text_hint": "特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享",
+      "topic_tags": [
+        "魔性的音乐",
+        "郝琪力直播录屏分享"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v9-v2-mps-cdn.douyinvod.com/aaa6bd84521fe95eaeb921e861cb0c89/6b2cf1a6/video/cn/mps/realtime/v1/r/p/v0200fg10000cnab4c3c77u19o7157lg/f0c7530342644af5ba21f9f0463b60f2/207c2da4846a008c63a9f77b26e32bf4/mp4/main.mp4?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=914&bt=914&cs=0&ds=3&ft=InFJ3Y-5DyjNeyVQ9wvW7pXhd.1f30l03-ApQX&mime_type=video_mp4&qs=0&rc=NTNlOTM8NGQ4ZDc1NjY6M0Bpajo0cjQ6ZmZlcTMzNGkzM0BjMzAxY2MvX2MxMzEtMmBjYSNpMjQ2cjQwMV5gLS1kLS9zcw%3D%3D&btag=c0000e00030000&codec=h264&cquery=100z_100o_100w_100B_100x&definition=720p&dy_q=1798096479&feature_id=a0bda0ab39a0229d088573ba250e1030&format=mp4&item_id=7337686745556782376&l=2026122415143940DAFA55C69716639A90&logo_type=&sign_params=codec%2Cdefinition%2Cformat%2Citem_id%2Clogo_type",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7337686745556782376.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7337686745556782376.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 279.448,
+      "raw_payload": {
+        "aweme_id": "7337686745556782376",
+        "author_uid": "2730825470457534",
+        "sec_uid": "MS4wLjABAAAAJobksGkwl5-tUF_8nRGyxZBRzlWOroFT2BtI5nt5IqcIKYT4kg1VZSabXQpuYriq",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAJobksGkwl5-tUF_8nRGyxZBRzlWOroFT2BtI5nt5IqcIKYT4kg1VZSabXQpuYriq"
+      }
+    },
+    "first_seen_at": "2026-12-24T15:13:48+08:00",
+    "last_seen_at": "2026-12-24T15:13:48+08:00",
+    "fetch_runs": [
+      "2026-12-24"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7337686745556782376.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7337686745556782376.mp3",
+      "source": "download",
+      "processed_at": "2026-12-24T15:20:20+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7337686745556782376",
+      "transcript_raw": "特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享补充信息：特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享关键词：魔性的音乐、郝琪力直播录屏分享",
+      "transcript_clean": "特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享补充信息：特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享关键词：魔性的音乐、郝琪力直播录屏分享",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-24/7337686745556782376.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "analysis": {
+      "video_id": "7337686745556782376",
+      "summary": "简言⁹²⁷¹围绕“魔性的音乐”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享。特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享补充信息：特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐 #郝琪力直播录屏分享关键词：魔性的音乐、郝琪力直播录屏分享 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "魔性的音乐为什么总是做不出来结果？",
+        "先把郝琪力直播录屏分享想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕魔性的音乐组织标题与开头。",
+        "用郝琪力直播录屏分享和特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "魔性的音乐",
+        "郝琪力直播录屏分享",
+        "特别特别好旋律的一首歌，听节奏，听伴奏，听声音🔥#魔性的音乐"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-24/7337686745556782376.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "last_error": null
+  },
+  "7339662766086655243": {
+    "video_id": "7339662766086655243",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "表姐朱朱",
+      "video_id": "7339662766086655243",
+      "title": "小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术",
+      "publish_time": "2024-02-26T06:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7339662766086655243",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/b447c5db2a28c419dd72dd087b66df16~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113455600&x-signature=QEXEQkEHOgFFy272uGApka9ABKE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261224151442E6459FC17C38A81F7569",
+      "like_count": 1357,
+      "comment_count": 101,
+      "share_count": 19,
+      "collect_count": 71,
+      "description": "小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术",
+      "text_hint": "小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术",
+      "topic_tags": [
+        "手术顺利",
+        "接肌腱",
+        "手术"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/5b3fd2508f64b6fd98e578229beacc9d/6b2cf1ca/video/tos/cn/tos-cn-ve-0015c800/oEEUxB9AIAAflEDbRlSgRRglDBFiSv2D71WEgf/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1709&bt=1709&cs=0&ds=4&ft=CZdgCYlIDyjNeyVQ9w~W7pXhd.1f30l03-ApQX&mime_type=video_mp4&qs=0&rc=Omk7Mzo0OzU0NzpkPDk5N0Bpamw5N3k5cjR1cTMzNGkzM0BfLTM0YF81NmIxYjReYWAxYSM1XmJkMmQ0ZWFgLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100B_100D_100J_100o_100w&dy_q=1798096482&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261224151442E6459FC17C38A81F7569",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7339662766086655243.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7339662766086655243.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 312.8,
+      "raw_payload": {
+        "aweme_id": "7339662766086655243",
+        "author_uid": "4432871086647608",
+        "sec_uid": "MS4wLjABAAAAqmCLrZA_Lr0w2pLC6ouEaLPToB2nysywTBBIu3nQwpE7K_GmWC5HUB8G_a1jPJJT",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAqmCLrZA_Lr0w2pLC6ouEaLPToB2nysywTBBIu3nQwpE7K_GmWC5HUB8G_a1jPJJT"
+      }
+    },
+    "first_seen_at": "2026-12-24T15:13:48+08:00",
+    "last_seen_at": "2026-12-24T15:13:48+08:00",
+    "fetch_runs": [
+      "2026-12-24"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7339662766086655243.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-24/7339662766086655243.mp3",
+      "source": "download",
+      "processed_at": "2026-12-24T15:19:56+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7339662766086655243",
+      "transcript_raw": "小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术补充信息：小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术关键词：手术顺利、接肌腱、手术",
+      "transcript_clean": "小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术补充信息：小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术关键词：手术顺利、接肌腱、手术",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-24/7339662766086655243.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "analysis": {
+      "video_id": "7339662766086655243",
+      "summary": "表姐朱朱围绕“手术顺利”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术。小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术补充信息：小马目睹手术全过程，剥皮抽筋接筋，听得表姐直冒冷汗， #手术顺利 #接肌腱 #手术关键词：手术顺利、接肌腱、手术 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "手术顺利为什么总是做不出来结果？",
+        "先把接肌腱想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕手术顺利组织标题与开头。",
+        "用接肌腱和手术补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "手术顺利",
+        "接肌腱",
+        "手术"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-24/7339662766086655243.json",
+      "processed_at": "2026-12-24T15:22:08+08:00"
+    },
+    "last_error": null
+  },
+  "7489441695155621178": {
+    "video_id": "7489441695155621178",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7489441695155621178",
+      "title": "在抖音记录美好生活20261224",
+      "publish_time": "2026-12-24T15:14:49+08:00",
+      "video_url": "https://www.douyin.com/video/7489441695155621178",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261224",
+      "text_hint": "在抖音记录美好生活20261224",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/fbf091e3-5d82-417e-9340-ba1f1aefb687",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7489441695155621178",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-24T15:13:48+08:00",
+    "last_seen_at": "2026-12-24T15:13:48+08:00",
+    "fetch_runs": [
+      "2026-12-24"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
   }
 }
