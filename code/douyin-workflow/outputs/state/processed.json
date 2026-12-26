@@ -93245,5 +93245,403 @@
     "transcript": null,
     "analysis": null,
     "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7723011499802774834": {
+    "video_id": "7723011499802774834",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7723011499802774834",
+      "title": "目标博主 1 视频 7723011499802774834",
+      "publish_time": "2026-12-26T15:08:46+08:00",
+      "video_url": "https://www.douyin.com/video/7723011499802774834",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/9a00b540-9838-473d-b183-bb4ed764fa11",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7723011499802774834",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-26T15:05:44+08:00",
+    "last_seen_at": "2026-12-26T15:05:44+08:00",
+    "fetch_runs": [
+      "2026-12-26"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7599500142576024442": {
+    "video_id": "7599500142576024442",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7599500142576024442",
+      "title": "目标博主 1 视频 7599500142576024442",
+      "publish_time": "2026-12-26T15:08:46+08:00",
+      "video_url": "https://www.douyin.com/video/7599500142576024442",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/4ace055e-2fb4-4876-9f00-770d3fedaa91",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7599500142576024442",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-26T15:05:44+08:00",
+    "last_seen_at": "2026-12-26T15:05:44+08:00",
+    "fetch_runs": [
+      "2026-12-26"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7353946073725013258": {
+    "video_id": "7353946073725013258",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7353946073725013258",
+      "title": "目标博主 1 视频 7353946073725013258",
+      "publish_time": "2026-12-26T15:08:46+08:00",
+      "video_url": "https://www.douyin.com/video/7353946073725013258",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/cb12a688-d253-40be-873a-7beafa871e4d",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7353946073725013258",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-26T15:05:44+08:00",
+    "last_seen_at": "2026-12-26T15:05:44+08:00",
+    "fetch_runs": [
+      "2026-12-26"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7363367276839587109": {
+    "video_id": "7363367276839587109",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7363367276839587109",
+      "title": "目标博主 1 视频 7363367276839587109",
+      "publish_time": "2026-12-26T15:08:46+08:00",
+      "video_url": "https://www.douyin.com/video/7363367276839587109",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/229c6353-f8a2-4708-b733-18defdd47e32",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7363367276839587109",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-26T15:05:44+08:00",
+    "last_seen_at": "2026-12-26T15:05:44+08:00",
+    "fetch_runs": [
+      "2026-12-26"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7521324881046621499": {
+    "video_id": "7521324881046621499",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7521324881046621499",
+      "title": "【深海浮沉】 壹篇@pp👀 后续#小说 #超爆小故事 #女生必看 #文荒推荐 #每日推文",
+      "publish_time": "2025-06-29T11:01:00+08:00",
+      "video_url": "https://www.douyin.com/video/7521324881046621499",
+      "cover_url": "",
+      "like_count": 14,
+      "comment_count": 3,
+      "share_count": 3,
+      "collect_count": 0,
+      "description": "【深海浮沉】 壹篇@pp👀 后续#小说 #超爆小故事 #女生必看 #文荒推荐 #每日推文",
+      "text_hint": "【深海浮沉】 壹篇@pp👀 后续#小说 #超爆小故事 #女生必看 #文荒推荐 #每日推文",
+      "topic_tags": [
+        "小说",
+        "超爆小故事",
+        "女生必看",
+        "文荒推荐",
+        "每日推文"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/e022cae1-b161-427c-a7da-1cbcb5eed5de",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7521324881046621499",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-26T15:05:44+08:00",
+    "last_seen_at": "2026-12-26T15:05:44+08:00",
+    "fetch_runs": [
+      "2026-12-26"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7351998646533115175": {
+    "video_id": "7351998646533115175",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7351998646533115175",
+      "title": "目标博主 1 视频 7351998646533115175",
+      "publish_time": "2026-12-26T15:08:46+08:00",
+      "video_url": "https://www.douyin.com/video/7351998646533115175",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/5808fdd7-e920-41cf-aac5-654147ff6d35",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7351998646533115175",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-26T15:05:44+08:00",
+    "last_seen_at": "2026-12-26T15:05:44+08:00",
+    "fetch_runs": [
+      "2026-12-26"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7156994299899481380": {
+    "video_id": "7156994299899481380",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7156994299899481380",
+      "title": "目标博主 1 视频 7156994299899481380",
+      "publish_time": "2026-12-26T15:08:46+08:00",
+      "video_url": "https://www.douyin.com/video/7156994299899481380",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/2c04a522-6a77-41d8-a264-3795bfd75ce2",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7156994299899481380",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-26T15:05:44+08:00",
+    "last_seen_at": "2026-12-26T15:05:44+08:00",
+    "fetch_runs": [
+      "2026-12-26"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7257543117862096189": {
+    "video_id": "7257543117862096189",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7257543117862096189",
+      "title": "如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化",
+      "publish_time": "2023-07-19T14:54:00+08:00",
+      "video_url": "https://www.douyin.com/video/7257543117862096189",
+      "cover_url": "",
+      "like_count": 168,
+      "comment_count": 39,
+      "share_count": 78,
+      "collect_count": 19,
+      "description": "如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化",
+      "text_hint": "如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化",
+      "topic_tags": [
+        "技术研究",
+        "罗克韦尔AB",
+        "ABplc",
+        "电气自动化",
+        "工业自动化"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/67de25f29c6fb1fb698865acdb610d2a/6b2f945c/video/tos/cn/tos-cn-ve-15/o8gtBXfDEQot7IJBaaBQsbMf1CDAQElfFhMCIA/?a=6383&br=560&bt=560&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100D_100J_100o_100w_100B&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1798268922&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNj0VQ9w-jZpXhd._0iEN03-ApQX&is_ssr=1&l=202612261508419D41D251D68E028CBFDE&lr=all&mime_type=video_mp4&qs=1&rc=aGc0Ozk8OGk5aGdpZjQ2N0BpMzlob245cmp5bDMzNGkzM0A0LjUuMGMxNl8xXzZeNDYzYSMxNWkzMmRrZm9gLS1kLS9zcw%3D%3D&__vid=7257543117862096189",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-26/7257543117862096189.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-26/7257543117862096189.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7257543117862096189",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-26T15:05:44+08:00",
+    "last_seen_at": "2026-12-26T15:05:44+08:00",
+    "fetch_runs": [
+      "2026-12-26"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-26/7257543117862096189.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-26/7257543117862096189.mp3",
+      "source": "download",
+      "processed_at": "2026-12-26T15:09:10+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7257543117862096189",
+      "transcript_raw": "如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化补充信息：如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化关键词：技术研究、罗克韦尔AB、ABplc、电气自动化、工业自动化",
+      "transcript_clean": "如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化补充信息：如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化关键词：技术研究、罗克韦尔AB、ABplc、电气自动化、工业自动化",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-26/7257543117862096189.json",
+      "processed_at": "2026-12-26T15:09:10+08:00"
+    },
+    "analysis": {
+      "video_id": "7257543117862096189",
+      "summary": "目标博主 1围绕“技术研究”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化。如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化补充信息：如何对罗克韦尔AB的PLC进行测试？ #技术研究 #罗克韦尔AB #ABplc #电气自动化 #工业自动化关键词：技术研究、罗克韦尔AB、ABplc、电气自动化、工业自动化 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "技术研究为什么总是做不出来结果？",
+        "先把罗克韦尔AB想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕技术研究组织标题与开头。",
+        "用罗克韦尔AB和ABplc补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "技术研究",
+        "罗克韦尔AB",
+        "ABplc"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-26/7257543117862096189.json",
+      "processed_at": "2026-12-26T15:09:11+08:00"
+    },
+    "last_error": null
   }
 }
