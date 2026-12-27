@@ -93643,5 +93643,400 @@
       "processed_at": "2026-12-26T15:09:11+08:00"
     },
     "last_error": null
+  },
+  "7723501210321292553": {
+    "video_id": "7723501210321292553",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7723501210321292553",
+      "title": "目标博主 1 视频 7723501210321292553",
+      "publish_time": "2026-12-27T15:01:09+08:00",
+      "video_url": "https://www.douyin.com/video/7723501210321292553",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/a241214c-a522-4805-b989-79ae5199f0f5",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7723501210321292553",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-27T14:58:03+08:00",
+    "last_seen_at": "2026-12-27T14:58:03+08:00",
+    "fetch_runs": [
+      "2026-12-27"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7656790320973610491": {
+    "video_id": "7656790320973610491",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7656790320973610491",
+      "title": "目标博主 1 视频 7656790320973610491",
+      "publish_time": "2026-12-27T15:01:09+08:00",
+      "video_url": "https://www.douyin.com/video/7656790320973610491",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/8d9c31e0-d13e-4ff8-8f0b-3df399c14d8f",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7656790320973610491",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-27T14:58:03+08:00",
+    "last_seen_at": "2026-12-27T14:58:03+08:00",
+    "fetch_runs": [
+      "2026-12-27"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7404417987719023922": {
+    "video_id": "7404417987719023922",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7404417987719023922",
+      "title": "目标博主 1 视频 7404417987719023922",
+      "publish_time": "2026-12-27T15:01:09+08:00",
+      "video_url": "https://www.douyin.com/video/7404417987719023922",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/c20b24e3-7809-4a33-a651-b2f1011a319f",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7404417987719023922",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-27T14:58:03+08:00",
+    "last_seen_at": "2026-12-27T14:58:03+08:00",
+    "fetch_runs": [
+      "2026-12-27"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7407761061958503743": {
+    "video_id": "7407761061958503743",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7407761061958503743",
+      "title": "目标博主 1 视频 7407761061958503743",
+      "publish_time": "2026-12-27T15:01:09+08:00",
+      "video_url": "https://www.douyin.com/video/7407761061958503743",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/07c98358-fdd7-40af-aa33-62b75343881e",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7407761061958503743",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-27T14:58:03+08:00",
+    "last_seen_at": "2026-12-27T14:58:03+08:00",
+    "fetch_runs": [
+      "2026-12-27"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7586632641168919871": {
+    "video_id": "7586632641168919871",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7586632641168919871",
+      "title": "易优家多功能料理勺宝宝辅食泥研磨食品级漏勺捞勺沥水勺料理夹 一勺搞定宝宝辅食！ #宝宝辅食 #辅食工具 #辅食勺 #小月龄辅食 #母婴好物",
+      "publish_time": "2025-12-22T10:49:00+08:00",
+      "video_url": "https://www.douyin.com/video/7586632641168919871",
+      "cover_url": "",
+      "like_count": 12,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 26,
+      "description": "易优家多功能料理勺宝宝辅食泥研磨食品级漏勺捞勺沥水勺料理夹 一勺搞定宝宝辅食！ #宝宝辅食 #辅食工具 #辅食勺 #小月龄辅食 #母婴好物",
+      "text_hint": "易优家多功能料理勺宝宝辅食泥研磨食品级漏勺捞勺沥水勺料理夹 一勺搞定宝宝辅食！ #宝宝辅食 #辅食工具 #辅食勺 #小月龄辅食 #母婴好物",
+      "topic_tags": [
+        "宝宝辅食",
+        "辅食工具",
+        "辅食勺",
+        "小月龄辅食",
+        "母婴好物"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/e88a250d-87a8-4fa9-b48c-accf5799a2c6",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7586632641168919871",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-27T14:58:03+08:00",
+    "last_seen_at": "2026-12-27T14:58:03+08:00",
+    "fetch_runs": [
+      "2026-12-27"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7518383007309679898": {
+    "video_id": "7518383007309679898",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7518383007309679898",
+      "title": "目标博主 1 视频 7518383007309679898",
+      "publish_time": "2026-12-27T15:01:09+08:00",
+      "video_url": "https://www.douyin.com/video/7518383007309679898",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/a43ad005-6347-4a61-89a0-95b05d2b9c4f",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7518383007309679898",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-27T14:58:03+08:00",
+    "last_seen_at": "2026-12-27T14:58:03+08:00",
+    "fetch_runs": [
+      "2026-12-27"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7265859771373243708": {
+    "video_id": "7265859771373243708",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7265859771373243708",
+      "title": "目标博主 1 视频 7265859771373243708",
+      "publish_time": "2026-12-27T15:01:09+08:00",
+      "video_url": "https://www.douyin.com/video/7265859771373243708",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/a0b19782-c095-4397-9ef0-b1e23090148d",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7265859771373243708",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-27T14:58:03+08:00",
+    "last_seen_at": "2026-12-27T14:58:03+08:00",
+    "fetch_runs": [
+      "2026-12-27"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7412133368776658186": {
+    "video_id": "7412133368776658186",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7412133368776658186",
+      "title": "贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑",
+      "publish_time": "2024-09-08T05:03:00+08:00",
+      "video_url": "https://www.douyin.com/video/7412133368776658186",
+      "cover_url": "",
+      "like_count": 314,
+      "comment_count": 149,
+      "share_count": 45,
+      "collect_count": 58,
+      "description": "贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑",
+      "text_hint": "贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑",
+      "topic_tags": [
+        "自驾游",
+        "百里杜鹃避暑"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/55a0d94e4a1109b9a971b8be47816877/6b30e2bb/video/tos/cn/tos-cn-ve-15/o4Oi9AB7IReCvc8HRf6vdEpuz4jOVB33bQigAA/?a=6383&br=2257&bt=2257&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100w_100B_100x_100z_100o&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798354864&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNNRVQ9wDtATXhd.xv1I_R3-ApQX&is_ssr=1&l=20261227150104364A8E1A60EAA007D6EA&lr=all&mime_type=video_mp4&qs=12&rc=NmRoN2dlODU4aWllNDo0O0Bpamh1b3Q5cjZsdTMzNGkzM0AwNmEtMWJfXjIxMWJhXzFiYSNyamFrMmRzcGJgLS1kLS9zcw%3D%3D&__vid=7412133368776658186",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-27/7412133368776658186.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-27/7412133368776658186.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7412133368776658186",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2026-12-27T14:58:03+08:00",
+    "last_seen_at": "2026-12-27T14:58:03+08:00",
+    "fetch_runs": [
+      "2026-12-27"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-27/7412133368776658186.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-27/7412133368776658186.mp3",
+      "source": "download",
+      "processed_at": "2026-12-27T15:01:43+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7412133368776658186",
+      "transcript_raw": "贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑补充信息：贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑关键词：自驾游、百里杜鹃避暑",
+      "transcript_clean": "贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑补充信息：贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑关键词：自驾游、百里杜鹃避暑",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-27/7412133368776658186.json",
+      "processed_at": "2026-12-27T15:01:43+08:00"
+    },
+    "analysis": {
+      "video_id": "7412133368776658186",
+      "summary": "目标博主 1围绕“自驾游”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑。贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑补充信息：贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游 #百里杜鹃避暑关键词：自驾游、百里杜鹃避暑 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "自驾游为什么总是做不出来结果？",
+        "先把百里杜鹃避暑想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕自驾游组织标题与开头。",
+        "用百里杜鹃避暑和贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "自驾游",
+        "百里杜鹃避暑",
+        "贵州百里杜鹃米底河景区，一个隐藏在大山深处的自然奇观，有“小黄果树瀑布”之美称#自驾游"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-27/7412133368776658186.json",
+      "processed_at": "2026-12-27T15:01:44+08:00"
+    },
+    "last_error": null
   }
 }
