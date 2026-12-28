@@ -94038,5 +94038,679 @@
       "processed_at": "2026-12-27T15:01:44+08:00"
     },
     "last_error": null
+  },
+  "7724217316430400822": {
+    "video_id": "7724217316430400822",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "今天也在动脑",
+      "video_id": "7724217316430400822",
+      "title": "Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练",
+      "publish_time": "2026-12-28T13:08:22+08:00",
+      "video_url": "https://www.douyin.com/video/7724217316430400822",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/4a17b92905c44432b90e9518b41581dc~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113801200&x-signature=lD0KAK3c7tZfzLpgeWqPCK9jEBc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261228155508BED0006B8F55308D7DD9",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练",
+      "text_hint": "Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练",
+      "topic_tags": [
+        "趣味数学",
+        "小学数学思维训练",
+        "生活中数学",
+        "数学启蒙",
+        "少儿英语口语天天练"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/ad06556189f106688ef8c13d7dc76ec6/6b32403c/video/tos/cn/tos-cn-ve-15/owCz9MjihI7QaAiGtVQ2HbTBIgNCxEPuABPi7/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=184&bt=184&cs=0&ds=3&ft=CZdgCYlIDyjNbRVQ9wd53TXhd.sd_f_73-ApQX&mime_type=video_mp4&qs=0&rc=NjVoZTM1NWhmOzQzZzNlZkBpM3VkOHc5cjZ4ZjMzNGkzM0AvNjNhLl9eXzAxLi8vMjNeYSNvL2AuMmQ0cWxhLS1kLS9zcw%3D%3D&btag=c0000e00020000&cquery=100o_100w_100B_100H_100K&dy_q=1798444508&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=20261228155508BED0006B8F55308D7DD9",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7724217316430400822.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7724217316430400822.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 48.792,
+      "raw_payload": {
+        "aweme_id": "7724217316430400822",
+        "author_uid": "92909543218",
+        "sec_uid": "MS4wLjABAAAAU2QonqRzEvWxKERzp0_PUceB-CWBh1TY8EFmkU_pjyo",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAU2QonqRzEvWxKERzp0_PUceB-CWBh1TY8EFmkU_pjyo"
+      }
+    },
+    "first_seen_at": "2026-12-28T15:54:47+08:00",
+    "last_seen_at": "2026-12-28T15:54:47+08:00",
+    "fetch_runs": [
+      "2026-12-28"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7724217316430400822.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7724217316430400822.mp3",
+      "source": "download",
+      "processed_at": "2026-12-28T15:55:53+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7724217316430400822",
+      "transcript_raw": "Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练补充信息：Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练关键词：趣味数学、小学数学思维训练、生活中数学、数学启蒙、少儿英语口语天天练",
+      "transcript_clean": "Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练补充信息：Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练关键词：趣味数学、小学数学思维训练、生活中数学、数学启蒙、少儿英语口语天天练",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-28/7724217316430400822.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "analysis": {
+      "video_id": "7724217316430400822",
+      "summary": "今天也在动脑围绕“趣味数学”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练。Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练补充信息：Day 27 🔥一年级英文数学-连加 total #趣味数学  #小学数学思维训练  #生活中数学  #数学启蒙  #少儿英语口语天天练关键词：趣味数学、小学数学思维训练、生活中数学、数学启蒙、少儿英语口语天天练 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "趣味数学为什么总是做不出来结果？",
+        "先把小学数学思维训练想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕趣味数学组织标题与开头。",
+        "用小学数学思维训练和生活中数学补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "趣味数学",
+        "小学数学思维训练",
+        "生活中数学"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-28/7724217316430400822.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "last_error": null
+  },
+  "7629266212442180898": {
+    "video_id": "7629266212442180898",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "今视频长天新闻",
+      "video_id": "7629266212442180898",
+      "title": "4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州",
+      "publish_time": "2026-04-16T16:09:28+08:00",
+      "video_url": "https://www.douyin.com/video/7629266212442180898",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/df1d269336e4f433345fbe30bd314af0~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113801200&x-signature=lmmmBTnDdbFM2Utn7d3dA8CyN5E%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261228155511FECAD1236C36C33B447C",
+      "like_count": 2159,
+      "comment_count": 715,
+      "share_count": 2083,
+      "collect_count": 222,
+      "description": "4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州",
+      "text_hint": "4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州",
+      "topic_tags": [
+        "江西dou知道",
+        "张韶涵",
+        "演唱会",
+        "赣州"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/9c809201734bfd54f1c9da9d0f635f33/6b32401e/video/tos/cn/tos-cn-ve-0015c800/bbdbdc6b593e4f3489d3e6f74afca6b8/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1554&bt=1554&cs=0&ds=4&ft=CZdgCYlIDyjNbRVQ9wv53TXhd.sd_f_73-ApQX&mime_type=video_mp4&qs=0&rc=NmQ4Z2QzaWg0ZTRlOzk3ZEBpanB5c285cmo8OjMzNGkzM0AyXjZhMTBeNWExMzZfMjEyYSNvYG4wMmRzZWRhLS1kLS9zcw%3D%3D&btag=c0000e00010000&cquery=100w_100B_100H_100K_100o&dy_q=1798444511&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261228155511FECAD1236C36C33B447C",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7629266212442180898.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7629266212442180898.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 15.14,
+      "raw_payload": {
+        "aweme_id": "7629266212442180898",
+        "author_uid": "99713869570",
+        "sec_uid": "MS4wLjABAAAAUbo_9AxzHwwQDZLBfzG9bzFRq96QS_bHzSVaiRMPxIE",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAUbo_9AxzHwwQDZLBfzG9bzFRq96QS_bHzSVaiRMPxIE"
+      }
+    },
+    "first_seen_at": "2026-12-28T15:54:47+08:00",
+    "last_seen_at": "2026-12-28T15:54:47+08:00",
+    "fetch_runs": [
+      "2026-12-28"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7629266212442180898.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7629266212442180898.mp3",
+      "source": "download",
+      "processed_at": "2026-12-28T15:55:55+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7629266212442180898",
+      "transcript_raw": "4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州补充信息：4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州关键词：江西dou知道、张韶涵、演唱会、赣州",
+      "transcript_clean": "4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州补充信息：4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州关键词：江西dou知道、张韶涵、演唱会、赣州",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-28/7629266212442180898.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "analysis": {
+      "video_id": "7629266212442180898",
+      "summary": "今视频长天新闻围绕“江西dou知道”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州。4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州补充信息：4月16日，张韶涵2026玩家巡回演唱会，官宣赣州站#江西dou知道 #张韶涵 #演唱会 #赣州关键词：江西dou知道、张韶涵、演唱会、赣州 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "江西dou知道为什么总是做不出来结果？",
+        "先把张韶涵想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕江西dou知道组织标题与开头。",
+        "用张韶涵和演唱会补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "江西dou知道",
+        "张韶涵",
+        "演唱会"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-28/7629266212442180898.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "last_error": null
+  },
+  "7399452115438947603": {
+    "video_id": "7399452115438947603",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "最强小脑",
+      "video_id": "7399452115438947603",
+      "title": "梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐",
+      "publish_time": "2024-08-05T08:53:35+08:00",
+      "video_url": "https://www.douyin.com/video/7399452115438947603",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8becf6f93e8b29c7a4976f8604c79930~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113801200&x-signature=eLI7DhwWskCpZp14E6dYYn4o7gE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261228155514D5561ECFCBE4EB8C7837",
+      "like_count": 191,
+      "comment_count": 14,
+      "share_count": 55,
+      "collect_count": 41,
+      "description": "梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐",
+      "text_hint": "梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐",
+      "topic_tags": [
+        "知乎推文",
+        "文荒推荐",
+        "言情小说",
+        "小说推荐"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-dy-o.zjcdn.com/5d9669ff684848abfa5643c15dfbf8f8/6b3242af/video/tos/cn/tos-cn-ve-0015c800/oMefhX3BQRLgAAYdEB8Rw05A7l45NMELBKMeCP/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2118&bt=2118&cs=0&ds=4&ft=CZdgCYlIDyjNbRVQ9w~53TXhd.sd_f_73-ApQX&mime_type=video_mp4&qs=0&rc=ZTs8O2RnaTtmaGk2PDVoaUBpM3JleXk5cmk1dDMzNGkzM0BjLi9hMGEtNjMxNjBjXjMtYSNiYmRyMmQ0MWxgLS1kLS9zcw%3D%3D&btag=c0000e00038000&cc=1f&cquery=100w_100B_100x_100z_100o&dy_q=1798444514&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261228155514D5561ECFCBE4EB8C7837&req_cdn_type=",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7399452115438947603.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7399452115438947603.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 669.618,
+      "raw_payload": {
+        "aweme_id": "7399452115438947603",
+        "author_uid": "3380363972590221",
+        "sec_uid": "MS4wLjABAAAA5Sd2RoL43VN2wNuPqhCHLQb1RPA-3CtFroPaXFjk-Mq-cdUz0YAcjh5srIOQSzGz",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA5Sd2RoL43VN2wNuPqhCHLQb1RPA-3CtFroPaXFjk-Mq-cdUz0YAcjh5srIOQSzGz"
+      }
+    },
+    "first_seen_at": "2026-12-28T15:54:47+08:00",
+    "last_seen_at": "2026-12-28T15:54:47+08:00",
+    "fetch_runs": [
+      "2026-12-28"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7399452115438947603.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7399452115438947603.mp3",
+      "source": "download",
+      "processed_at": "2026-12-28T15:59:57+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7399452115438947603",
+      "transcript_raw": "梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐补充信息：梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐关键词：知乎推文、文荒推荐、言情小说、小说推荐",
+      "transcript_clean": "梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐补充信息：梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐关键词：知乎推文、文荒推荐、言情小说、小说推荐",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-28/7399452115438947603.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "analysis": {
+      "video_id": "7399452115438947603",
+      "summary": "最强小脑围绕“知乎推文”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐。梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐补充信息：梦兰白甜 #知乎推文 #文荒推荐 #言情小说 #小说推荐关键词：知乎推文、文荒推荐、言情小说、小说推荐 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "知乎推文为什么总是做不出来结果？",
+        "先把文荒推荐想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕知乎推文组织标题与开头。",
+        "用文荒推荐和言情小说补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "知乎推文",
+        "文荒推荐",
+        "言情小说"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-28/7399452115438947603.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "last_error": null
+  },
+  "7390997015833922868": {
+    "video_id": "7390997015833922868",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "周妈妈一家人",
+      "video_id": "7390997015833922868",
+      "title": "奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心",
+      "publish_time": "2024-07-13T14:03:24+08:00",
+      "video_url": "https://www.douyin.com/video/7390997015833922868",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/c4a69d30ebeb7a71c1f20ce7657f3844~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113801200&x-signature=eJOdUqskTLp%2FmLEzjWkibv5A1sQ%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261228155517A359F9918189DF1D4EC6",
+      "like_count": 324,
+      "comment_count": 15,
+      "share_count": 81,
+      "collect_count": 166,
+      "description": "奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心",
+      "text_hint": "奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心",
+      "topic_tags": [
+        "新农人计划2024",
+        "记录真实生活",
+        "农村美食"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/fca0617ddb3652ddce5a60a345fea6f4/6b324109/video/tos/cn/tos-cn-ve-15/osChLSgaTEr2arjmAyRhELISfhA2gBANSDe9kF/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=3602&bt=3602&cs=0&ds=4&ft=CZdgCYlIDyjNbRVQ9ws53TXhd.sd_f_73-ApQX&mime_type=video_mp4&qs=0&rc=NzQ1PDdlZWRkO2c1M2dpaEBpM2xnO3g5cmo0dDMzNGkzM0BjMDY1Y2NfNmMxX15iY15iYSNtMW5hMmRrZDZgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_100z_100o_100w&dy_q=1798444517&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20261228155517A359F9918189DF1D4EC6",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7390997015833922868.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7390997015833922868.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 244.853,
+      "raw_payload": {
+        "aweme_id": "7390997015833922868",
+        "author_uid": "618353440597582",
+        "sec_uid": "MS4wLjABAAAA1rUotOFXl73-vr_2oZbJG1CMkL6MpvwoMJZGQ4Ajbro",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA1rUotOFXl73-vr_2oZbJG1CMkL6MpvwoMJZGQ4Ajbro"
+      }
+    },
+    "first_seen_at": "2026-12-28T15:54:47+08:00",
+    "last_seen_at": "2026-12-28T15:54:47+08:00",
+    "fetch_runs": [
+      "2026-12-28"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7390997015833922868.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7390997015833922868.mp3",
+      "source": "download",
+      "processed_at": "2026-12-28T16:00:47+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7390997015833922868",
+      "transcript_raw": "奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心补充信息：奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心关键词：新农人计划2024、记录真实生活、农村美食",
+      "transcript_clean": "奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心补充信息：奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心关键词：新农人计划2024、记录真实生活、农村美食",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-28/7390997015833922868.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "analysis": {
+      "video_id": "7390997015833922868",
+      "summary": "周妈妈一家人围绕“新农人计划2024”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心。奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心补充信息：奥尔良鸡腿饺子的神仙吃法你们知道吗#新农人计划2024 #记录真实生活 #农村美食 @抖音小助手 @抖音创作者中心关键词：新农人计划2024、记录真实生活、农村美食 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "新农人计划2024为什么总是做不出来结果？",
+        "先把记录真实生活想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕新农人计划2024组织标题与开头。",
+        "用记录真实生活和农村美食补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "新农人计划2024",
+        "记录真实生活",
+        "农村美食"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-28/7390997015833922868.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "last_error": null
+  },
+  "7500921235287625014": {
+    "video_id": "7500921235287625014",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7500921235287625014",
+      "title": "在抖音记录美好生活20261228",
+      "publish_time": "2026-12-28T15:55:51+08:00",
+      "video_url": "https://www.douyin.com/video/7500921235287625014",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261228",
+      "text_hint": "在抖音记录美好生活20261228",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/070bd1b4-a771-4154-bbe5-acf9c0112f58",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7500921235287625014",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-28T15:54:47+08:00",
+    "last_seen_at": "2026-12-28T15:54:47+08:00",
+    "fetch_runs": [
+      "2026-12-28"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7557795338381544767": {
+    "video_id": "7557795338381544767",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "马尔嗝里炖蛋克斯",
+      "video_id": "7557795338381544767",
+      "title": "#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤",
+      "publish_time": "2025-10-06T01:46:14+08:00",
+      "video_url": "https://www.douyin.com/video/7557795338381544767",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/f9950b7be25f6e0a2b42a26335c24b5a~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113801200&x-signature=QDCTFeEM%2FDUsJFi9JfLhud3dprE%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612281555277ED0A65A63B5FFAC4E9A",
+      "like_count": 1225,
+      "comment_count": 62,
+      "share_count": 33,
+      "collect_count": 68,
+      "description": "#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤",
+      "text_hint": "#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤",
+      "topic_tags": [
+        "童禹坤天若有情现场超好听",
+        "童禹坤",
+        "少年感",
+        "心动的感觉",
+        "高颜值"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/1f4e3961837aa21ff9856aec2d4440b9/6b324129/video/tos/cn/tos-cn-ve-15/oMjj0m3EqMIj4BqoAwRE9F7F1fDLhJACAD1Bge/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2023&bt=2023&cs=0&ds=4&ft=CZdgCYlIDyjNbRVQ9wZ53TXhd.sd_f_73-ApQX&mime_type=video_mp4&qs=0&rc=PGY3O2k1ZTQ3ZmdpZmU5ZUBpajY6Oms5cm1kNjMzNGkzM0BgNDIwLzBjXzAxNGFgMV9iYSNucWJwMmQ0b2VhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1798444527&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=202612281555277ED0A65A63B5FFAC4E9A",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7557795338381544767.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7557795338381544767.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 266.449,
+      "raw_payload": {
+        "aweme_id": "7557795338381544767",
+        "author_uid": "1480372755904668",
+        "sec_uid": "MS4wLjABAAAAucdLCgLKxix7zeoJe6sl-1csEqV1hVUP0sk9ALbOt1XCj3naZM03ToIoaNPc9zG4",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAucdLCgLKxix7zeoJe6sl-1csEqV1hVUP0sk9ALbOt1XCj3naZM03ToIoaNPc9zG4"
+      }
+    },
+    "first_seen_at": "2026-12-28T15:54:47+08:00",
+    "last_seen_at": "2026-12-28T15:54:47+08:00",
+    "fetch_runs": [
+      "2026-12-28"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7557795338381544767.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7557795338381544767.mp3",
+      "source": "download",
+      "processed_at": "2026-12-28T15:56:48+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7557795338381544767",
+      "transcript_raw": "#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤补充信息：#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤关键词：童禹坤天若有情现场超好听、童禹坤、少年感、心动的感觉、高颜值",
+      "transcript_clean": "#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤补充信息：#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤关键词：童禹坤天若有情现场超好听、童禹坤、少年感、心动的感觉、高颜值",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-28/7557795338381544767.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "analysis": {
+      "video_id": "7557795338381544767",
+      "summary": "马尔嗝里炖蛋克斯围绕“童禹坤天若有情现场超好听”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤。#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤补充信息：#童禹坤天若有情现场超好听 \n唱天若有情出圈的弟弟短发超英气！我们中国女人就喜欢看种俊朗明媚而青涩的帅哥！夏天的风，心中的白月光#童禹坤 #少年感 #心动的感觉 #高颜值 @童禹坤关键词：童禹坤天若有情现场超好听、童禹坤、少年感、心动的感觉、高颜值 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "童禹坤天若有情现场超好听为什么总是做不出来结果？",
+        "先把童禹坤想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕童禹坤天若有情现场超好听组织标题与开头。",
+        "用童禹坤和少年感补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "童禹坤天若有情现场超好听",
+        "童禹坤",
+        "少年感"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-28/7557795338381544767.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "last_error": null
+  },
+  "7572842937378569307": {
+    "video_id": "7572842937378569307",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "真正的教育人",
+      "video_id": "7572842937378569307",
+      "title": "如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法",
+      "publish_time": "2025-11-15T14:58:18+08:00",
+      "video_url": "https://www.douyin.com/video/7572842937378569307",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/1522053aa9915e4d13226252795b73e1~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113801200&x-signature=6IyPdWrutybbVo3lisDRt8Yr2GY%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026122815553093E6429D88190CA9EC1D",
+      "like_count": 121765,
+      "comment_count": 14770,
+      "share_count": 107748,
+      "collect_count": 71025,
+      "description": "如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法",
+      "text_hint": "如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法",
+      "topic_tags": [
+        "家庭教育",
+        "孩子教育",
+        "孩子",
+        "小学",
+        "学习方法"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/90c1a10a5c16cdee1a6a050299b52f3f/6b324139/video/tos/cn/tos-cn-ve-15/o8DYfD4NIBTGAQEUmf9RAo8AENosCgHchTAEFp/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1011&bt=1011&cs=0&ds=4&ft=CZdgCYlIDyjNbRVQ9wz53TXhd.sd_f_73-ApQX&mime_type=video_mp4&qs=0&rc=NGY5OjozPGc5Ojc7NzVlaEBpMzYzdXg5cm01NzMzNGkzM0BeMTQuYC5fNS4xMGEtYmIuYSNvZ2QxMmRjM2BhLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100w_100B_100x_100z_100o&dy_q=1798444530&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=2026122815553093E6429D88190CA9EC1D",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7572842937378569307.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7572842937378569307.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 279.267,
+      "raw_payload": {
+        "aweme_id": "7572842937378569307",
+        "author_uid": "251152895589864",
+        "sec_uid": "MS4wLjABAAAABRyYUr1tI0Zg4mhIV0KeDyyDZ7jK5z9PkrVWcWnmS3s",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAABRyYUr1tI0Zg4mhIV0KeDyyDZ7jK5z9PkrVWcWnmS3s"
+      }
+    },
+    "first_seen_at": "2026-12-28T15:54:47+08:00",
+    "last_seen_at": "2026-12-28T15:54:47+08:00",
+    "fetch_runs": [
+      "2026-12-28"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7572842937378569307.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7572842937378569307.mp3",
+      "source": "download",
+      "processed_at": "2026-12-28T15:56:13+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7572842937378569307",
+      "transcript_raw": "如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法补充信息：如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法关键词：家庭教育、孩子教育、孩子、小学、学习方法",
+      "transcript_clean": "如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法补充信息：如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法关键词：家庭教育、孩子教育、孩子、小学、学习方法",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-28/7572842937378569307.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "analysis": {
+      "video_id": "7572842937378569307",
+      "summary": "真正的教育人围绕“家庭教育”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法。如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法补充信息：如何看出孩子的真实水平#家庭教育 #孩子教育 #孩子 #小学 #学习方法关键词：家庭教育、孩子教育、孩子、小学、学习方法 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "家庭教育为什么总是做不出来结果？",
+        "先把孩子教育想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕家庭教育组织标题与开头。",
+        "用孩子教育和孩子补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "家庭教育",
+        "孩子教育",
+        "孩子"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-28/7572842937378569307.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "last_error": null
+  },
+  "7326486469323820300": {
+    "video_id": "7326486469323820300",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7326486469323820300",
+      "title": "我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆",
+      "publish_time": "2024-01-21T09:49:00+08:00",
+      "video_url": "https://www.douyin.com/video/7326486469323820300",
+      "cover_url": "",
+      "like_count": 152,
+      "comment_count": 73,
+      "share_count": 8,
+      "collect_count": 15,
+      "description": "我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆",
+      "text_hint": "我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆",
+      "topic_tags": [
+        "家的味道",
+        "过年",
+        "童年回忆"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/0899decba6e293dd4aa6f07bcfdc4ea5/6b3240f7/video/tos/cn/tos-cn-ve-0015c800/oEb0gceGWCB8zfKQgIfGGcA4i71A8LdmnB7nDO/?a=6383&br=584&bt=584&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100x_100z_100o_100w_100B&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798444546&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNbRVQ9wws3TXhd.sd_f_73-ApQX&is_ssr=1&l=20261228155546C73BEDEB687A998C1574&lr=all&mime_type=video_mp4&qs=12&rc=OTozZmgzNjU1ZTs7ZmU0OkBpamttaDQ6ZmlocDMzNGkzM0AzNS0vLmBfNWAxMF5iYjEvYSMvc2FrcjRnYWpgLS1kLTBzcw%3D%3D&__vid=7326486469323820300",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7326486469323820300.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7326486469323820300.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7326486469323820300",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-28T15:54:47+08:00",
+    "last_seen_at": "2026-12-28T15:54:47+08:00",
+    "fetch_runs": [
+      "2026-12-28"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7326486469323820300.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-28/7326486469323820300.mp3",
+      "source": "download",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7326486469323820300",
+      "transcript_raw": "我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆补充信息：我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆关键词：家的味道、过年、童年回忆",
+      "transcript_clean": "我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆补充信息：我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆关键词：家的味道、过年、童年回忆",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-28/7326486469323820300.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "analysis": {
+      "video_id": "7326486469323820300",
+      "summary": "知雪围绕“家的味道”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆。我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆补充信息：我们家蒸馒头全过程，父母手艺真的不错！ #家的味道 #过年 #童年回忆关键词：家的味道、过年、童年回忆 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "家的味道为什么总是做不出来结果？",
+        "先把过年想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕家的味道组织标题与开头。",
+        "用过年和童年回忆补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "家的味道",
+        "过年",
+        "童年回忆"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-28/7326486469323820300.json",
+      "processed_at": "2026-12-28T16:00:58+08:00"
+    },
+    "last_error": null
   }
 }
