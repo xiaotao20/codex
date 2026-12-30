@@ -95249,5 +95249,674 @@
     "transcript": null,
     "analysis": null,
     "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7724653680587513001": {
+    "video_id": "7724653680587513001",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "童之梦凤飞云幼儿园",
+      "video_id": "7724653680587513001",
+      "title": "#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]",
+      "publish_time": "2026-12-29T17:21:37+08:00",
+      "video_url": "https://www.douyin.com/video/7724653680587513001",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ocYmur1xEfj3AFIpZCDIggA9TW0MB6DyAQzf9h~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113974000&x-signature=Odopy7NY2Lr0Fum4Hhg6Wf2TFlU%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612301546368ED18B78A70238975E41",
+      "like_count": 5,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]",
+      "text_hint": "#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]",
+      "topic_tags": [
+        "幼小衔接家长会",
+        "幼小衔接家长会[庆祝]"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/cb36a744b0e5d3a8f1feddb06f9966a5/6b34e121/video/tos/cn/tos-cn-ve-15/oI6BBZtGwRAvDUPqzmecmeA10AIljCGxWgw7fL/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1974&bt=1974&cs=0&ds=3&ft=CZdgCYlIDyjNxIVQ9wdlAoXhd.WSZZf03-ApQX&mime_type=video_mp4&qs=0&rc=PDZmZGdkZTdoZDdoNGY6NkBpampqaHM5cjhxZjMzNGkzM0AtLTJeXjA2NWExLjReMjRgYSNybWlgMmRra21hLS1kLTBzcw%3D%3D&btag=c0000e00010000&cquery=100o_100w_100B_100x_100z&dy_q=1798616796&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612301546368ED18B78A70238975E41",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7724653680587513001.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7724653680587513001.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 21.779,
+      "raw_payload": {
+        "aweme_id": "7724653680587513001",
+        "author_uid": "3359703735213735",
+        "sec_uid": "MS4wLjABAAAAH7BzyEHIA9V0LbQx5dPrKg8Q2HbpiM94xxIt6bcQ8rqIGlg5u2NX2b6nSWlLj1kj",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAH7BzyEHIA9V0LbQx5dPrKg8Q2HbpiM94xxIt6bcQ8rqIGlg5u2NX2b6nSWlLj1kj"
+      }
+    },
+    "first_seen_at": "2026-12-30T15:46:25+08:00",
+    "last_seen_at": "2026-12-30T15:46:25+08:00",
+    "fetch_runs": [
+      "2026-12-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7724653680587513001.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7724653680587513001.mp3",
+      "source": "download",
+      "processed_at": "2026-12-30T15:47:38+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7724653680587513001",
+      "transcript_raw": "#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]补充信息：#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]关键词：幼小衔接家长会、幼小衔接家长会[庆祝]",
+      "transcript_clean": "#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]补充信息：#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]关键词：幼小衔接家长会、幼小衔接家长会[庆祝]",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-30/7724653680587513001.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7724653680587513001",
+      "summary": "童之梦凤飞云幼儿园围绕“幼小衔接家长会”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]。#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]补充信息：#幼小衔接家长会[庆祝]\n让孩子有准备地上小学\n科学衔接[转圈]不超前、不焦虑\n做好习惯、能力、心理的准备[加油]\n家园同心，稳步陪伴[爱心]关键词：幼小衔接家长会、幼小衔接家长会[庆祝] 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "幼小衔接家长会为什么总是做不出来结果？",
+        "先把幼小衔接家长会[庆祝]想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕幼小衔接家长会组织标题与开头。",
+        "用幼小衔接家长会[庆祝]和让孩子有准备地上小学补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "幼小衔接家长会",
+        "幼小衔接家长会[庆祝]",
+        "让孩子有准备地上小学"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-30/7724653680587513001.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "last_error": null
+  },
+  "7613584081171899621": {
+    "video_id": "7613584081171899621",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "光遇、晴川",
+      "video_id": "7613584081171899621",
+      "title": "光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变",
+      "publish_time": "2026-03-05T09:54:42+08:00",
+      "video_url": "https://www.douyin.com/video/7613584081171899621",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/664422323d12ecfe3b627c18f3002c0d~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113974000&x-signature=Otqh5b7QFqQGybeDBmp4FToLqog%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612301546384C989142FA5912F49445",
+      "like_count": 14845,
+      "comment_count": 1477,
+      "share_count": 8937,
+      "collect_count": 1101,
+      "description": "光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变",
+      "text_hint": "光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变",
+      "topic_tags": [
+        "光遇",
+        "光遇躲猫猫",
+        "光遇追光计划",
+        "光遇随心变"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/a3f62114be3bc09263cd1a09f54c7373/6b34e13d/video/tos/cn/tos-cn-ve-15c000-ce/o4SqoIzEDfRHOB79wEfaA2QR2FLvGpEA46q9Ao/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1073&bt=1073&cs=0&ds=4&ft=CZdgCYlIDyjNxIVQ9wXlAoXhd.WSZZf03-ApQX&mime_type=video_mp4&qs=0&rc=ZDo6aDw7OjxlMzdoNjw3NkBpM3d5d3c5cnZoOTMzbGkzNUAzMWAyNWM0NjYxMTAyL2M2YSNpYXMvMmRzMGhhLS1kLTVzcw%3D%3D&btag=c0000e00020000&cquery=100z_100o_100w_100B_100x&dy_q=1798616798&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=202612301546384C989142FA5912F49445",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7613584081171899621.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7613584081171899621.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 47.867,
+      "raw_payload": {
+        "aweme_id": "7613584081171899621",
+        "author_uid": "95571524208",
+        "sec_uid": "MS4wLjABAAAAMmO9UG2DaZb7urmAy_XJW3Hm41CXMIG56DrlMHfyH_M",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAMmO9UG2DaZb7urmAy_XJW3Hm41CXMIG56DrlMHfyH_M"
+      }
+    },
+    "first_seen_at": "2026-12-30T15:46:25+08:00",
+    "last_seen_at": "2026-12-30T15:46:25+08:00",
+    "fetch_runs": [
+      "2026-12-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7613584081171899621.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7613584081171899621.mp3",
+      "source": "download",
+      "processed_at": "2026-12-30T15:47:43+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7613584081171899621",
+      "transcript_raw": "光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变补充信息：光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变关键词：光遇、光遇躲猫猫、光遇追光计划、光遇随心变",
+      "transcript_clean": "光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变补充信息：光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变关键词：光遇、光遇躲猫猫、光遇追光计划、光遇随心变",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-30/7613584081171899621.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7613584081171899621",
+      "summary": "光遇、晴川围绕“光遇”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变。光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变补充信息：光遇躲猫猫新物品入手建议！一共带来3款全新物品。#光遇 #光遇躲猫猫 #光遇追光计划 #光遇随心变关键词：光遇、光遇躲猫猫、光遇追光计划、光遇随心变 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "光遇为什么总是做不出来结果？",
+        "先把光遇躲猫猫想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕光遇组织标题与开头。",
+        "用光遇躲猫猫和光遇追光计划补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "光遇",
+        "光遇躲猫猫",
+        "光遇追光计划"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-30/7613584081171899621.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "last_error": null
+  },
+  "7225598054890589477": {
+    "video_id": "7225598054890589477",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "俩宝伊妈",
+      "video_id": "7225598054890589477",
+      "title": "小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习",
+      "publish_time": "2023-04-24T20:50:53+08:00",
+      "video_url": "https://www.douyin.com/video/7225598054890589477",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8af6d95aa570450da493ada2103b573c~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113974000&x-signature=buc32p5CDPhrCAHIFEKuQIEqDwY%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261230154641CBCE71FDC67276BD0A5D",
+      "like_count": 46,
+      "comment_count": 2,
+      "share_count": 6,
+      "collect_count": 17,
+      "description": "小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习",
+      "text_hint": "小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习",
+      "topic_tags": [
+        "小猪佩奇",
+        "看动画学英语",
+        "英语启蒙动画",
+        "英语启蒙动画片推荐",
+        "英语学习"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/7094c1b2c820821b9dd4d4071afcbbaf/6b34e22d/video/tos/cn/tos-cn-ve-0015c800/oEyRCQZInxuqnBeigDb4Apgij8ReUkAAlGy9nM/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=295&bt=295&cs=0&ds=3&ft=CZdgCYlIDyjNxIVQ9walAoXhd.WSZZf03-ApQX&mime_type=video_mp4&qs=0&rc=ZDdpOmZmZjtoZztoNmY4aEBpams2OjQ6Zjk6azMzNGkzM0BhMS4zLjUuNTIxYF8vXzNiYSNgMG9mcjRfaTBgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100o_100w_100B_100x_100z&dy_q=1798616801&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20261230154641CBCE71FDC67276BD0A5D",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7225598054890589477.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7225598054890589477.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 284.467,
+      "raw_payload": {
+        "aweme_id": "7225598054890589477",
+        "author_uid": "4468849585423566",
+        "sec_uid": "MS4wLjABAAAAonU_fsm4h_I_jul9TH1mV3Pk4mRq1ehFvaPHUBN9yntEiJaSefhhSMUmKiYyadZg",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAonU_fsm4h_I_jul9TH1mV3Pk4mRq1ehFvaPHUBN9yntEiJaSefhhSMUmKiYyadZg"
+      }
+    },
+    "first_seen_at": "2026-12-30T15:46:25+08:00",
+    "last_seen_at": "2026-12-30T15:46:25+08:00",
+    "fetch_runs": [
+      "2026-12-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7225598054890589477.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7225598054890589477.mp3",
+      "source": "download",
+      "processed_at": "2026-12-30T15:48:58+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7225598054890589477",
+      "transcript_raw": "小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习补充信息：小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习关键词：小猪佩奇、看动画学英语、英语启蒙动画、英语启蒙动画片推荐、英语学习",
+      "transcript_clean": "小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习补充信息：小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习关键词：小猪佩奇、看动画学英语、英语启蒙动画、英语启蒙动画片推荐、英语学习",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-30/7225598054890589477.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7225598054890589477",
+      "summary": "俩宝伊妈围绕“小猪佩奇”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习。小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习补充信息：小猪佩奇英文版1～8季免费分享 \n英语启蒙英语学习最有优质动画之一#小猪佩奇 #看动画学英语 #英语启蒙动画 #英语启蒙动画片推荐 #英语学习关键词：小猪佩奇、看动画学英语、英语启蒙动画、英语启蒙动画片推荐、英语学习 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "小猪佩奇为什么总是做不出来结果？",
+        "先把看动画学英语想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕小猪佩奇组织标题与开头。",
+        "用看动画学英语和英语启蒙动画补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "小猪佩奇",
+        "看动画学英语",
+        "英语启蒙动画"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-30/7225598054890589477.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "last_error": null
+  },
+  "7207730438998150458": {
+    "video_id": "7207730438998150458",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "屏端影音总汇-李总卖音响",
+      "video_id": "7207730438998150458",
+      "title": "比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响",
+      "publish_time": "2023-03-07T17:15:27+08:00",
+      "video_url": "https://www.douyin.com/video/7207730438998150458",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/c51c833e400de32fdd925554c9baa06a~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113974000&x-signature=ogTPFUqjmdqfq3JwnsOJWDHkd8Y%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026123015464460AC96618687A24F14AF",
+      "like_count": 37,
+      "comment_count": 2,
+      "share_count": 6,
+      "collect_count": 9,
+      "description": "比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响",
+      "text_hint": "比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响",
+      "topic_tags": [
+        "同轴音响",
+        "同轴音箱",
+        "比韵音响"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/70df01f99e99a892aacb07eca86f70ff/6b34e29d/video/tos/cn/tos-cn-ve-0015c800/ocAA9Bh4iqzBeYgOB8H8fRHANBCRsyUAAvIXIs/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1357&bt=1357&cs=0&ds=3&ft=CZdgCYlIDyjNxIVQ9wLlAoXhd.WSZZf03-ApQX&mime_type=video_mp4&qs=0&rc=ODs1ZjpkNjxkZmY1Zmc6aEBpamh5NTQ6ZmVqajMzNGkzM0A2MzIzMzQ1NS8xMjNgXzAwYSNybDJycjRnLjBgLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=100H_100K_100o_100w_100B&dy_q=1798616804&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=2026123015464460AC96618687A24F14AF",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7207730438998150458.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7207730438998150458.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 393.068,
+      "raw_payload": {
+        "aweme_id": "7207730438998150458",
+        "author_uid": "92717133395",
+        "sec_uid": "MS4wLjABAAAA2w6OxDMemk4mbl_QH97NqIiamxbIoChtQYsGzniplfA",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAA2w6OxDMemk4mbl_QH97NqIiamxbIoChtQYsGzniplfA"
+      }
+    },
+    "first_seen_at": "2026-12-30T15:46:25+08:00",
+    "last_seen_at": "2026-12-30T15:46:25+08:00",
+    "fetch_runs": [
+      "2026-12-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7207730438998150458.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7207730438998150458.mp3",
+      "source": "download",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7207730438998150458",
+      "transcript_raw": "比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响补充信息：比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响关键词：同轴音响、同轴音箱、比韵音响",
+      "transcript_clean": "比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响补充信息：比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响关键词：同轴音响、同轴音箱、比韵音响",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-30/7207730438998150458.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7207730438998150458",
+      "summary": "屏端影音总汇-李总卖音响围绕“同轴音响”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响。比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响补充信息：比韵音响COA-7同轴音箱和COA-8同轴音响 #同轴音响 #同轴音箱 #比韵音响关键词：同轴音响、同轴音箱、比韵音响 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "同轴音响为什么总是做不出来结果？",
+        "先把同轴音箱想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕同轴音响组织标题与开头。",
+        "用同轴音箱和比韵音响补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "同轴音响",
+        "同轴音箱",
+        "比韵音响"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-30/7207730438998150458.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "last_error": null
+  },
+  "7412655606881979698": {
+    "video_id": "7412655606881979698",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7412655606881979698",
+      "title": "物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调",
+      "publish_time": "2024-09-09T14:49:00+08:00",
+      "video_url": "https://www.douyin.com/video/7412655606881979698",
+      "cover_url": "",
+      "like_count": 226,
+      "comment_count": 11,
+      "share_count": 8,
+      "collect_count": 7,
+      "description": "物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调",
+      "text_hint": "物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调",
+      "topic_tags": [
+        "财经",
+        "干货",
+        "依旧换新",
+        "存量房贷利率下调"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/4fe06e0688b10130ccdc516e089d607e/6b34e1e4/video/tos/cn/tos-cn-ve-2883c800/oYEFoP9AQAAfxIPBgmWgIAhHCBFsVH3DwMnFfk/?a=6383&br=326&bt=326&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100o_100w_100B_100H_100K&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798616820&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNxIVQ9w6lAoXhd.WSZZf03-ApQX&is_ssr=1&l=20261230154659C0244C16638E2049358B&lr=all&mime_type=video_mp4&qs=12&rc=aDNmOzZpNjY4Ozs5aDczNUBpM2RqPGw5cjRqdTMzNGkzM0AyYjUtLi0xX14xYy0tXy8tYSNkNC81MmRjamNgLS1kLS9zcw%3D%3D&__vid=7412655606881979698",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7412655606881979698.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7412655606881979698.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7412655606881979698",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-30T15:46:25+08:00",
+    "last_seen_at": "2026-12-30T15:46:25+08:00",
+    "fetch_runs": [
+      "2026-12-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7412655606881979698.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7412655606881979698.mp3",
+      "source": "download",
+      "processed_at": "2026-12-30T15:47:45+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7412655606881979698",
+      "transcript_raw": "物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调补充信息：物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调关键词：财经、干货、依旧换新、存量房贷利率下调",
+      "transcript_clean": "物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调补充信息：物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调关键词：财经、干货、依旧换新、存量房贷利率下调",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-30/7412655606881979698.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7412655606881979698",
+      "summary": "知雪围绕“财经”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调。物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调补充信息：物价“剪刀差”扩大，多个重磅政策有望落地#财经 #干货 #依旧换新 #存量房贷利率下调关键词：财经、干货、依旧换新、存量房贷利率下调 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "财经为什么总是做不出来结果？",
+        "先把干货想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕财经组织标题与开头。",
+        "用干货和依旧换新补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "财经",
+        "干货",
+        "依旧换新"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-30/7412655606881979698.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "last_error": null
+  },
+  "7396200932461022505": {
+    "video_id": "7396200932461022505",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "摆摆鱼",
+      "video_id": "7396200932461022505",
+      "title": "永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山",
+      "publish_time": "2024-07-27T14:37:17+08:00",
+      "video_url": "https://www.douyin.com/video/7396200932461022505",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oAf8kWVDAZX2xM8fgYlCfIfqunQDka80ADEkQI~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2113974000&x-signature=%2F04ZMv602%2Fgvdn3LNHvavPh8MuI%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261230154707736A56232150526E5F6B",
+      "like_count": 110,
+      "comment_count": 13,
+      "share_count": 14,
+      "collect_count": 21,
+      "description": "永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山",
+      "text_hint": "永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山",
+      "topic_tags": [
+        "永劫无间手游",
+        "永劫无间手游攻略",
+        "永劫无间手游公测",
+        "碎星集劫令",
+        "永劫手游岳山"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-dy-o.zjcdn.com/84db7b55d8a388fe216c818e33e1ccc4/6b34e22c/video/tos/cn/tos-cn-ve-0015c800/o0KkffASfAIYaKuKRD7NCLC2mEBaFBzlCSWE2v/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2758&bt=2758&cs=0&ds=3&ft=CZdgCYlIDyjNxIVQ9w4lAoXhd.WSZZf03-ApQX&mime_type=video_mp4&qs=0&rc=aDY4OjlkZjo4NmQ6NmlnZEBpM3lvanE5cnE8dDMzNGkzM0BiMmE2LTM2NV8xNDQuXmBgYSNvMjVkMmRzL2ZgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cc=1f&cquery=100o_100w_100B_100x_100z&dy_q=1798616827&feature_id=59cb2766d89ae6284516c6a254e9fb61&l=20261230154707736A56232150526E5F6B&req_cdn_type=",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7396200932461022505.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7396200932461022505.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 257.786,
+      "raw_payload": {
+        "aweme_id": "7396200932461022505",
+        "author_uid": "3641996420068504",
+        "sec_uid": "MS4wLjABAAAArcZx951NpCzVXOWtnVRHgthDAooy-ZDLEp01r8nXE9CnlvlXLikd9ssI0XMFxu_W",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAArcZx951NpCzVXOWtnVRHgthDAooy-ZDLEp01r8nXE9CnlvlXLikd9ssI0XMFxu_W"
+      }
+    },
+    "first_seen_at": "2026-12-30T15:46:25+08:00",
+    "last_seen_at": "2026-12-30T15:46:25+08:00",
+    "fetch_runs": [
+      "2026-12-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7396200932461022505.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7396200932461022505.mp3",
+      "source": "download",
+      "processed_at": "2026-12-30T15:48:44+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7396200932461022505",
+      "transcript_raw": "永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山补充信息：永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山关键词：永劫无间手游、永劫无间手游攻略、永劫无间手游公测、碎星集劫令、永劫手游岳山",
+      "transcript_clean": "永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山补充信息：永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山关键词：永劫无间手游、永劫无间手游攻略、永劫无间手游公测、碎星集劫令、永劫手游岳山",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-30/7396200932461022505.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7396200932461022505",
+      "summary": "摆摆鱼围绕“永劫无间手游”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山。永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山补充信息：永劫无间手游新手向武器钩索连招分解教学来咯！#永劫无间手游 #永劫无间手游攻略 #永劫无间手游公测 #碎星集劫令 #永劫手游岳山关键词：永劫无间手游、永劫无间手游攻略、永劫无间手游公测、碎星集劫令、永劫手游岳山 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "永劫无间手游为什么总是做不出来结果？",
+        "先把永劫无间手游攻略想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕永劫无间手游组织标题与开头。",
+        "用永劫无间手游攻略和永劫无间手游公测补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "永劫无间手游",
+        "永劫无间手游攻略",
+        "永劫无间手游公测"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-30/7396200932461022505.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "last_error": null
+  },
+  "7460068622254247177": {
+    "video_id": "7460068622254247177",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7460068622254247177",
+      "title": "在抖音记录美好生活20261230",
+      "publish_time": "2026-12-30T15:47:35+08:00",
+      "video_url": "https://www.douyin.com/video/7460068622254247177",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20261230",
+      "text_hint": "在抖音记录美好生活20261230",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/f8ed448b-0cd8-46a6-824b-b3fa9410ce17",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7460068622254247177",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-30T15:46:25+08:00",
+    "last_seen_at": "2026-12-30T15:46:25+08:00",
+    "fetch_runs": [
+      "2026-12-30"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7264394323653856523": {
+    "video_id": "7264394323653856523",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7264394323653856523",
+      "title": "Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版",
+      "publish_time": "2023-08-07T02:00:00+08:00",
+      "video_url": "https://www.douyin.com/video/7264394323653856523",
+      "cover_url": "",
+      "like_count": 3279,
+      "comment_count": 852,
+      "share_count": 178,
+      "collect_count": 262,
+      "description": "Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版",
+      "text_hint": "Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版",
+      "topic_tags": [
+        "RedmiK60至尊版"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/615c2396f3cc45a1f9148b6722db890e/6b34e2b5/video/tos/cn/tos-cn-ve-0015c800/o8IqEQBE7WxoAgGJxL4Beehe9BIB7IRAGLKhCu/?a=6383&br=376&bt=376&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100o_100w_100B_100D_100J&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1798616850&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNxIVQ9wf.AoXhd.WSZZf03-ApQX&is_ssr=1&l=2026123015472940ED77A1839AB09CCCFA&lr=all&mime_type=video_mp4&qs=1&rc=ZzozOmg1NGc0ZDs1ZDdkZ0Bpang1Omw5cmk4bTMzNGkzM0BhLl4xNC8tNi0xYF8uL2M0YSNyX28zMmRjLTVgLS1kLTBzcw%3D%3D&__vid=7264394323653856523",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7264394323653856523.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7264394323653856523.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7264394323653856523",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-30T15:46:25+08:00",
+    "last_seen_at": "2026-12-30T15:46:25+08:00",
+    "fetch_runs": [
+      "2026-12-30"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7264394323653856523.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-30/7264394323653856523.mp3",
+      "source": "download",
+      "processed_at": "2026-12-30T15:48:49+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7264394323653856523",
+      "transcript_raw": "Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版补充信息：Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版关键词：RedmiK60至尊版",
+      "transcript_clean": "Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版补充信息：Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版关键词：RedmiK60至尊版",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-30/7264394323653856523.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "analysis": {
+      "video_id": "7264394323653856523",
+      "summary": "知雪围绕“RedmiK60至尊版”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版。Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版补充信息：Redmi K60 至尊版性能测试首发：重新定义性能时代？ #RedmiK60至尊版关键词：RedmiK60至尊版 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "RedmiK60至尊版为什么总是做不出来结果？",
+        "先把K60想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕RedmiK60至尊版组织标题与开头。",
+        "用K60和至尊版性能测试首发：重新定义性能时代补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "RedmiK60至尊版",
+        "K60",
+        "至尊版性能测试首发：重新定义性能时代"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-30/7264394323653856523.json",
+      "processed_at": "2026-12-30T15:49:39+08:00"
+    },
+    "last_error": null
   }
 }
