@@ -95918,5 +95918,716 @@
       "processed_at": "2026-12-30T15:49:39+08:00"
     },
     "last_error": null
+  },
+  "7725025599639391654": {
+    "video_id": "7725025599639391654",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "涵姐说天津公考",
+      "video_id": "7725025599639391654",
+      "title": "天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位",
+      "publish_time": "2026-12-30T17:24:48+08:00",
+      "video_url": "https://www.douyin.com/video/7725025599639391654",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/owdAbfm0CwteBjAIA56iAtCnzEmiE3341zbWAA~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114060400&x-signature=jHgXmpbQXJzzFVu0x82xP0oFgNc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261231154928F01C6721F4399ADE8AE5",
+      "like_count": 1,
+      "comment_count": 0,
+      "share_count": 1,
+      "collect_count": 0,
+      "description": "天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位",
+      "text_hint": "天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位",
+      "topic_tags": [
+        "天津社工",
+        "社区工作者",
+        "天津公务员",
+        "定向岗位"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/9af908bdfac81121a0df953adaf48791/6b363389/video/tos/cn/tos-cn-ve-15c000-ce/oUzYA14EPpZ0DISiFzUTFMAbxPiB20QqNaTXN/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=591&bt=591&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wprEoXhd.GcZ8C73-ApQX&mime_type=video_mp4&qs=1&rc=NWdpNzwzO2lkZDVlOGU6NkBpam5ndHI5cm5mZjMzbGkzNUA2YzFgLTM0X18xLWAtXi0vYSMzYmQ2MmQ0b25hLS1kLTRzcw%3D%3D&btag=80000e00028000&cquery=100w_100B_100x_100z_100o&dy_q=1798703369&feature_id=37f92ebd2877ae8e7eba995d406c5150&l=20261231154928F01C6721F4399ADE8AE5",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7725025599639391654.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7725025599639391654.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 81.015,
+      "raw_payload": {
+        "aweme_id": "7725025599639391654",
+        "author_uid": "1514455605193865",
+        "sec_uid": "MS4wLjABAAAAb_N_ui5rfwI-o-zTbzBDSkhkXtgzbcgNBP1u5IXPdzJ2JKKaPD1HAXrpM-LOIPw8",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAb_N_ui5rfwI-o-zTbzBDSkhkXtgzbcgNBP1u5IXPdzJ2JKKaPD1HAXrpM-LOIPw8"
+      }
+    },
+    "first_seen_at": "2026-12-31T15:49:08+08:00",
+    "last_seen_at": "2026-12-31T15:49:08+08:00",
+    "fetch_runs": [
+      "2026-12-31"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7725025599639391654.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7725025599639391654.mp3",
+      "source": "download",
+      "processed_at": "2026-12-31T15:50:29+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7725025599639391654",
+      "transcript_raw": "天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位补充信息：天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位关键词：天津社工、社区工作者、天津公务员、定向岗位",
+      "transcript_clean": "天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位补充信息：天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位关键词：天津社工、社区工作者、天津公务员、定向岗位",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-31/7725025599639391654.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7725025599639391654",
+      "summary": "涵姐说天津公考围绕“天津社工”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位。天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位补充信息：天津社工值得考吗？满 3 年可冲定向岗#天津社工 #社区工作者 #天津公务员 #定向岗位关键词：天津社工、社区工作者、天津公务员、定向岗位 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "天津社工为什么总是做不出来结果？",
+        "先把社区工作者想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕天津社工组织标题与开头。",
+        "用社区工作者和天津公务员补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "天津社工",
+        "社区工作者",
+        "天津公务员"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-31/7725025599639391654.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "last_error": null
+  },
+  "7599640731539524902": {
+    "video_id": "7599640731539524902",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "麻花娱乐",
+      "video_id": "7599640731539524902",
+      "title": "小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系",
+      "publish_time": "2026-01-26T20:07:37+08:00",
+      "video_url": "https://www.douyin.com/video/7599640731539524902",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/ea08e4768b45e7a536457078a1b53203~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114060400&x-signature=nnVsZgR7%2BJi0Oudf5i8r8KvkvfQ%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261231154932D0AC0DB91088825E5802",
+      "like_count": 172809,
+      "comment_count": 670,
+      "share_count": 12062,
+      "collect_count": 16595,
+      "description": "小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系",
+      "text_hint": "小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系",
+      "topic_tags": [
+        "智恩涵",
+        "tf家族四代",
+        "王橹杰",
+        "张奕然",
+        "养成系"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/a6abf31a43084d185886a2548ec24620/6b363389/video/tos/cn/tos-cn-ve-15/owbrSBEDEQGBAfArIX5BCps3hELD77aIcT0ee1/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2097&bt=2097&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wnrEoXhd.GcZ8C73-ApQX&mime_type=video_mp4&qs=0&rc=NWg4NDo6PDQ2aDo3ZDk7ZkBpanR2b2o5cjhvODMzNGkzM0A0XjRgNV4wNi0xNTQ1Li4tYSNkL2dzMmRjZW9hLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100w_100B_100H_100K_100o&dy_q=1798703372&feature_id=0ea98fd3bdc3c6c14a3d0804cc272721&l=20261231154932D0AC0DB91088825E5802",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7599640731539524902.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7599640731539524902.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 77.509,
+      "raw_payload": {
+        "aweme_id": "7599640731539524902",
+        "author_uid": "55255019060",
+        "sec_uid": "MS4wLjABAAAAzK1PKrvzPe0548DQQ4fPXRucuNrXO98i5vRbYo-JQmA",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAzK1PKrvzPe0548DQQ4fPXRucuNrXO98i5vRbYo-JQmA"
+      }
+    },
+    "first_seen_at": "2026-12-31T15:49:08+08:00",
+    "last_seen_at": "2026-12-31T15:49:08+08:00",
+    "fetch_runs": [
+      "2026-12-31"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7599640731539524902.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7599640731539524902.mp3",
+      "source": "download",
+      "processed_at": "2026-12-31T15:50:40+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7599640731539524902",
+      "transcript_raw": "小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系补充信息：小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系关键词：智恩涵、tf家族四代、王橹杰、张奕然、养成系",
+      "transcript_clean": "小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系补充信息：小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系关键词：智恩涵、tf家族四代、王橹杰、张奕然、养成系",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-31/7599640731539524902.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7599640731539524902",
+      "summary": "麻花娱乐围绕“智恩涵”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系。小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系补充信息：小智是独属于四代哥哥们的养成系美好#智恩涵#tf家族四代#王橹杰#张奕然#养成系关键词：智恩涵、tf家族四代、王橹杰、张奕然、养成系 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "智恩涵为什么总是做不出来结果？",
+        "先把tf家族四代想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕智恩涵组织标题与开头。",
+        "用tf家族四代和王橹杰补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "智恩涵",
+        "tf家族四代",
+        "王橹杰"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-31/7599640731539524902.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "last_error": null
+  },
+  "7035853045342768395": {
+    "video_id": "7035853045342768395",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "Sia_311",
+      "video_id": "7035853045342768395",
+      "title": "Siaの开箱(696)YSL口红机 你们猜我翻车了吗",
+      "publish_time": "2021-11-29T13:03:14+08:00",
+      "video_url": "https://www.douyin.com/video/7035853045342768395",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/573c7eb8972dfbacece51191b8de008a~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114060400&x-signature=tPozaSqTIkVtANRfgDLtcWwL2qA%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026123115493470A445E9FCBA7A6987DE",
+      "like_count": 1948,
+      "comment_count": 182,
+      "share_count": 297,
+      "collect_count": 59,
+      "description": "Siaの开箱(696)YSL口红机 你们猜我翻车了吗",
+      "text_hint": "Siaの开箱(696)YSL口红机 你们猜我翻车了吗",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/57431c64fe5fb2c5afef3442cdc3e0fe/6b363445/video/tos/cn/tos-cn-ve-0015c800/0afd95cab663454281fe984a3252a657/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=3056&bt=3056&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wxrEoXhd.GcZ8C73-ApQX&mime_type=video_mp4&qs=0&rc=PDg8OTg5NDkzZGk0ODkzNkBpMzQ2bzY6Zmw4OTMzNGkzM0BeMS4zNWFiNV8xM2IzMi4zYSNhaC9pcjQwb2ZgLS1kLTBzcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_102u_100o_100w&dy_q=1798703374&l=2026123115493470A445E9FCBA7A6987DE",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7035853045342768395.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7035853045342768395.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 263.035,
+      "raw_payload": {
+        "aweme_id": "7035853045342768395",
+        "author_uid": "71032985250",
+        "sec_uid": "MS4wLjABAAAAuzSTy6dLGBrAIFpP_OpLV8QgyRUhZUtzN00Jsezku2A",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAuzSTy6dLGBrAIFpP_OpLV8QgyRUhZUtzN00Jsezku2A"
+      }
+    },
+    "first_seen_at": "2026-12-31T15:49:08+08:00",
+    "last_seen_at": "2026-12-31T15:49:08+08:00",
+    "fetch_runs": [
+      "2026-12-31"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7035853045342768395.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7035853045342768395.mp3",
+      "source": "download",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7035853045342768395",
+      "transcript_raw": "Siaの开箱(696)YSL口红机 你们猜我翻车了吗Siaの开箱(696)YSL口红机 你们猜我翻车了吗补充信息：Siaの开箱(696)YSL口红机 你们猜我翻车了吗",
+      "transcript_clean": "Siaの开箱(696)YSL口红机 你们猜我翻车了吗Siaの开箱(696)YSL口红机 你们猜我翻车了吗补充信息：Siaの开箱(696)YSL口红机 你们猜我翻车了吗",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-31/7035853045342768395.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7035853045342768395",
+      "summary": "Sia_311围绕“Siaの开箱(696)YSL口红机”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "Siaの开箱(696)YSL口红机 你们猜我翻车了吗。Siaの开箱(696)YSL口红机 你们猜我翻车了吗Siaの开箱(696)YSL口红机 你们猜我翻车了吗补充信息：Siaの开箱(696)YSL口红机 你们猜我翻车了吗 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "Siaの开箱(696)YSL口红机为什么总是做不出来结果？",
+        "先把你们猜我翻车了吗Siaの开箱(696)YSL口红机想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕Siaの开箱(696)YSL口红机组织标题与开头。",
+        "用你们猜我翻车了吗Siaの开箱(696)YSL口红机和你们猜我翻车了吗补充信息：Siaの开箱(696)YSL口红机补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "Siaの开箱(696)YSL口红机",
+        "你们猜我翻车了吗Siaの开箱(696)YSL口红机",
+        "你们猜我翻车了吗补充信息：Siaの开箱(696)YSL口红机"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-31/7035853045342768395.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "last_error": null
+  },
+  "7151620240416197901": {
+    "video_id": "7151620240416197901",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "译神来了",
+      "video_id": "7151620240416197901",
+      "title": "探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王",
+      "publish_time": "2022-10-07T12:19:34+08:00",
+      "video_url": "https://www.douyin.com/video/7151620240416197901",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/56edb1b74abaed52facc3e3923b208d0~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114060400&x-signature=vH5Io%2FDzR%2BJ%2FB%2F21pfZNRHFbdXc%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202612311549377B71A2A25BB54966D8D6",
+      "like_count": 98,
+      "comment_count": 12,
+      "share_count": 8,
+      "collect_count": 26,
+      "description": "探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王",
+      "text_hint": "探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王",
+      "topic_tags": [
+        "魔戒",
+        "奇幻",
+        "深圳翻译",
+        "指环王"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/7dd50dadb4e97996fad4e9795452534d/6b36340e/video/tos/cn/tos-cn-ve-0015c800/oAA7vXQgCvA8eD6uXn95cPbzdjneABloJgTjSU/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=747&bt=747&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wNrEoXhd.GcZ8C73-ApQX&mime_type=video_mp4&qs=11&rc=PDpoOGQ6Ojk3aDxkM2U8ZEBpanh1ZTo6Zm90ZjMzNGkzM0A0LTAwYjQtXjUxMS8uNV4vYSNjMTQvcjRvZXNgLS1kLS9zcw%3D%3D&btag=c0000e00028000&cquery=100D_100J_100o_100w_100B&dy_q=1798703377&l=202612311549377B71A2A25BB54966D8D6",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7151620240416197901.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7151620240416197901.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 205.288,
+      "raw_payload": {
+        "aweme_id": "7151620240416197901",
+        "author_uid": "93102455899",
+        "sec_uid": "MS4wLjABAAAAdMDGN7w8AROYUVGOuwZxirWa0tvYZP9b8eyLwWfaIdA",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdMDGN7w8AROYUVGOuwZxirWa0tvYZP9b8eyLwWfaIdA"
+      }
+    },
+    "first_seen_at": "2026-12-31T15:49:08+08:00",
+    "last_seen_at": "2026-12-31T15:49:08+08:00",
+    "fetch_runs": [
+      "2026-12-31"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7151620240416197901.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7151620240416197901.mp3",
+      "source": "download",
+      "processed_at": "2026-12-31T15:51:24+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7151620240416197901",
+      "transcript_raw": "探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王补充信息：探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王关键词：魔戒、奇幻、深圳翻译、指环王",
+      "transcript_clean": "探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王补充信息：探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王关键词：魔戒、奇幻、深圳翻译、指环王",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-31/7151620240416197901.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7151620240416197901",
+      "summary": "译神来了围绕“魔戒”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王。探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王补充信息：探寻魔戒宇宙最边缘，世界最尽头的秘密(下集) #魔戒 #奇幻 #深圳翻译 #指环王关键词：魔戒、奇幻、深圳翻译、指环王 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "魔戒为什么总是做不出来结果？",
+        "先把奇幻想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕魔戒组织标题与开头。",
+        "用奇幻和深圳翻译补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "魔戒",
+        "奇幻",
+        "深圳翻译"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-31/7151620240416197901.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "last_error": null
+  },
+  "7435025114699156794": {
+    "video_id": "7435025114699156794",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7435025114699156794",
+      "title": "#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱",
+      "publish_time": "2024-11-08T21:35:00+08:00",
+      "video_url": "https://www.douyin.com/video/7435025114699156794",
+      "cover_url": "",
+      "like_count": 29,
+      "comment_count": 0,
+      "share_count": 52,
+      "collect_count": 0,
+      "description": "#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱",
+      "text_hint": "#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱",
+      "topic_tags": [
+        "每天学习一点点",
+        "一起学习",
+        "学无止境活到老学到老",
+        "专业的事交给专业的人来做更靠谱"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/2ac8a0c384e5bb0dd0605712b39fcf5b/6b36344c/video/tos/cn/tos-cn-ve-0015c800/ownae3uM4CrIoAF9tEPELUbQHLAZwgfUcKmDEf/?a=6383&br=241&bt=241&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100w_100B_100x_100z_100o&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798703393&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9warEoXhd.GcZ8C73-ApQX&is_ssr=1&l=20261231154953CAF529F8B71E2C5CD6C3&lr=all&mime_type=video_mp4&qs=12&rc=Omg3ZTlkZzs0O2hlaWdlM0Bpam9sNHA5cmg7djMzbGkzNEAyMC9iNGE2XzAxL2EyLmJiYSNzY2FnMmQ0MmtgLS1kLWJzcw%3D%3D&__vid=7435025114699156794",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7435025114699156794.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7435025114699156794.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7435025114699156794",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-31T15:49:08+08:00",
+    "last_seen_at": "2026-12-31T15:49:08+08:00",
+    "fetch_runs": [
+      "2026-12-31"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7435025114699156794.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7435025114699156794.mp3",
+      "source": "download",
+      "processed_at": "2026-12-31T15:51:10+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7435025114699156794",
+      "transcript_raw": "#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱补充信息：#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱关键词：每天学习一点点、一起学习、学无止境活到老学到老、专业的事交给专业的人来做更靠谱",
+      "transcript_clean": "#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱补充信息：#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱关键词：每天学习一点点、一起学习、学无止境活到老学到老、专业的事交给专业的人来做更靠谱",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-31/7435025114699156794.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7435025114699156794",
+      "summary": "知雪围绕“每天学习一点点”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱。#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱补充信息：#每天学习一点点 #一起学习 #学无止境活到老学到老 #专业的事交给专业的人来做更靠谱关键词：每天学习一点点、一起学习、学无止境活到老学到老、专业的事交给专业的人来做更靠谱 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "每天学习一点点为什么总是做不出来结果？",
+        "先把一起学习想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕每天学习一点点组织标题与开头。",
+        "用一起学习和学无止境活到老学到老补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "每天学习一点点",
+        "一起学习",
+        "学无止境活到老学到老"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-31/7435025114699156794.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "last_error": null
+  },
+  "7144628307001150761": {
+    "video_id": "7144628307001150761",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "阳泉豫女/多财多亿3949。",
+      "video_id": "7144628307001150761",
+      "title": "我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。",
+      "publish_time": "2022-09-18T16:06:54+08:00",
+      "video_url": "https://www.douyin.com/video/7144628307001150761",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/422b3884c7e87ad0967044cb7fe23f82~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114060400&x-signature=ydqP81caeAxDd1dyRafc0V4akfA%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20261231155000FF5762C84E02D9281925",
+      "like_count": 2138,
+      "comment_count": 484,
+      "share_count": 43,
+      "collect_count": 63,
+      "description": "我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。",
+      "text_hint": "我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-dy-o.zjcdn.com/450bc028c35fd90a71475ee8670cf71e/6b36340c/video/tos/cn/tos-cn-ve-0015c800/a4c1d09daa964a37af6e74fe2a571ca7/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=809&bt=809&cs=0&ds=6&ft=CZdgCYlIDyjNMRVQ9wHrEoXhd.GcZ8C73-ApQX&mime_type=video_mp4&qs=4&rc=ZTY2N2lmN2doaDs2ODM4NkBpamY6dWc6ZnRnZjMzNGkzM0BiMC42YF8wX18xMl9eNTU1YSNfaW9qcjQwL2dgLS1kLWFzcw%3D%3D&btag=c0000e00028000&cc=1f&cquery=100B_100x_100z_100o_100w&dy_q=1798703400&l=20261231155000FF5762C84E02D9281925&req_cdn_type=",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7144628307001150761.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7144628307001150761.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 180.256,
+      "raw_payload": {
+        "aweme_id": "7144628307001150761",
+        "author_uid": "81557691816",
+        "sec_uid": "MS4wLjABAAAAUk6fJsPAoGZUw0uhCSyuLvOrywrPZViR3yITp6NUFKM",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAUk6fJsPAoGZUw0uhCSyuLvOrywrPZViR3yITp6NUFKM"
+      }
+    },
+    "first_seen_at": "2026-12-31T15:49:08+08:00",
+    "last_seen_at": "2026-12-31T15:49:08+08:00",
+    "fetch_runs": [
+      "2026-12-31"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7144628307001150761.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7144628307001150761.mp3",
+      "source": "download",
+      "processed_at": "2026-12-31T15:51:39+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7144628307001150761",
+      "transcript_raw": "我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。补充信息：我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。",
+      "transcript_clean": "我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。补充信息：我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-31/7144628307001150761.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7144628307001150761",
+      "summary": "阳泉豫女/多财多亿3949。围绕“我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。补充信息：我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。。我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。补充信息：我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。补充信息：我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。补充信息：我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉。补充信息：我咋觉得戏曲这越唱越难唱了，每唱一段戏让我这戏曲爱好者如此吃力，如此的精疲力尽。我也不知道我为什么爱好戏曲唉",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-31/7144628307001150761.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "last_error": null
+  },
+  "7513433182680845627": {
+    "video_id": "7513433182680845627",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "董红律师【西安】",
+      "video_id": "7513433182680845627",
+      "title": "做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安",
+      "publish_time": "2025-06-08T12:38:07+08:00",
+      "video_url": "https://www.douyin.com/video/7513433182680845627",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/893905993952bb231e11a723a3d62910~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114060400&x-signature=5dS7bF0nBdLKaAGVbOeAqMrOHyg%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2026123115500367A6C11ACCBB8667EAF8",
+      "like_count": 228,
+      "comment_count": 18,
+      "share_count": 2,
+      "collect_count": 13,
+      "description": "做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安",
+      "text_hint": "做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安",
+      "topic_tags": [
+        "2025高考必胜",
+        "陕西尚雍律师事务所",
+        "董红律师",
+        "律师",
+        "西安"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/7eee01f660ae7dcfc179f5db53adb405/6b36346a/video/tos/cn/tos-cn-ve-15c000-ce/o0tR9DRwEAemMrQAeECEh2KsFIJ9wqF7o4C2qf/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1348&bt=1348&cs=0&ds=4&ft=CZdgCYlIDyjNMRVQ9wcrEoXhd.GcZ8C73-ApQX&mime_type=video_mp4&qs=0&rc=M2U3PDo4PGg6NDRkPDZmOUBpM2VpZ3g5cjxrNDMzbGkzNEA0YjItMTEuX14xNl41NjNfYSNpYWszMmRrMi9hLS1kLWJzcw%3D%3D&btag=c0000e00030000&cquery=100B_100x_100z_100o_100w&dy_q=1798703403&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=2026123115500367A6C11ACCBB8667EAF8",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7513433182680845627.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7513433182680845627.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 271.349,
+      "raw_payload": {
+        "aweme_id": "7513433182680845627",
+        "author_uid": "76101117440",
+        "sec_uid": "MS4wLjABAAAANfnAjG-xB__cCOB4hTXFBvG6yZFWNl-FkgCWvpwGN2M",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAANfnAjG-xB__cCOB4hTXFBvG6yZFWNl-FkgCWvpwGN2M"
+      }
+    },
+    "first_seen_at": "2026-12-31T15:49:08+08:00",
+    "last_seen_at": "2026-12-31T15:49:08+08:00",
+    "fetch_runs": [
+      "2026-12-31"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7513433182680845627.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7513433182680845627.mp3",
+      "source": "download",
+      "processed_at": "2026-12-31T15:51:05+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7513433182680845627",
+      "transcript_raw": "做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安补充信息：做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安关键词：2025高考必胜、陕西尚雍律师事务所、董红律师、律师、西安",
+      "transcript_clean": "做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安补充信息：做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安关键词：2025高考必胜、陕西尚雍律师事务所、董红律师、律师、西安",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-31/7513433182680845627.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7513433182680845627",
+      "summary": "董红律师【西安】围绕“2025高考必胜”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安。做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安补充信息：做到这4点，比较适合做律师！ #2025高考必胜 #陕西尚雍律师事务所 #董红律师 #律师 #西安关键词：2025高考必胜、陕西尚雍律师事务所、董红律师、律师、西安 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "2025高考必胜为什么总是做不出来结果？",
+        "先把陕西尚雍律师事务所想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕2025高考必胜组织标题与开头。",
+        "用陕西尚雍律师事务所和董红律师补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "2025高考必胜",
+        "陕西尚雍律师事务所",
+        "董红律师"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-31/7513433182680845627.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "last_error": null
+  },
+  "7439761066034285836": {
+    "video_id": "7439761066034285836",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7439761066034285836",
+      "title": "我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp",
+      "publish_time": "2024-11-21T15:52:00+08:00",
+      "video_url": "https://www.douyin.com/video/7439761066034285836",
+      "cover_url": "",
+      "like_count": 384,
+      "comment_count": 29,
+      "share_count": 34,
+      "collect_count": 25,
+      "description": "我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp",
+      "text_hint": "我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp",
+      "topic_tags": [
+        "黄明昊林一troublemaker",
+        "黄明昊黄景瑜",
+        "内娱cp"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/4b6645b7d47a23b52c8100a471d02cf4/6b36341f/video/tos/cn/tos-cn-ve-15/oMYUge04GCRcLwfDTfIYq6QDfEIIxiuA7o2TrA/?a=6383&br=563&bt=563&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100B_100x_100z_100o_100w&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798703419&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9w4rEoXhd.GcZ8C73-ApQX&is_ssr=1&l=202612311550195BFAF68BE1BFAABB5183&lr=all&mime_type=video_mp4&qs=12&rc=ODg6OmlnZWk0NWc8ZTg6OEBpanR5Ong5cnRvdjMzNGkzM0A2Ml9eXy8yXzUxXjIyLi1gYSM1YmVyMmRjXnNgLS1kLS9zcw%3D%3D&__vid=7439761066034285836",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7439761066034285836.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7439761066034285836.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7439761066034285836",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2026-12-31T15:49:08+08:00",
+    "last_seen_at": "2026-12-31T15:49:08+08:00",
+    "fetch_runs": [
+      "2026-12-31"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7439761066034285836.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2026-12-31/7439761066034285836.mp3",
+      "source": "download",
+      "processed_at": "2026-12-31T15:51:07+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7439761066034285836",
+      "transcript_raw": "我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp补充信息：我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp关键词：黄明昊林一troublemaker、黄明昊黄景瑜、内娱cp",
+      "transcript_clean": "我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp补充信息：我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp关键词：黄明昊林一troublemaker、黄明昊黄景瑜、内娱cp",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2026-12-31/7439761066034285836.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "analysis": {
+      "video_id": "7439761066034285836",
+      "summary": "知雪围绕“黄明昊林一troublemaker”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp。我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp补充信息：我还以为那鱼已经进化到这个地步了呢，同时可以进行两对C P不同的性别一起开始操作的，我以为我自己落后了#黄明昊林一troublemaker #黄明昊黄景瑜#内娱cp关键词：黄明昊林一troublemaker、黄明昊黄景瑜、内娱cp 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "黄明昊林一troublemaker为什么总是做不出来结果？",
+        "先把黄明昊黄景瑜想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕黄明昊林一troublemaker组织标题与开头。",
+        "用黄明昊黄景瑜和内娱cp补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "黄明昊林一troublemaker",
+        "黄明昊黄景瑜",
+        "内娱cp"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2026-12-31/7439761066034285836.json",
+      "processed_at": "2026-12-31T15:52:32+08:00"
+    },
+    "last_error": null
   }
 }
