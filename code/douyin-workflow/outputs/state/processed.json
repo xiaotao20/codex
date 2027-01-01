@@ -96629,5 +96629,439 @@
       "processed_at": "2026-12-31T15:52:32+08:00"
     },
     "last_error": null
+  },
+  "7725500457958903103": {
+    "video_id": "7725500457958903103",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7725500457958903103",
+      "title": "目标博主 1 视频 7725500457958903103",
+      "publish_time": "2027-01-01T16:03:12+08:00",
+      "video_url": "https://www.douyin.com/video/7725500457958903103",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/85103ac6-69b7-41c0-adaf-0eceac7c061a",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7725500457958903103",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2027-01-01T16:00:10+08:00",
+    "last_seen_at": "2027-01-01T16:00:10+08:00",
+    "fetch_runs": [
+      "2027-01-01"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7586320526835993897": {
+    "video_id": "7586320526835993897",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7586320526835993897",
+      "title": "目标博主 1 视频 7586320526835993897",
+      "publish_time": "2027-01-01T16:03:12+08:00",
+      "video_url": "https://www.douyin.com/video/7586320526835993897",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/03ff27b8-da38-4434-b509-83b4246f1091",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7586320526835993897",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2027-01-01T16:00:10+08:00",
+    "last_seen_at": "2027-01-01T16:00:10+08:00",
+    "fetch_runs": [
+      "2027-01-01"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7246711634037656865": {
+    "video_id": "7246711634037656865",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7246711634037656865",
+      "title": "目标博主 1 视频 7246711634037656865",
+      "publish_time": "2027-01-01T16:03:12+08:00",
+      "video_url": "https://www.douyin.com/video/7246711634037656865",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/a8ebc136-273f-4229-9d43-534431c14967",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7246711634037656865",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2027-01-01T16:00:10+08:00",
+    "last_seen_at": "2027-01-01T16:00:10+08:00",
+    "fetch_runs": [
+      "2027-01-01"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7236474823105416480": {
+    "video_id": "7236474823105416480",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7236474823105416480",
+      "title": "目标博主 1 视频 7236474823105416480",
+      "publish_time": "2027-01-01T16:03:12+08:00",
+      "video_url": "https://www.douyin.com/video/7236474823105416480",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/ea039162-6adb-47b8-9f50-cd61989a584d",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7236474823105416480",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2027-01-01T16:00:10+08:00",
+    "last_seen_at": "2027-01-01T16:00:10+08:00",
+    "fetch_runs": [
+      "2027-01-01"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7524015810621426953": {
+    "video_id": "7524015810621426953",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7524015810621426953",
+      "title": "自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行",
+      "publish_time": "2025-07-08T00:08:00+08:00",
+      "video_url": "https://www.douyin.com/video/7524015810621426953",
+      "cover_url": "",
+      "like_count": 133,
+      "comment_count": 27,
+      "share_count": 145,
+      "collect_count": 102,
+      "description": "自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行",
+      "text_hint": "自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行",
+      "topic_tags": [
+        "贵州旅游",
+        "贵州旅游攻略",
+        "贵州旅游推荐",
+        "贵州小团",
+        "贵州半自由行"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v3-dy-o.zjcdn.com/7d222d09247aaf66c3ee6c6971e59347/6b378862/video/tos/cn/tos-cn-ve-0015c800/okgDxXhfqEtuCrMHR8e2O0AAQfsvsqcrTWfA29/?a=6383&br=513&bt=513&btag=c0000e00028000&cc=1f&cd=0%7C0%7C0%7C3&ch=26&cquery=100B_100x_100z_100o_100w&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798790526&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9wEq8oXhd.JJ.EN03-ApQX&is_ssr=1&l=20270101160205265269CF7A2F09CF5A96&lr=all&mime_type=video_mp4&qs=12&rc=NDllNWc8OTw4PDppZDM2PEBpanVleHU5cndkNDMzNGkzM0AxXjYyLTAuNmExMjYvYC0wYSNpNnNnMmRja2lhLS1kLWFzcw%3D%3D&req_cdn_type=&__vid=7524015810621426953",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-01/7524015810621426953.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-01/7524015810621426953.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7524015810621426953",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2027-01-01T16:00:10+08:00",
+    "last_seen_at": "2027-01-01T16:00:10+08:00",
+    "fetch_runs": [
+      "2027-01-01"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-01/7524015810621426953.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-01/7524015810621426953.mp3",
+      "source": "download",
+      "processed_at": "2027-01-01T16:03:19+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7524015810621426953",
+      "transcript_raw": "自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行补充信息：自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行关键词：贵州旅游、贵州旅游攻略、贵州旅游推荐、贵州小团、贵州半自由行",
+      "transcript_clean": "自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行补充信息：自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行关键词：贵州旅游、贵州旅游攻略、贵州旅游推荐、贵州小团、贵州半自由行",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-01/7524015810621426953.json",
+      "processed_at": "2027-01-01T16:03:22+08:00"
+    },
+    "analysis": {
+      "video_id": "7524015810621426953",
+      "summary": "目标博主 1围绕“贵州旅游”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行。自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行补充信息：自由行贵州黄小西➕梵净山攻略及预算！#贵州旅游 #贵州旅游攻略 #贵州旅游推荐 #贵州小团 #贵州半自由行关键词：贵州旅游、贵州旅游攻略、贵州旅游推荐、贵州小团、贵州半自由行 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "贵州旅游为什么总是做不出来结果？",
+        "先把贵州旅游攻略想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕贵州旅游组织标题与开头。",
+        "用贵州旅游攻略和贵州旅游推荐补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "贵州旅游",
+        "贵州旅游攻略",
+        "贵州旅游推荐"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-01/7524015810621426953.json",
+      "processed_at": "2027-01-01T16:03:22+08:00"
+    },
+    "last_error": null
+  },
+  "7321295041039715634": {
+    "video_id": "7321295041039715634",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7321295041039715634",
+      "title": "目标博主 1 视频 7321295041039715634",
+      "publish_time": "2027-01-01T16:03:12+08:00",
+      "video_url": "https://www.douyin.com/video/7321295041039715634",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/0af77697-0a59-4a91-ab3c-9deefa1b259a",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7321295041039715634",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2027-01-01T16:00:10+08:00",
+    "last_seen_at": "2027-01-01T16:00:10+08:00",
+    "fetch_runs": [
+      "2027-01-01"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7503828562596695336": {
+    "video_id": "7503828562596695336",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7503828562596695336",
+      "title": "目标博主 1 视频 7503828562596695336",
+      "publish_time": "2027-01-01T16:03:12+08:00",
+      "video_url": "https://www.douyin.com/video/7503828562596695336",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "",
+      "text_hint": "",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/143dbf7b-2c23-48a2-8531-d999ff71b12f",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7503828562596695336",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2027-01-01T16:00:10+08:00",
+    "last_seen_at": "2027-01-01T16:00:10+08:00",
+    "fetch_runs": [
+      "2027-01-01"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7448979344329886995": {
+    "video_id": "7448979344329886995",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "目标博主 1",
+      "video_id": "7448979344329886995",
+      "title": "伸手就能要，为什么不要？",
+      "publish_time": "2024-12-16T12:04:00+08:00",
+      "video_url": "https://www.douyin.com/video/7448979344329886995",
+      "cover_url": "",
+      "like_count": 171,
+      "comment_count": 12,
+      "share_count": 21,
+      "collect_count": 160,
+      "description": "伸手就能要，为什么不要？",
+      "text_hint": "伸手就能要，为什么不要？",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/1aed4e590fc66b2af11d7c0dc64880e6/6b3788a6/video/tos/cn/tos-cn-ve-0015c800/oI25wQEUnpAFLyIgBlFEgcDiAYA9btkEIefpDB/?a=6383&br=199&bt=199&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100z_100o_100w_100B_100x&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798790587&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNMRVQ9w488oXhd.JJ.EN03-ApQX&is_ssr=1&l=20270101160307D79BCE9B7B75E05E5327&lr=all&mime_type=video_mp4&qs=12&rc=OzRoaDppOjplOWZnMzQ6ZUBpM2w1Z2w5cjs0dzMzNGkzM0BjX2NhLTZjNS0xYy9gNTMvYSNeZ2VzMmRrYmRgLS1kLTBzcw%3D%3D&__vid=7448979344329886995",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-01/7448979344329886995.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-01/7448979344329886995.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7448979344329886995",
+        "author_uid": null,
+        "sec_uid": "",
+        "profile_url": ""
+      }
+    },
+    "first_seen_at": "2027-01-01T16:00:10+08:00",
+    "last_seen_at": "2027-01-01T16:00:10+08:00",
+    "fetch_runs": [
+      "2027-01-01"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-01/7448979344329886995.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-01/7448979344329886995.mp3",
+      "source": "download",
+      "processed_at": "2027-01-01T16:03:22+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7448979344329886995",
+      "transcript_raw": "伸手就能要，为什么不要？伸手就能要，为什么不要？补充信息：伸手就能要，为什么不要？",
+      "transcript_clean": "伸手就能要，为什么不要？伸手就能要，为什么不要？补充信息：伸手就能要，为什么不要？",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-01/7448979344329886995.json",
+      "processed_at": "2027-01-01T16:03:22+08:00"
+    },
+    "analysis": {
+      "video_id": "7448979344329886995",
+      "summary": "目标博主 1围绕“伸手就能要，为什么不要？伸手就能要，为什么不要？补充信息：伸手就能要，为什么不要”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "伸手就能要，为什么不要？。伸手就能要，为什么不要？伸手就能要，为什么不要？补充信息：伸手就能要，为什么不要？ 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "伸手就能要，为什么不要？伸手就能要，为什么不要？补充信息：伸手就能要，为什么不要为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕伸手就能要，为什么不要？伸手就能要，为什么不要？补充信息：伸手就能要，为什么不要组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "伸手就能要，为什么不要？伸手就能要，为什么不要？补充信息：伸手就能要，为什么不要",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-01/7448979344329886995.json",
+      "processed_at": "2027-01-01T16:03:22+08:00"
+    },
+    "last_error": null
   }
 }
