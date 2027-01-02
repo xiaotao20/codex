@@ -97063,5 +97063,662 @@
       "processed_at": "2027-01-01T16:03:22+08:00"
     },
     "last_error": null
+  },
+  "7726093263204227043": {
+    "video_id": "7726093263204227043",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "小禾（河北升学）",
+      "video_id": "7726093263204227043",
+      "title": "河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校",
+      "publish_time": "2027-01-02T14:27:49+08:00",
+      "video_url": "https://www.douyin.com/video/7726093263204227043",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ow3pzPYIvYvAi40nKEgBaAOPQGoII2SBimmVi~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114233200&x-signature=fTQ0w%2FK6G3Yx1cygKZq49r93H9Q%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202701021539170B2FFD00CEC82DDA0872",
+      "like_count": 1,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 3,
+      "description": "河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校",
+      "text_hint": "河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校",
+      "topic_tags": [
+        "河北高考",
+        "大学",
+        "高考志愿填报",
+        "家长必读",
+        "河北公办院校"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/3a03250ea30288585ea91e986f76da78/6b38d3de/video/tos/cn/tos-cn-ve-15/oAgAXAIuQzviaO2BYIm4K3vmEPBP4Qp5mG9ii/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1638&bt=1638&cs=0&ds=3&ft=CZdgCYlIDyjNj0VQ9wsHiuXhd.~2iEN03-ApQX&mime_type=video_mp4&qs=0&rc=O2VkNWhnNzY6aTo4NTY1OUBpajlka3E5cnA8ZjMzNGkzM0AuMGIvNC00XjYxYDQ1LjItYSNrZ2VrMmQ0ZXBhLS1kLS9zcw%3D%3D&btag=c0000e00008000&cquery=100B_100x_100z_100o_100w&dy_q=1798875557&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202701021539170B2FFD00CEC82DDA0872",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7726093263204227043.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7726093263204227043.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 9.834,
+      "raw_payload": {
+        "aweme_id": "7726093263204227043",
+        "author_uid": "102323879111",
+        "sec_uid": "MS4wLjABAAAAM69Izjk4pQX5FjwRJslGYxNS_q95eVFu_KkFJA54W7s",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAM69Izjk4pQX5FjwRJslGYxNS_q95eVFu_KkFJA54W7s"
+      }
+    },
+    "first_seen_at": "2027-01-02T15:39:05+08:00",
+    "last_seen_at": "2027-01-02T15:39:05+08:00",
+    "fetch_runs": [
+      "2027-01-02"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7726093263204227043.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7726093263204227043.mp3",
+      "source": "download",
+      "processed_at": "2027-01-02T15:40:17+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7726093263204227043",
+      "transcript_raw": "河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校补充信息：河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校关键词：河北高考、大学、高考志愿填报、家长必读、河北公办院校",
+      "transcript_clean": "河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校补充信息：河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校关键词：河北高考、大学、高考志愿填报、家长必读、河北公办院校",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-02/7726093263204227043.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "analysis": {
+      "video_id": "7726093263204227043",
+      "summary": "小禾（河北升学）围绕“河北高考”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校。河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校补充信息：河北省公办院校梯队排名，有没有你的目标院校？ #河北高考 #大学 #高考志愿填报 #家长必读 #河北公办院校关键词：河北高考、大学、高考志愿填报、家长必读、河北公办院校 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "河北高考为什么总是做不出来结果？",
+        "先把大学想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕河北高考组织标题与开头。",
+        "用大学和高考志愿填报补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "河北高考",
+        "大学",
+        "高考志愿填报"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-02/7726093263204227043.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "last_error": null
+  },
+  "7605045346901786542": {
+    "video_id": "7605045346901786542",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "浪涨新闻",
+      "video_id": "7605045346901786542",
+      "title": "女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任",
+      "publish_time": "2026-02-10T09:40:04+08:00",
+      "video_url": "https://www.douyin.com/video/7605045346901786542",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/5d6c2210970caeb5dd7e683653ccbb4f~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114233200&x-signature=zuz0Od3C6ScngXk5WAvItKLoVS8%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=202701021539204A83C61711F4C6D1DF0A",
+      "like_count": 279,
+      "comment_count": 32,
+      "share_count": 1119,
+      "collect_count": 28,
+      "description": "女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任",
+      "text_hint": "女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/698489e4b35c90f5cfcfba588174c339/6b38d3dd/video/tos/cn/tos-cn-ve-0015c800/owAAPHdKl00EfByY7OBUPI3VNxjeiYigDDaAR4/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1341&bt=1341&cs=0&ds=3&ft=CZdgCYlIDyjNj0VQ9wHHiuXhd.~2iEN03-ApQX&mime_type=video_mp4&qs=0&rc=ZzZkZmhkZzU8MzwzNTk3N0Bpanc7aHU5cnU7OTMzNGkzM0BhYjY0MzRjNTUxYGNjMi9jYSM1cjBuMmRzbDJhLS1kLWFzcw%3D%3D&btag=c0000e00008000&cquery=100z_100o_100w_100B_100x&dy_q=1798875560&feature_id=fea919893f650a8c49286568590446ef&l=202701021539204A83C61711F4C6D1DF0A",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7605045346901786542.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7605045346901786542.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 5.867,
+      "raw_payload": {
+        "aweme_id": "7605045346901786542",
+        "author_uid": "3293759164133159",
+        "sec_uid": "MS4wLjABAAAAdSlUNQHadv8OoSsgB0FtwoSEcw4wSMSDsvurBoA27IwQfkPGsVzvrE10kyy5XQkw",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdSlUNQHadv8OoSsgB0FtwoSEcw4wSMSDsvurBoA27IwQfkPGsVzvrE10kyy5XQkw"
+      }
+    },
+    "first_seen_at": "2027-01-02T15:39:05+08:00",
+    "last_seen_at": "2027-01-02T15:39:05+08:00",
+    "fetch_runs": [
+      "2027-01-02"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7605045346901786542.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7605045346901786542.mp3",
+      "source": "download",
+      "processed_at": "2027-01-02T15:40:18+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7605045346901786542",
+      "transcript_raw": "女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任补充信息：女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任",
+      "transcript_clean": "女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任补充信息：女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-02/7605045346901786542.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "analysis": {
+      "video_id": "7605045346901786542",
+      "summary": "浪涨新闻围绕“女子超市奔跑摔伤十级伤残起诉索赔21万”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任。女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任补充信息：女子超市奔跑摔伤十级伤残起诉索赔21万 最终判决女子自行承担85%责任 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "女子超市奔跑摔伤十级伤残起诉索赔21万为什么总是做不出来结果？",
+        "先把最终判决女子自行承担85%责任女子超市奔跑摔伤十级伤残起诉索赔21万想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕女子超市奔跑摔伤十级伤残起诉索赔21万组织标题与开头。",
+        "用最终判决女子自行承担85%责任女子超市奔跑摔伤十级伤残起诉索赔21万和最终判决女子自行承担85%责任补充信息：女子超市奔跑摔伤十级伤残起诉索赔21万补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "女子超市奔跑摔伤十级伤残起诉索赔21万",
+        "最终判决女子自行承担85%责任女子超市奔跑摔伤十级伤残起诉索赔21万",
+        "最终判决女子自行承担85%责任补充信息：女子超市奔跑摔伤十级伤残起诉索赔21万"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-02/7605045346901786542.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "last_error": null
+  },
+  "7283449154947288354": {
+    "video_id": "7283449154947288354",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "轩宇车鼎（汽车电子维修/锁匠）",
+      "video_id": "7283449154947288354",
+      "title": "十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗",
+      "publish_time": "2023-09-27T18:23:20+08:00",
+      "video_url": "https://www.douyin.com/video/7283449154947288354",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/e00917e0ee46ceb426ca1987a52ffd48~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114233200&x-signature=o1dgVXQI1EVGfxAhtu30gkDZESs%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20270102153923829D5E7E3C9886313B45",
+      "like_count": 184,
+      "comment_count": 17,
+      "share_count": 25,
+      "collect_count": 68,
+      "description": "十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗",
+      "text_hint": "十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗",
+      "topic_tags": [
+        "十一代思域",
+        "防盗"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/85c488bc694f269186240769cad95c99/6b38d4d3/video/tos/cn/tos-cn-ve-15c001-alinc2/oAgAliQYTfwLABDXnyMzepgnDhICNAdzEVd2yW/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=1298&bt=1298&cs=0&ds=4&ft=CZdgCYlIDyjNj0VQ9wcHiuXhd.~2iEN03-ApQX&mime_type=video_mp4&qs=0&rc=OzdmNmdkOWZoZDM0aWQ8PEBpand5c2Y6ZnMzbjMzNGkzM0BiLjVeLTY0XjQxLi4xYl81YSMyLWA2cjRnMF5gLS1kLTBzcw%3D%3D&btag=40000e00030000&cquery=100K_100o_100w_100B_100H&dy_q=1798875563&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&l=20270102153923829D5E7E3C9886313B45",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7283449154947288354.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7283449154947288354.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 248.4,
+      "raw_payload": {
+        "aweme_id": "7283449154947288354",
+        "author_uid": "479008617139895",
+        "sec_uid": "MS4wLjABAAAAXSdeX70UqvLlkUycbKCubuiBOSaG2tof-deVrCDP8MU",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAXSdeX70UqvLlkUycbKCubuiBOSaG2tof-deVrCDP8MU"
+      }
+    },
+    "first_seen_at": "2027-01-02T15:39:05+08:00",
+    "last_seen_at": "2027-01-02T15:39:05+08:00",
+    "fetch_runs": [
+      "2027-01-02"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7283449154947288354.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7283449154947288354.mp3",
+      "source": "download",
+      "processed_at": "2027-01-02T15:42:05+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7283449154947288354",
+      "transcript_raw": "十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗补充信息：十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗关键词：十一代思域、防盗",
+      "transcript_clean": "十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗补充信息：十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗关键词：十一代思域、防盗",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-02/7283449154947288354.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "analysis": {
+      "video_id": "7283449154947288354",
+      "summary": "轩宇车鼎（汽车电子维修/锁匠）围绕“十一代思域”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗。十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗补充信息：十一代思域智能钥匙全丢匹配，它来啦~#十一代思域  #防盗关键词：十一代思域、防盗 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "十一代思域为什么总是做不出来结果？",
+        "先把防盗想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕十一代思域组织标题与开头。",
+        "用防盗和十一代思域智能钥匙全丢匹配，它来啦~#十一代思域补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "十一代思域",
+        "防盗",
+        "十一代思域智能钥匙全丢匹配，它来啦~#十一代思域"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-02/7283449154947288354.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "last_error": null
+  },
+  "7294816091598032154": {
+    "video_id": "7294816091598032154",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7294816091598032154",
+      "title": "在抖音记录美好生活20270102",
+      "publish_time": "2027-01-02T15:40:16+08:00",
+      "video_url": "https://www.douyin.com/video/7294816091598032154",
+      "cover_url": "",
+      "like_count": 0,
+      "comment_count": 0,
+      "share_count": 0,
+      "collect_count": 0,
+      "description": "在抖音记录美好生活20270102",
+      "text_hint": "在抖音记录美好生活20270102",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "blob:https://www.douyin.com/e91867d7-7393-4cb8-82ff-5df7f376aa39",
+      "local_media_path": "",
+      "audio_path": "",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7294816091598032154",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2027-01-02T15:39:05+08:00",
+    "last_seen_at": "2027-01-02T15:39:05+08:00",
+    "fetch_runs": [
+      "2027-01-02"
+    ],
+    "media_status": "failed",
+    "media": null,
+    "transcript_status": "pending",
+    "analysis_status": "pending",
+    "transcript": null,
+    "analysis": null,
+    "last_error": "<urlopen error unknown url type: blob>"
+  },
+  "7500179472218656015": {
+    "video_id": "7500179472218656015",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7500179472218656015",
+      "title": "#小说推荐 #极限运动",
+      "publish_time": "2025-05-03T11:27:00+08:00",
+      "video_url": "https://www.douyin.com/video/7500179472218656015",
+      "cover_url": "",
+      "like_count": 3,
+      "comment_count": 1,
+      "share_count": 1,
+      "collect_count": 0,
+      "description": "#小说推荐 #极限运动",
+      "text_hint": "#小说推荐 #极限运动",
+      "topic_tags": [
+        "小说推荐",
+        "极限运动"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/0fd25da489a69b1a3ace89c2abc44823/6b38d63d/video/tos/cn/tos-cn-ve-0015c800/okCB4PHPIzihQwWApV5AMUiTBOSI5X1AcEalP/?a=6383&br=1883&bt=1883&btag=c0000e00030000&cd=0%7C0%7C0%7C3&ch=26&cquery=100x_100z_100o_100w_100B&cr=3&cs=0&cv=1&dr=0&ds=6&dy_q=1798875585&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNj0VQ9wI_iuXhd.~2iEN03-ApQX&is_ssr=1&l=2027010215394523350BA1534F0D553B9E&lr=all&mime_type=video_mp4&qs=12&rc=ZjYzODVnaTk2OjM2N2dlNEBpanM6dmo5cmh5MzMzNGkzM0A1XzZeXzRiXzExLy8vYjUtYSM0ZXFkMmQ0Zl5hLS1kLWFzcw%3D%3D&__vid=7500179472218656015",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7500179472218656015.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7500179472218656015.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7500179472218656015",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2027-01-02T15:39:05+08:00",
+    "last_seen_at": "2027-01-02T15:39:05+08:00",
+    "fetch_runs": [
+      "2027-01-02"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7500179472218656015.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7500179472218656015.mp3",
+      "source": "download",
+      "processed_at": "2027-01-02T15:41:40+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7500179472218656015",
+      "transcript_raw": "#小说推荐 #极限运动#小说推荐 #极限运动补充信息：#小说推荐 #极限运动关键词：小说推荐、极限运动",
+      "transcript_clean": "#小说推荐 #极限运动#小说推荐 #极限运动补充信息：#小说推荐 #极限运动关键词：小说推荐、极限运动",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-02/7500179472218656015.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "analysis": {
+      "video_id": "7500179472218656015",
+      "summary": "知雪围绕“小说推荐”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "#小说推荐 #极限运动。#小说推荐 #极限运动#小说推荐 #极限运动补充信息：#小说推荐 #极限运动关键词：小说推荐、极限运动 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "小说推荐为什么总是做不出来结果？",
+        "先把极限运动想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕小说推荐组织标题与开头。",
+        "用极限运动和#小说推荐补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "小说推荐",
+        "极限运动",
+        "#小说推荐"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-02/7500179472218656015.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "last_error": null
+  },
+  "6825865695755062539": {
+    "video_id": "6825865695755062539",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "凌云夜话",
+      "video_id": "6825865695755062539",
+      "title": "深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年",
+      "publish_time": "2020-05-12T19:20:32+08:00",
+      "video_url": "https://www.douyin.com/video/6825865695755062539",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/2c4a2ed117799eb59af9aaf59870bee9~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114233200&x-signature=ire63IyuF386m3R5gb38BTjob5o%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=2027010215395220E1B9FD0F01E32B2661",
+      "like_count": 445,
+      "comment_count": 18,
+      "share_count": 12,
+      "collect_count": 27,
+      "description": "深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年",
+      "text_hint": "深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年",
+      "topic_tags": [],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/8fc952a7fd2f82c138979ad923b56974/6b38d518/video/tos/cn/tos-cn-ve-0015c800/306167af267b498c86b5d6a719a51b73/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=493&bt=493&cs=0&ds=2&ft=CZdgCYlIDyjNj0VQ9we_iuXhd.~2iEN03-ApQX&mime_type=video_mp4&qs=0&rc=MzdkZmZpNTk1ZWQzOGk6Z0BpM3BsaGpmdzo4dDMzO2kzM0A0MDQvNGItNTAxNWI1NmNeYSMvbV9iMnFwY3FfLS1iLS9zcw%3D%3D&btag=c0000e00030000&cquery=102u_100o_100w_100B_102v&dy_q=1798875592&l=2027010215395220E1B9FD0F01E32B2661",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/6825865695755062539.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/6825865695755062539.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 288.337,
+      "raw_payload": {
+        "aweme_id": "6825865695755062539",
+        "author_uid": "109276678050",
+        "sec_uid": "MS4wLjABAAAAxMBL9CiO14A4tXmxwSbf563y-P5E7XjXg4esUaGH9FM",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAxMBL9CiO14A4tXmxwSbf563y-P5E7XjXg4esUaGH9FM"
+      }
+    },
+    "first_seen_at": "2027-01-02T15:39:05+08:00",
+    "last_seen_at": "2027-01-02T15:39:05+08:00",
+    "fetch_runs": [
+      "2027-01-02"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/6825865695755062539.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/6825865695755062539.mp3",
+      "source": "download",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "6825865695755062539",
+      "transcript_raw": "深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年补充信息：深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年",
+      "transcript_clean": "深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年补充信息：深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-02/6825865695755062539.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "analysis": {
+      "video_id": "6825865695755062539",
+      "summary": "凌云夜话围绕“深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年补充信息：深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年。深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年补充信息：深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年补充信息：深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年为什么总是做不出来结果？",
+        "先把效率工具想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年补充信息：深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年组织标题与开头。",
+        "用效率工具和AI 工作流补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年补充信息：深夜我一个人回家，车窗外呼啸的风，吹走了多少年华。凌云夜话22年，凌云吉他25年",
+        "效率工具",
+        "AI 工作流"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-02/6825865695755062539.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "last_error": null
+  },
+  "7197440182331641088": {
+    "video_id": "7197440182331641088",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "招招和沐沐",
+      "video_id": "7197440182331641088",
+      "title": "今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活",
+      "publish_time": "2023-02-07T23:44:05+08:00",
+      "video_url": "https://www.douyin.com/video/7197440182331641088",
+      "cover_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/aa02582ccf1d166c144af58a50452c68~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2114233200&x-signature=%2FImfLa%2BOHfpbn3CShxCbA4JTpuo%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=pcweb_cover&l=20270102153955F01C6721F4399AD3B65B",
+      "like_count": 836,
+      "comment_count": 77,
+      "share_count": 522,
+      "collect_count": 147,
+      "description": "今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活",
+      "text_hint": "今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活",
+      "topic_tags": [
+        "全职妈妈日常",
+        "记录平凡生活"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/637e2f80ff6646d89df64e8594aad85e/6b38d4fa/video/tos/cn/tos-cn-ve-0015c800/oYaCxe7AfNHn4ZA2E2s7GAbeBBB8FHDHAhER4c/?a=6383&ch=26&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=2495&bt=2495&cs=0&ds=4&ft=CZdgCYlIDyjNj0VQ9wl_iuXhd.~2iEN03-ApQX&mime_type=video_mp4&qs=0&rc=MzQ0ZzVkaTRpM2Y5NmY4aEBpajM6OjM6ZjM5aTMzNGkzM0AyYGE0LjZiNTMxYi8wMl5fYSM1cGowcjQwc2VgLS1kLWFzcw%3D%3D&btag=c0000e00030000&cquery=100x_100z_100o_100w_100B&dy_q=1798875595&feature_id=f0150a16a324336cda5d6dd0b69ed299&l=20270102153955F01C6721F4399AD3B65B",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7197440182331641088.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7197440182331641088.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 254.967,
+      "raw_payload": {
+        "aweme_id": "7197440182331641088",
+        "author_uid": "2516137315672695",
+        "sec_uid": "MS4wLjABAAAAvQuYZfJLre9KM5-DoRSBfe7-N6AntM8kcIrFp8ss11v7HUu0AZNGIYRpDGle3Gsa",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAvQuYZfJLre9KM5-DoRSBfe7-N6AntM8kcIrFp8ss11v7HUu0AZNGIYRpDGle3Gsa"
+      }
+    },
+    "first_seen_at": "2027-01-02T15:39:05+08:00",
+    "last_seen_at": "2027-01-02T15:39:05+08:00",
+    "fetch_runs": [
+      "2027-01-02"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7197440182331641088.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7197440182331641088.mp3",
+      "source": "download",
+      "processed_at": "2027-01-02T15:42:42+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7197440182331641088",
+      "transcript_raw": "今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活补充信息：今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活关键词：全职妈妈日常、记录平凡生活",
+      "transcript_clean": "今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活补充信息：今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活关键词：全职妈妈日常、记录平凡生活",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-02/7197440182331641088.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "analysis": {
+      "video_id": "7197440182331641088",
+      "summary": "招招和沐沐围绕“全职妈妈日常”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活。今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活补充信息：今天女儿开学第一天，早上做了简单的萝卜丝虾皮饼 结果孩子起床各种状况百出 在我意料之外......#全职妈妈日常 #记录平凡生活关键词：全职妈妈日常、记录平凡生活 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "全职妈妈日常为什么总是做不出来结果？",
+        "先把记录平凡生活想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕全职妈妈日常组织标题与开头。",
+        "用记录平凡生活和结果孩子起床各种状况百出补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "全职妈妈日常",
+        "记录平凡生活",
+        "结果孩子起床各种状况百出"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-02/7197440182331641088.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "last_error": null
+  },
+  "7517940245930937660": {
+    "video_id": "7517940245930937660",
+    "video": {
+      "creator_id": "target_creator_1",
+      "creator_name": "知雪",
+      "video_id": "7517940245930937660",
+      "title": "海底热浪的科普#知识分享 #学习 #科普一下",
+      "publish_time": "2025-06-20T08:07:00+08:00",
+      "video_url": "https://www.douyin.com/video/7517940245930937660",
+      "cover_url": "",
+      "like_count": 49,
+      "comment_count": 13,
+      "share_count": 4,
+      "collect_count": 9,
+      "description": "海底热浪的科普#知识分享 #学习 #科普一下",
+      "text_hint": "海底热浪的科普#知识分享 #学习 #科普一下",
+      "topic_tags": [
+        "知识分享",
+        "学习",
+        "科普一下"
+      ],
+      "source": "douyin_playwright",
+      "media_url": "https://v5-dy-ov-experiment.zjcdn.com/68f96a6d8a99f25f4cb4e00b660fb8cc/6b38d4d0/video/tos/cn/tos-cn-ve-15c000-ce/oE4LEMuiyi8klZdXOUaUv07WZFPQAiZIGQhBA/?a=6383&br=472&bt=472&btag=c0000e00028000&cd=0%7C0%7C0%7C3&ch=26&cquery=100z_100o_100w_100B_100x&cr=3&cs=0&cv=1&dr=0&ds=3&dy_q=1798875611&feature_id=46a7bb47b4fd1280f3d3825bf2b29388&ft=CZdgCYlIDyjNj0VQ9wY_iuXhd.~2iEN03-ApQX&is_ssr=1&l=20270102154011EF6C3DB1E760C9697877&lr=all&mime_type=video_mp4&qs=1&rc=Omc5aTRmZDZlNjU0PDZmOEBpMzczeW45cmhrNDMzbGkzNEBgYi5eYy9eNTAxXzRfLzVeYSNwYS9gMmRrYV5hLS1kLWJzcw%3D%3D&__vid=7517940245930937660",
+      "local_media_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7517940245930937660.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7517940245930937660.mp3",
+      "transcript_hint": "",
+      "duration_seconds": 0.0,
+      "raw_payload": {
+        "aweme_id": "7517940245930937660",
+        "author_uid": "7569807853663470641",
+        "sec_uid": "MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX",
+        "profile_url": "https://www.douyin.com/user/MS4wLjABAAAAdLR9Cbg551DbYSu-dJloO0OLZJlvWQTN08A4oLMdC_skWDqREIp3-0fmIDCpm_MX"
+      }
+    },
+    "first_seen_at": "2027-01-02T15:39:05+08:00",
+    "last_seen_at": "2027-01-02T15:39:05+08:00",
+    "fetch_runs": [
+      "2027-01-02"
+    ],
+    "media_status": "completed",
+    "media": {
+      "video_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7517940245930937660.mp4",
+      "audio_path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/media/2027-01-02/7517940245930937660.mp3",
+      "source": "download",
+      "processed_at": "2027-01-02T15:40:25+08:00"
+    },
+    "transcript_status": "completed",
+    "analysis_status": "completed",
+    "transcript": {
+      "video_id": "7517940245930937660",
+      "transcript_raw": "海底热浪的科普#知识分享 #学习 #科普一下海底热浪的科普#知识分享 #学习 #科普一下补充信息：海底热浪的科普#知识分享 #学习 #科普一下关键词：知识分享、学习、科普一下",
+      "transcript_clean": "海底热浪的科普#知识分享 #学习 #科普一下海底热浪的科普#知识分享 #学习 #科普一下补充信息：海底热浪的科普#知识分享 #学习 #科普一下关键词：知识分享、学习、科普一下",
+      "language": "zh",
+      "duration_seconds": 0.0,
+      "segments": [],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/transcripts/2027-01-02/7517940245930937660.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "analysis": {
+      "video_id": "7517940245930937660",
+      "summary": "知雪围绕“知识分享”给出了一条可直接执行的短视频经验。",
+      "clean_copy": "海底热浪的科普#知识分享 #学习 #科普一下。海底热浪的科普#知识分享 #学习 #科普一下海底热浪的科普#知识分享 #学习 #科普一下补充信息：海底热浪的科普#知识分享 #学习 #科普一下关键词：知识分享、学习、科普一下 核心做法是先统一选题，再补充案例和执行动作，把一条视频整理成可复用的工作模版。",
+      "hooks": [
+        "知识分享为什么总是做不出来结果？",
+        "先把学习想清楚，内容效率会高很多。"
+      ],
+      "key_points": [
+        "先明确主题，围绕知识分享组织标题与开头。",
+        "用学习和科普一下补足正文信息密度。",
+        "结尾补上动作建议，方便团队复用到下一条视频。"
+      ],
+      "keywords": [
+        "知识分享",
+        "学习",
+        "科普一下"
+      ],
+      "tone": "干货",
+      "cta": "收藏这条内容，按同样结构复盘下一条视频。",
+      "content_type": "知识分享",
+      "risk_notes": [
+        "当前为占位分析结果，接入真实模型后可获得更细的表达。"
+      ],
+      "source": "mock",
+      "path": "/home/runner/work/codex/codex/code/douyin-workflow/outputs/analysis/2027-01-02/7517940245930937660.json",
+      "processed_at": "2027-01-02T15:42:54+08:00"
+    },
+    "last_error": null
   }
 }
